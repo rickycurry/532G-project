@@ -2,6 +2,19 @@ html {
   background-color: #222;
 }
 
-.highlighted {
-  stroke: #fff;
+.regular {
+  filter: brightness(1.0);
+  transition: 0.3s ease;
+}
+.deemphasized {
+  filter: brightness(0.45);
+  transition: 0.3s ease;
+}
+
+p {
+  color: #fff;
+  font-family: sans-serif;
+}
+span.interactible {
+  font-weight: 600;
 }
