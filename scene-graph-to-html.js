@@ -2,6 +2,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import * as vega from 'vega';
+import { JSDOM } from 'jsdom';
+import * as d3 from 'd3';
 
 const args = process.argv.slice(2);
 const opt = (name, dflt) => {
@@ -65,6 +67,85 @@ function toSVG(json) {
     .svg();
 }
 
+function fixupD3(document) {
+  // rebuild line marks
+  const lineGroup = d3.select(document).select('.mark-line');
+  console.log(lineGroup);
+  if (!lineGroup.empty()) {
+    const linePath = lineGroup.select('path');
+    const pathString = linePath.attr('d');
+    const strokeWidth = linePath.attr('stroke-width');
+    const stroke = linePath.attr('stroke');
+
+    const subPathVertexStrings = pathString.slice(1).split('L');
+
+    const replacementSubPathStrings = [];
+    for (let i = 0; i < subPathVertexStrings.length - 1; i++) {
+      replacementSubPathStrings.push(`M${subPathVertexStrings[i]}L${subPathVertexStrings[i + 1]}`);
+    }
+
+    lineGroup.selectAll("path")
+      .data(replacementSubPathStrings)
+      .join("path")
+      .attr("d", d => d)
+      .attr("stroke-width", strokeWidth)
+      .attr("stroke", stroke)
+      .attr("aria-label", null)
+      .attr("role", null)
+      .attr("aria-roledescription", null);
+
+    // Add circles where the actual data points would be. Currently they're
+    //  added to the same group "lineGroup" that contains the line segments,
+    //  but we could put them in a separate group if desired.
+    lineGroup.selectAll("circle")
+      .data(subPathVertexStrings.map((T) => T.split(',')))
+      .join("circle")
+      .attr("cx", d => Number(d[0]))
+      .attr("cy", d => Number(d[1]))
+      .attr("r", 3)
+      .attr("fill", "#3af");
+  }
+
+  // rebuild area marks
+  const areaGroup = d3.select('.mark-area');
+  if (!areaGroup.empty()) {
+    const areaPath = areaGroup.select('path');
+    const areaPathString = areaPath.attr('d');
+    const areaFill = areaPath.attr('fill');
+    const areaOpacity = areaPath.attr('opacity');
+
+    const areaVertexStrings = areaPathString.slice(1, -1).split('L');
+    console.log(areaVertexStrings);
+    const zeroYValue = Number(areaVertexStrings.at(-1).split(',')[1]);
+    console.log(zeroYValue);
+
+    const replacementSubPathAreaStrings = [];
+    for (let i = 0; i < areaVertexStrings.length - 1; i++) {
+      const start = areaVertexStrings.at(i).split(',');
+      const end = areaVertexStrings.at(i + 1).split(',');
+      const xStart = Number(start.at(0));
+      const xEnd = Number(end.at(0));
+      if (xEnd <= xStart) {
+        continue;
+      }
+      // Construct four points
+      const third = `${xEnd},${zeroYValue}`;
+      const fourth = `${xStart},${zeroYValue}`;
+      replacementSubPathAreaStrings.push(`M${start}L${end}L${third}L${fourth}Z`);
+    }
+
+    areaGroup.selectAll("path")
+      .data(replacementSubPathAreaStrings)
+      .join("path")
+      .attr("d", d => d)
+      .attr("fill", areaFill)
+      .attr("opacity", areaOpacity)
+      .attr("aria-label", null)
+      .attr("role", null)
+      .attr("aria-roledescription", null);
+  }
+}
+
 const page = (title, svg) => `<!DOCTYPE html>
 <html>
 <head><meta charset="utf-8"><title>${title}</title>
@@ -85,6 +166,10 @@ for (const file of files) {
   try {
     const svg = toSVG(JSON.parse(await fs.readFile(file, 'utf8')));
     const name = path.basename(file, '.json') + '.html';
+    const { document } = new JSDOM(page(name, svg));
+
+    fixupD3(document);
+
     await fs.writeFile(path.join(outDir, name), page(name, svg));
     console.log(`ok    ${file} -> ${path.join(outDir, name)}`);
   } catch (err) {
