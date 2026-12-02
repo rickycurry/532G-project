@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 347,
+    "height": 353,
+    "viewBox": "0 0 347 353",
+    "plot_transform": "translate(48.28477631085024,39)",
+    "chart_palette": [
+      "#DB4437",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The number of pigs in idian states is generally quite low.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "state of India",
+        "y_value": "0.32 to 2.0",
+        "svg_x": "81 to 190",
+        "svg_y": "170.9090909090909 to 18.181818181818187"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='347' height='353' viewBox='0 0 347 353'><g transform='translate(48.28477631085024,39)'><rect x='81' y='170.9090909090909' width='18' height='29.090909090909093' fill='#DB4437' stroke='#ccc' stroke-width='1'/><rect x='121' y='173.63636363636363' width='18' height='26.363636363636374' fill='#DB4437' stroke='#ccc' stroke-width='1'/><rect x='141' y='163.63636363636363' width='18' height='36.363636363636374' fill='#DB4437' stroke='#ccc' stroke-width='1'/><rect x='21' y='169.0909090909091' width='18' height='30.909090909090907' fill='#DB4437' stroke='#ccc' stroke-width='1'/><rect x='41' y='151.8181818181818' width='18' height='48.18181818181819' fill='#DB4437' stroke='#ccc' stroke-width='1'/><rect x='61' y='83.63636363636364' width='18' height='116.36363636363636' fill='#DB4437' stroke='#ccc' stroke-width='1'/><rect x='101' y='135.45454545454544' width='18' height='64.54545454545456' fill='#DB4437' stroke='#ccc' stroke-width='1'/><rect x='181' y='150.9090909090909' width='18' height='49.09090909090909' fill='#DB4437' stroke='#ccc' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "There are however one anomoly withAssam which has approximately double the number of pigs than anywhere else.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "state of India: Assam",
+        "y_value": "2.1",
+        "svg_x": "1",
+        "svg_y": "9.090909090909104"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='347' height='353' viewBox='0 0 347 353'><g transform='translate(48.28477631085024,39)'><rect x='1' y='9.090909090909104' width='18' height='190.9090909090909' fill='#DB4437' stroke='#ccc' stroke-width='1'/><circle cx='19' cy='9.090909090909104' r='2' fill='#000' stroke='none'/></g></svg>"
+    }
+  ]
+}

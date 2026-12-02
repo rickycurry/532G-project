@@ -1,0 +1,63 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 336,
+    "viewBox": "0 0 346 336",
+    "plot_transform": "translate(72.69999999999999,82.5)",
+    "chart_palette": [
+      "#f2f2f2",
+      "#888",
+      "#fff"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "They is a steady increase until 2014",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "1.0",
+        "svg_x": 88.90832572761383,
+        "svg_y": 112.09090909090908
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='336' viewBox='0 0 346 336'><g transform='translate(72.69999999999999,82.5)'><path fill='#f2f2f2' d='M0,76.364L22.209,71.818L44.417,65.455L66.687,54.545L88.896,44.545' stroke='#f2f2f2' stroke-width='1'/><circle cx='88.896' cy='44.545' r='2' fill='#fff' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "It remains steady until 2016",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2016",
+        "y_value": "1.5",
+        "svg_x": 133.32572761383227,
+        "svg_y": 66.63636363636365
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='336' viewBox='0 0 346 336'><g transform='translate(72.69999999999999,82.5)'><path fill='#f2f2f2' d='M88.896,44.545L111.104,37.273L133.313,39.091' stroke='#f2f2f2' stroke-width='1'/><circle cx='133.313' cy='39.091' r='2' fill='#fff' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The we have a increase until 2018",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "2.0",
+        "svg_x": 177.80397525605923,
+        "svg_y": 21.181818181818187
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='336' viewBox='0 0 346 336'><g transform='translate(72.69999999999999,82.5)'><path fill='#f2f2f2' d='M133.313,39.091L155.583,20.909L177.791,12.727' stroke='#f2f2f2' stroke-width='1'/><circle cx='177.791' cy='12.727' r='2' fill='#fff' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "The we have a decline until 2019",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2019",
+        "y_value": "1.36",
+        "svg_x": 200,
+        "svg_y": 20.909
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='336' viewBox='0 0 346 336'><g transform='translate(72.69999999999999,82.5)'><path fill='#f2f2f2' d='M177.791,12.727L200,20.909' stroke='#f2f2f2' stroke-width='1'/><circle cx='200' cy='20.909' r='2' fill='#fff' stroke='#888' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

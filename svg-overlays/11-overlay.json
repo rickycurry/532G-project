@@ -1,0 +1,64 @@
+{
+  "chart_metadata": {
+    "width": 322,
+    "height": 282,
+    "viewBox": "0 0 322 282",
+    "plot_transform": "translate(61,42)",
+    "chart_palette": [
+      "#d95f02",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There is a positive correlation with the increasing year and total prescription in millions.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Total prescriptions in millions",
+        "svg_x": 100,
+        "svg_y": 30
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='282' viewBox='0 0 322 282'><g transform='translate(61,42)'><path fill='none' stroke='#d95f02' stroke-width='2' d='M0,54.55L15.414,55.117L30.785,42.45L46.157,44.133L61.529,38.3L76.943,32.283L92.314,21.433L107.686,32.3L123.057,38.533L138.471,36.983L153.843,33.35L169.215,11.883L184.586,9.433L200,30.117'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "After 2016 there is a strong rapid linear decline in the total prescription in millions",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Total prescriptions in millions",
+        "svg_x": 184.586,
+        "svg_y": 9.433
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='282' viewBox='0 0 322 282'><g transform='translate(61,42)'><path fill='none' stroke='#d95f02' stroke-width='2' d='M184.586,9.433L200,30.117'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "despite the 2014-16 2 year block having the most increase in total prescription in millions.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Total prescriptions in millions",
+        "svg_x": 153.843,
+        "svg_y": 33.35
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='282' viewBox='0 0 322 282'><g transform='translate(61,42)'><path fill='none' stroke='#d95f02' stroke-width='2' d='M138.471,36.983L153.843,33.35L169.215,11.883'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "The total highest prescription is just before 2016.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Total prescriptions in millions",
+        "svg_x": 153.843,
+        "svg_y": 33.35
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='282' viewBox='0 0 322 282'><g transform='translate(61,42)'><circle fill='#d95f02' stroke='#d95f02' stroke-width='2' cx='153.843' cy='33.35' r='3'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "chart_metadata": {
+    "width": 356,
+    "height": 438,
+    "viewBox": "0 0 356 438",
+    "plot_transform": "translate(68.4826983722081,68.11269837220809)",
+    "chart_palette": [
+      "#C9C9C9",
+      "#7F7F7F",
+      "#FFFFFF",
+      "#000",
+      "#e5e5e5",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "most of the employees seem to work in the utilities department with over 150,00",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Utilities (total)",
+        "y_value": "188834",
+        "svg_x": 221,
+        "svg_y": 11.16600000000001
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='356' height='438' viewBox='0 0 356 438'><g transform='translate(68.4826983722081,68.11269837220809)'><rect x='221' y='11.16600000000001' width='18' height='188.834' fill='#C9C9C9' stroke='#7F7F7F' stroke-width='1'/><line x1='221' y1='11.16600000000001' x2='221' y2='199.99999999999997' stroke='#7F7F7F' stroke-width='1' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "the majority of the rest of them working across three other departments",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Nuclear",
+        "y_value": "46809",
+        "svg_x": 141,
+        "svg_y": 153.19099999999997
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='356' height='438' viewBox='0 0 356 438'><g transform='translate(68.4826983722081,68.11269837220809)'><rect x='141' y='153.19099999999997' width='18' height='46.809000000000026' fill='#C9C9C9' stroke='#7F7F7F' stroke-width='1'/><rect x='41' y='154.20499999999998' width='18' height='45.795000000000016' fill='#C9C9C9' stroke='#7F7F7F' stroke-width='1'/><rect x='1' y='152.776' width='18' height='47.22399999999999' fill='#C9C9C9' stroke='#7F7F7F' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

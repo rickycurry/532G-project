@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 585,
+    "height": 382,
+    "viewBox": "0 0 585 382",
+    "plot_transform": "translate(311.5,37)",
+    "chart_palette": [
+      "#f2cf5b",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Wi fi speeds in Singapore are generally quite slow",
+      "fact_type": "general_trend",
+      "data_coordinates": {
+        "x_label": "hotel",
+        "y_value": "Expected Wi-Fi speed in Mbps",
+        "svg_x": 311.5,
+        "svg_y": 37
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='585' height='382' viewBox='0 0 585 382'><g transform='translate(311.5,37)' fill='#888' stroke='#888' stroke-width='1'><rect x='0' y='201' width='198.2857142857143' height='18'/><rect x='0' y='81' width='89.42857142857143' height='18'/><rect x='0' y='1' width='87.14285714285714' height='18'/><rect x='0' y='241' width='82.57142857142856' height='18'/><rect x='0' y='61' width='74' height='18'/><rect x='0' y='141' width='72.28571428571429' height='18'/><rect x='0' y='101' width='69.14285714285714' height='18'/><rect x='0' y='161' width='65.71428571428571' height='18'/><rect x='0' y='181' width='65.71428571428571' height='18'/><rect x='0' y='121' width='61.71428571428572' height='18'/><rect x='0' y='281' width='54.285714285714285' height='18'/><rect x='0' y='21' width='53.42857142857142' height='18'/><rect x='0' y='41' width='46' height='18'/><rect x='0' y='261' width='38.285714285714285' height='18'/><rect x='0' y='221' width='36.285714285714285' height='18'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "apart from the Marriott where speed appears to exceed all other venues",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Singapore Marriott Tang Plaza Hotel",
+        "y_value": "69.4",
+        "svg_x": 311.5,
+        "svg_y": 183
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='585' height='382' viewBox='0 0 585 382'><g transform='translate(311.5,37)' fill='#f2cf5b' stroke='#f2cf5b' stroke-width='1'><rect x='0' y='201' width='198.2857142857143' height='18'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 299,
+    "viewBox": "0 0 338 299",
+    "plot_transform": "translate(68.79999999999998,46)",
+    "chart_palette": [
+      "#e7298a",
+      "#888",
+      "#fff",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The general trend in the exchange rate of Singapore dollars to Euros is falling.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Exchange rate in Singapore dollars",
+        "svg_x": 100,
+        "svg_y": 100
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='299' viewBox='0 0 338 299'><g transform='translate(68.79999999999998,46)'><path fill='#e7298a' stroke='#fff' stroke-width='1' d='M0,16.364L19.989,35.455L39.978,40.909L59.967,53.636L80.011,49.091L100,47.273L119.989,60.909L139.978,60.909L160.022,58.182L180.011,55.455L200,60.909L200,200L180.011,200L160.022,200L139.978,200L119.989,200L100,200L80.011,200L59.967,200L39.978,200L19.989,200L0,200Z'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Apart from a couple of peaks in 2014 and 2018",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "2018",
+        "svg_x": 100,
+        "svg_y": 100
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='299' viewBox='0 0 338 299'><g transform='translate(68.79999999999998,46)'><circle fill='#e7298a' stroke='#fff' stroke-width='1' cx='100' cy='47.273' r='3'/><circle fill='#e7298a' stroke='#fff' stroke-width='1' cx='180.011' cy='55.455' r='3'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "the rate has fallen from 2.0 in 2010, to 1.5 in 2019.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "1.5",
+        "svg_x": 20,
+        "svg_y": 18.181818181818187
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='299' viewBox='0 0 338 299'><g transform='translate(68.79999999999998,46)'><line stroke='#e7298a' stroke-width='2' x1='20' y1='18.181818181818187' x2='20' y2='100'/><circle fill='#e7298a' stroke='#fff' stroke-width='1' cx='20' cy='18.181818181818187' r='3'/></g></svg>"
+    }
+  ]
+}

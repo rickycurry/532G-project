@@ -1,0 +1,28 @@
+{
+  "chart_metadata": {
+    "width": 381,
+    "height": 318,
+    "viewBox": "0 0 381 318",
+    "plot_transform": "translate(57.9,55)",
+    "chart_palette": [
+      "#F4B400",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The over 65 category in Singapore has grown steadily",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "1970",
+        "y_value": "0.034",
+        "svg_x": 0,
+        "svg_y": 157.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='381' height='318' viewBox='0 0 381 318'><g transform='translate(57.9,55)'><path fill='none' stroke='#F4B400' stroke-width='2' d='M0,157.5L40.811,138.75L81.634,125L102.039,118.75L122.445,110L126.535,108.75L130.614,107.5L134.693,107.5L138.772,102.5L142.862,98.75L146.941,95L151.02,93.75L155.099,91.25L159.189,90L163.268,87.5L167.346,83.75L171.425,76.25L175.515,68.75L179.594,60L183.673,52.5L187.752,45L191.842,37.5L195.921,28.75L200,20'/></g></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "chart_metadata": {
+    "width": 589,
+    "height": 412,
+    "viewBox": "0 0 589 412",
+    "plot_transform": "translate(162.5,75)",
+    "chart_palette": [
+      "#52689e",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#000",
+      "#f0f0f0",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Burkina Faso is the country with the lowest literacy rate",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Burkina Faso",
+        "y_value": "0.29",
+        "svg_x": 162.5,
+        "svg_y": 231.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='589' height='412' viewBox='0 0 589 412'><g transform='translate(162.5,75)'><rect x='162.5' y='231.5' width='96.66666666666667' height='18' fill='#52689e' stroke='#cbcbcb' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "with just under 30% of the over 15 population able to read",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Burkina Faso",
+        "y_value": "0.29",
+        "svg_x": 162.5,
+        "svg_y": 231.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='589' height='412' viewBox='0 0 589 412'><g transform='translate(162.5,75)'><rect x='162.5' y='231.5' width='96.66666666666667' height='18' fill='#52689e' stroke='#cbcbcb' stroke-width='1'/><circle cx='211.83333333333334' cy='241.5' r='3' fill='#52689e' stroke='#52689e' stroke-width='2'/><line x1='162.5' y1='231.5' x2='211.83333333333334' y2='241.5' stroke='#cbcbcb' stroke-width='1' stroke-dasharray='4,4'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 292,
+    "viewBox": "0 0 346 292",
+    "plot_transform": "translate(72.69999999999999,52)",
+    "chart_palette": [
+      "#7570b3",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Air cargo at the airport trend is consistent over the period 2010 to 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010 to 2018",
+        "y_value": "variable",
+        "svg_x": "0,22.209,44.417,66.687,88.896,111.104,133.313,155.583,177.791,200",
+        "svg_y": "22.5,41.667,37.5,38.333,30,30,26.667,11.667,16.667,30"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='292' viewBox='0 0 346 292'><g transform='translate(72.69999999999999,52)'><path fill='none' stroke='#7570b3' stroke-width='2' d='M0,22.5L22.209,41.667L44.417,37.5L66.687,38.333L88.896,30L111.104,30L133.313,26.667L155.583,11.667L177.791,16.667L200,30'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "An initial decline to below 2million tonnes in 2011 did not really recover until 2014 where it remained above 2 million tonnes.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2011 vs 2014",
+        "y_value": "below 2.0 vs above 2.0",
+        "svg_x": "22.209,44.417",
+        "svg_y": "41.667,37.5"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='292' viewBox='0 0 346 292'><g transform='translate(72.69999999999999,52)'><rect fill='#7570b3' stroke='#7570b3' stroke-width='2' x='22.209' y='41.667' width='22.208' height='22.208'/><rect fill='#7570b3' stroke='#7570b3' stroke-width='2' x='44.417' y='37.5' width='22.208' height='22.208'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "It peaked around 2017 at about 2.3 mill tonnes which was a record and then return towards the 2 million tons at the end of the period.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2017 to 2018",
+        "y_value": "2.3 to 2.0",
+        "svg_x": "177.791,200",
+        "svg_y": "16.667,30"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='292' viewBox='0 0 346 292'><g transform='translate(72.69999999999999,52)'><path fill='none' stroke='#7570b3' stroke-width='2' d='M177.791,16.667L200,30'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 308,
+    "viewBox": "0 0 346 308",
+    "plot_transform": "translate(72.69999999999999,53.29999999999998)",
+    "chart_palette": [
+      "#D64550",
+      "#C8C6C4",
+      "#605E5C",
+      "#252423",
+      "#000",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "This is a line graph",
+      "fact_type": "chart_type",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Revenue in million U.S. dollars"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='308' viewBox='0 0 346 308'><g transform='translate(72.69999999999999,53.29999999999998)'><path fill='none' stroke='#D64550' stroke-width='3' stroke-linecap='round' d='M0,7.977L15.414,5.189L30.785,37.614L46.157,35.509L61.529,9.223L76.943,43.957L92.314,31.669L107.686,11.374L123.057,8.997L138.471,12.677L153.843,15.834L169.215,46.846L184.586,73.423L200,129.226'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "regarding the operating revenue (in us dollars) for the airline air Wisconsin",
+      "fact_type": "context",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Revenue in million U.S. dollars"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='308' viewBox='0 0 346 308'><g transform='translate(72.69999999999999,53.29999999999998)'><rect fill='#D6D6D6' width='200' height='200' x='0.5' y='0.5'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "2004-2017",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Revenue in million U.S. dollars"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='308' viewBox='0 0 346 308'><g transform='translate(72.69999999999999,53.29999999999998)'><path fill='none' stroke='#D64550' stroke-width='3' stroke-linecap='round' d='M0,7.977L15.414,5.189L30.785,37.614L46.157,35.509L61.529,9.223L76.943,43.957L92.314,31.669L107.686,11.374L123.057,8.997L138.471,12.677L153.843,15.834L169.215,46.846L184.586,73.423L200,129.226'/></g></svg>"
+    }
+  ]
+}

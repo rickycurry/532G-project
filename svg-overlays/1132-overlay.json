@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 471,
+    "height": 473,
+    "viewBox": "0 0 471 473",
+    "plot_transform": "translate(186.21854727741453,187)",
+    "chart_palette": [
+      "#bf5b17",
+      "#888",
+      "#fff",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Using for gps",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Getting directions/GPS Navigation",
+        "y_value": "0.87",
+        "svg_x": 100,
+        "svg_y": 81
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='471' height='473' viewBox='0 0 471 473'><g transform='translate(186.21854727741453,187)'><rect x='100' y='81' width='193.33333333333334' height='18' fill='#bf5b17' stroke='#bf5b17' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Taking photos",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Taking photographs",
+        "y_value": "0.78",
+        "svg_x": 100,
+        "svg_y": 161
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='471' height='473' viewBox='0 0 471 473'><g transform='translate(186.21854727741453,187)'><rect x='100' y='161' width='173.33333333333334' height='18' fill='#bf5b17' stroke='#bf5b17' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "translating foreign languages being the least popular",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Translating foreign languages",
+        "y_value": "0.29",
+        "svg_x": 100,
+        "svg_y": 181
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='471' height='473' viewBox='0 0 471 473'><g transform='translate(186.21854727741453,187)'><rect x='100' y='181' width='64.44444444444444' height='18' fill='#bf5b17' stroke='#bf5b17' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

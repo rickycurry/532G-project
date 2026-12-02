@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chart Caption Overlay Preview</title>
+  <style>
+    :root {
+      --bg: #18181b;
+      --panel: #27272a;
+      --border: #3f3f46;
+      --text: #f4f4f5;
+      --accent: #f59e0b;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+      width: 100%;
+      max-width: 820px;
+      background: var(--panel);
+      padding: 1.25rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      box-sizing: border-box;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      font-size: 0.85rem;
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .control-group label {
+      font-weight: 600;
+      color: #a1a1aa;
+    }
+
+    input[type="file"] {
+      background: #18181b;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.5rem;
+      font-size: 0.85rem;
+    }
+
+    .chart-stage {
+      display: grid;
+      place-items: center;
+      background: #6e6e77;
+      padding: 1.25rem;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      min-width: 300px;
+      min-height: 200px;
+    }
+
+    .chart-stage > svg {
+      grid-area: 1 / 1;
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .base-chart .chart-data-dimmable {
+      transition: opacity 0.2s ease, filter 0.2s ease;
+    }
+
+    .base-chart.dimming-active .chart-data-dimmable {
+      opacity: 0.4;
+      filter: grayscale(35%);
+    }
+
+    .overlay-layer {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    .overlay-layer.active {
+      opacity: 1;
+    }
+
+    .caption-box {
+      width: 100%;
+      max-width: 820px;
+      box-sizing: border-box;
+      font-size: 1.15rem;
+      line-height: 1.7;
+      background: var(--panel);
+      padding: 1.25rem 1.5rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      min-height: 3.5rem;
+    }
+
+    .caption-segment {
+      cursor: pointer;
+      padding: 2px 5px;
+      border-radius: 4px;
+      border-bottom: 2px dashed var(--accent);
+      transition: background-color 0.15s ease;
+    }
+
+    .caption-segment:hover,
+    .caption-segment.active {
+      background-color: rgba(245, 158, 11, 0.25);
+      color: #fff;
+    }
+
+    .status {
+      font-size: 0.85rem;
+      color: #a1a1aa;
+      max-width: 820px;
+      text-align: center;
+    }
+
+    .status.error {
+      color: #f87171;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="controls">
+    <div class="control-group">
+      <label for="overlay-file">Select Overlay JSON ([id]-overlay.json)</label>
+      <input type="file" id="overlay-file" accept=".json" />
+    </div>
+  </div>
+
+  <div id="status" class="status">Loading L2L3_captions.json...</div>
+
+  <div id="chart-stage" class="chart-stage"></div>
+  <div id="caption-box" class="caption-box"></div>
+
+  <script>
+    const CAPTIONS_URL = "./L2L3_captions.json";
+    const CHARTS_DIR = "./charts-html";
+
+    const state = {
+      captionsDataset: null,
+      captionsLoadError: null
+    };
+
+    const statusEl = document.getElementById("status");
+    const chartStage = document.getElementById("chart-stage");
+    const captionBox = document.getElementById("caption-box");
+
+    function setStatus(msg, isError = false) {
+      statusEl.textContent = msg;
+      statusEl.className = isError ? "status error" : "status";
+    }
+
+    function escapeXml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function parseJsonSafe(rawText) {
+      const cleaned = rawText
+        .replace(/^\uFEFF/, "")
+        .replace(/^```(?:json)?\s*/i, "")
+        .replace(/```\s*$/, "")
+        .trim();
+
+      let inString = false;
+      let escaped = false;
+      let fixed = "";
+
+      for (let i = 0; i < cleaned.length; i++) {
+        const ch = cleaned[i];
+        const code = ch.charCodeAt(0);
+
+        if (escaped) {
+          fixed += ch;
+          escaped = false;
+          continue;
+        }
+
+        if (ch === "\\" && inString) {
+          fixed += ch;
+          escaped = true;
+          continue;
+        }
+
+        if (ch === '"') {
+          inString = !inString;
+          fixed += ch;
+          continue;
+        }
+
+        if (inString && code < 0x20) {
+          if (ch === "\n") fixed += "\\n";
+          else if (ch === "\r") fixed += "\\r";
+          else if (ch === "\t") fixed += "\\t";
+          else fixed += "\\u" + code.toString(16).padStart(4, "0");
+        } else {
+          fixed += ch;
+        }
+      }
+
+      let parsed = JSON.parse(fixed);
+      if (typeof parsed === "string") {
+        parsed = JSON.parse(parsed);
+      }
+      return parsed;
+    }
+
+    function extractChartIdFromOverlayFilename(fileName) {
+      if (!fileName) return null;
+      const match = fileName.match(/^(.+?)-overlay\.json$/i);
+      const base = match ? match[1] : fileName.replace(/\.json$/i, "");
+      const numMatch = base.match(/(\d+)/);
+      return numMatch ? numMatch[1] : base.trim();
+    }
+
+    function normalizeId(value) {
+      if (value === null || value === undefined) return "";
+      const str = String(value).trim().replace(/\.(html?|svg)$/i, "");
+      const numMatch = str.match(/(\d+)/);
+      return numMatch ? numMatch[1] : str.toLowerCase();
+    }
+
+    function extractCaptionFromDataset(dataset, chartId) {
+      if (!dataset || !chartId) return null;
+      const targetId = normalizeId(chartId);
+
+      if (Array.isArray(dataset)) {
+        const record = dataset.find(
+          (item) => item && normalizeId(item.img_id) === targetId
+        );
+        return record?.caption_L2L3 ?? null;
+      }
+
+      if (typeof dataset === "object") {
+        if (dataset[targetId]?.caption_L2L3) {
+          return dataset[targetId].caption_L2L3;
+        }
+        for (const [key, val] of Object.entries(dataset)) {
+          if (normalizeId(key) === targetId && val?.caption_L2L3) {
+            return val.caption_L2L3;
+          }
+        }
+      }
+
+      return null;
+    }
+
+    function buildOverlaySvgString(item, meta = {}, baseSvgEl = null) {
+      const raw = typeof item.overlay_svg === "string" ? item.overlay_svg.trim() : "";
+      if (/<svg[\s>]/i.test(raw)) {
+        return raw.replace(/\\"/g, '"');
+      }
+
+      const w = parseFloat(meta.width || baseSvgEl?.getAttribute("width") || 351);
+      const h = parseFloat(meta.height || baseSvgEl?.getAttribute("height") || 333);
+      const viewBox = meta.viewBox || baseSvgEl?.getAttribute("viewBox") || `0 0 ${w} ${h}`;
+      const plotGroup = baseSvgEl?.querySelector("g[transform]");
+      const transform = meta.plot_transform || plotGroup?.getAttribute("transform") || "translate(0,0)";
+
+      const coords = item.data_coordinates || {};
+      const x = Number.isFinite(Number(coords.svg_x)) ? Number(coords.svg_x) : 100;
+      const y = Number.isFinite(Number(coords.svg_y)) ? Number(coords.svg_y) : 100;
+      const labelText = escapeXml(
+        raw.replace(/[\r\n]+/g, " ").trim() ||
+        `${coords.x_label || ""}${coords.y_value ? ` (${coords.y_value})` : ""}`
+      );
+
+      const factType = (item.fact_type || "").toLowerCase();
+      const clampedX = Math.max(10, Math.min(w - 140, x + 6));
+      const clampedY = Math.max(16, Math.min(h - 10, y - 6));
+
+      let shapes = "";
+      if (factType === "minimum" || factType === "maximum" || factType === "point_value") {
+        shapes = `
+          <line x1='${x}' y1='0' x2='${x}' y2='200' stroke='#fff' stroke-width='1.3' stroke-dasharray='3,2'/>
+          <circle cx='${x}' cy='${y}' r='4.5' fill='#bf5b17' stroke='#fff' stroke-width='1.2'/>
+        `;
+      } else if (factType === "comparison") {
+        shapes = `
+          <rect x='${Math.max(0, x - 12)}' y='${Math.max(0, y - 12)}' width='24' height='24' fill='#bf5b17' fill-opacity='0.22' stroke='#fff' stroke-width='1.5'/>
+          <circle cx='${x}' cy='${y}' r='4' fill='#bf5b17' stroke='#fff' stroke-width='1'/>
+        `;
+      } else {
+        shapes = `
+          <line x1='0' y1='${y}' x2='260' y2='${y}' stroke='#fff' stroke-width='1.3' stroke-dasharray='4,2'/>
+          <circle cx='${x}' cy='${y}' r='4' fill='#bf5b17' stroke='#fff' stroke-width='1'/>
+        `;
+      }
+
+      return `<svg xmlns='http://www.w3.org/2000/svg' width='${w}' height='${h}' viewBox='${escapeXml(viewBox)}'><g transform='${escapeXml(transform)}'>${shapes}<rect x='${clampedX - 3}' y='${clampedY - 10}' width='${Math.max(60, labelText.length * 5.4)}' height='14' rx='2' fill='#111827' fill-opacity='0.85'/><text x='${clampedX}' y='${clampedY}' font-family='sans-serif' font-size='9.5px' font-weight='bold' fill='#fff'>${labelText}</text></g></svg>`;
+    }
+
+    function findSegmentSpan(caption, segment) {
+      if (!segment || !caption) return null;
+
+      const exactIdx = caption.indexOf(segment);
+      if (exactIdx !== -1) {
+        return { start: exactIdx, end: exactIdx + segment.length };
+      }
+
+      try {
+        const pattern = segment
+          .trim()
+          .replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+          .replace(/\s+/g, "\\s+")
+          .replace(/['’]/g, "['’]")
+          .replace(/["“”]/g, '["“”]')
+          .replace(/[-–—]/g, "[-–—]");
+
+        const match = new RegExp(pattern, "i").exec(caption);
+        return match ? { start: match.index, end: match.index + match[0].length } : null;
+      } catch (e) {
+        console.warn("Regex fallback failed for segment:", segment, e);
+        return null;
+      }
+    }
+
+    function normalizeSvgDimensions(svgEl, fallbackMeta = {}) {
+      const w = svgEl.getAttribute("width") || fallbackMeta.width;
+      const h = svgEl.getAttribute("height") || fallbackMeta.height;
+      if (!svgEl.getAttribute("viewBox") && w && h) {
+        svgEl.setAttribute("viewBox", `0 0 ${parseFloat(w)} ${parseFloat(h)}`);
+      }
+    }
+
+    /**
+     * Marks only leaf data-encoding chart elements (bars, lines, points, areas, paths)
+     * as dimmable while leaving axes, titles, and non-data elements untouched,
+     * and avoiding compounded opacity on nested containers.
+     */
+    function markChartDataElements(svgEl) {
+      const dataSelectors = [
+        ".mark-rect",
+        ".mark-line",
+        ".mark-symbol",
+        ".mark-area",
+        ".mark-path",
+        ".mark-rule.role-mark",
+        "[role='graphics-symbol']",
+        "[aria-roledescription='bar']",
+        "[aria-roledescription='line']",
+        "[aria-roledescription='point']",
+        "[aria-roledescription='area']"
+      ];
+
+      const isExcluded = (el) =>
+        Boolean(
+          el.closest(".role-axis, .role-title, .mark-group.role-axis, .mark-group.role-title")
+        );
+
+      const candidates = svgEl.querySelectorAll(dataSelectors.join(","));
+      candidates.forEach((el) => {
+        if (!isExcluded(el)) {
+          el.classList.add("chart-data-dimmable");
+        }
+      });
+
+      // Fallback for plain/non-Vega SVGs without Vega role/mark classes:
+      // target geometric primitives outside text/axis/title groups.
+      if (svgEl.querySelectorAll(".chart-data-dimmable").length === 0) {
+        svgEl.querySelectorAll("path, rect, circle, ellipse, polygon, polyline").forEach((el) => {
+          if (!isExcluded(el) && !el.classList.contains("background")) {
+            el.classList.add("chart-data-dimmable");
+          }
+        });
+      }
+
+      // Keep only leaf dimmable nodes so parent and child never multiply opacity
+      svgEl.querySelectorAll(".chart-data-dimmable").forEach((el) => {
+        if (el.querySelector(".chart-data-dimmable")) {
+          el.classList.remove("chart-data-dimmable");
+        }
+      });
+    }
+
+    async function loadCaptionsDataset() {
+      try {
+        const res = await fetch(CAPTIONS_URL, { cache: "no-store" });
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status} loading ${CAPTIONS_URL}`);
+        }
+        const rawText = await res.text();
+        state.captionsDataset = parseJsonSafe(rawText);
+        state.captionsLoadError = null;
+        setStatus(`Ready. Select an [id]-overlay.json file (captions loaded from ${CAPTIONS_URL}).`);
+      } catch (err) {
+        state.captionsLoadError = err.message;
+        setStatus(
+          `Failed to load ${CAPTIONS_URL}: ${err.message}. Serve this folder over HTTP (e.g. python3 -m http.server).`,
+          true
+        );
+      }
+    }
+
+    function renderView(chartId, htmlString, caption, annotationsJson) {
+      chartStage.innerHTML = "";
+      captionBox.innerHTML = "";
+
+      const parser = new DOMParser();
+      const htmlDoc = parser.parseFromString(htmlString, "text/html");
+      const baseSvg = htmlDoc.querySelector("svg");
+      if (!baseSvg) {
+        throw new Error(`No <svg> found inside ${CHARTS_DIR}/${chartId}.html.`);
+      }
+
+      const importedBase = document.importNode(baseSvg, true);
+      normalizeSvgDimensions(importedBase, annotationsJson.chart_metadata);
+      importedBase.classList.add("base-chart");
+      markChartDataElements(importedBase);
+      chartStage.appendChild(importedBase);
+
+      const baseViewBox = importedBase.getAttribute("viewBox");
+      const meta = annotationsJson.chart_metadata || {};
+      const annotations = Array.isArray(annotationsJson)
+        ? annotationsJson
+        : (annotationsJson.annotations || []);
+
+      const overlayMap = new Map();
+      let xmlErrors = 0;
+
+      annotations.forEach((item, idx) => {
+        const id = item.id ?? idx;
+        const svgMarkup = buildOverlaySvgString(item, meta, importedBase);
+        const svgDoc = parser.parseFromString(svgMarkup, "text/html");
+        const overlaySvg = svgDoc.querySelector("svg");
+
+        if (!overlaySvg) {
+          xmlErrors++;
+          return;
+        }
+
+        const importedOverlay = document.importNode(overlaySvg, true);
+        if (!importedOverlay.getAttribute("viewBox") && baseViewBox) {
+          importedOverlay.setAttribute("viewBox", baseViewBox);
+        }
+        importedOverlay.classList.add("overlay-layer");
+        chartStage.appendChild(importedOverlay);
+        overlayMap.set(id, importedOverlay);
+      });
+
+      const located = [];
+      annotations.forEach((item, idx) => {
+        const id = item.id ?? idx;
+        const span = findSegmentSpan(caption, item.caption_segment);
+        if (span) {
+          located.push({ id, ...span });
+        }
+      });
+
+      located.sort((a, b) => a.start - b.start);
+      const cleanSegments = [];
+      let lastEnd = 0;
+      for (const seg of located) {
+        if (seg.start >= lastEnd) {
+          cleanSegments.push(seg);
+          lastEnd = seg.end;
+        }
+      }
+
+      let activeCount = 0;
+      const syncBaseChartDimming = () => {
+        importedBase.classList.toggle("dimming-active", activeCount > 0);
+      };
+
+      let cursor = 0;
+      cleanSegments.forEach((seg) => {
+        if (seg.start > cursor) {
+          captionBox.appendChild(document.createTextNode(caption.slice(cursor, seg.start)));
+        }
+
+        const spanEl = document.createElement("span");
+        spanEl.className = "caption-segment";
+        spanEl.textContent = caption.slice(seg.start, seg.end);
+
+        let isActive = false;
+        const activate = () => {
+          if (!isActive) {
+            isActive = true;
+            activeCount++;
+            syncBaseChartDimming();
+          }
+          spanEl.classList.add("active");
+          overlayMap.get(seg.id)?.classList.add("active");
+        };
+        const deactivate = () => {
+          if (isActive) {
+            isActive = false;
+            activeCount = Math.max(0, activeCount - 1);
+            syncBaseChartDimming();
+          }
+          spanEl.classList.remove("active");
+          overlayMap.get(seg.id)?.classList.remove("active");
+        };
+
+        spanEl.addEventListener("mouseenter", activate);
+        spanEl.addEventListener("mouseleave", deactivate);
+        spanEl.tabIndex = 0;
+        spanEl.addEventListener("focus", activate);
+        spanEl.addEventListener("blur", deactivate);
+
+        captionBox.appendChild(spanEl);
+        cursor = seg.end;
+      });
+
+      if (cursor < caption.length) {
+        captionBox.appendChild(document.createTextNode(caption.slice(cursor)));
+      }
+
+      setStatus(
+        `Previewing ${CHARTS_DIR}/${chartId}.html — ${cleanSegments.length}/${annotations.length} text segments matched, ${overlayMap.size} overlays ready` +
+          (xmlErrors ? ` (${xmlErrors} SVG XML warnings).` : ".")
+      );
+    }
+
+    document.getElementById("overlay-file").addEventListener("change", async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+
+      try {
+        if (!state.captionsDataset) {
+          await loadCaptionsDataset();
+        }
+        if (!state.captionsDataset) {
+          throw new Error(state.captionsLoadError || `Unable to load ${CAPTIONS_URL}`);
+        }
+
+        const annotationsJson = parseJsonSafe(await file.text());
+        const chartId = extractChartIdFromOverlayFilename(file.name);
+        if (!chartId) {
+          throw new Error(`Could not extract chart id from "${file.name}".`);
+        }
+
+        const caption = extractCaptionFromDataset(state.captionsDataset, chartId);
+        if (caption === null) {
+          throw new Error(`No "caption_L2L3" found for img_id "${chartId}" in ${CAPTIONS_URL}.`);
+        }
+
+        const chartUrl = `${CHARTS_DIR}/${chartId}.html`;
+        const chartRes = await fetch(chartUrl, { cache: "no-store" });
+        if (!chartRes.ok) {
+          throw new Error(`HTTP ${chartRes.status} fetching ${chartUrl}`);
+        }
+        const htmlContent = await chartRes.text();
+
+        renderView(chartId, htmlContent, caption, annotationsJson);
+      } catch (err) {
+        setStatus(`Error: ${err.message}`, true);
+      }
+    });
+
+    loadCaptionsDataset();
+  </script>
+</body>
+</html>

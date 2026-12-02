@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 377,
+    "height": 297,
+    "viewBox": "0 0 377 297",
+    "plot_transform": "translate(88.29999999999998,57)",
+    "chart_palette": [
+      "#fcbfd2",
+      "#ddd",
+      "#888",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Looking at the Line chart I can see that there is an upwards trend in revenue from 2006 to 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Revenue in billion U.S. dollars",
+        "svg_x": 0,
+        "svg_y": 57.771
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='377' height='297' viewBox='0 0 377 297'><g transform='translate(88.29999999999998,57)'><path fill='none' stroke='#fcbfd2' stroke-width='2' d='M0,57.771L16.655,50.629L33.311,47.2L50.011,48.686L66.667,48.571L83.322,44.857L99.977,40.571L116.678,40L133.333,37.371L149.989,29.257L166.644,21.714L183.345,14.857L200,7.429'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "I can clearly see that from 2014 revenue started to sore but were steadily rising every year.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Revenue in billion U.S. dollars",
+        "svg_x": 133.333,
+        "svg_y": 37.371
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='377' height='297' viewBox='0 0 377 297'><g transform='translate(88.29999999999998,57)'><circle fill='#fcbfd2' stroke='#fcbfd2' stroke-width='2' cx='133.333' cy='37.371' r='2'/><path fill='none' stroke='#fcbfd2' stroke-width='2' d='M133.333,37.371L149.989,29.257L166.644,21.714L183.345,14.857L200,7.429'/></g></svg>"
+    }
+  ]
+}

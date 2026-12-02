@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 297,
+    "viewBox": "0 0 338 297",
+    "plot_transform": "translate(68.79999999999998,42.5)",
+    "chart_palette": [
+      "#d95f02",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Mail ru groups revenue in rubles over years 2010 to 2019 has significantly increased from 10000 to 84000",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "10000",
+        "svg_x": 22.209,
+        "svg_y": 166.189
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='297' viewBox='0 0 338 297'><g transform='translate(68.79999999999998,42.5)'><path fill='#d95f02' d='M22.209,166.189L44.417,152.998L66.687,130.744L88.896,127.316L111.104,117.273L133.313,104.998L155.583,72.291L177.791,41.858L200,5.193L200,200L177.791,200L155.583,200L133.313,200L111.104,200L88.896,200L66.687,200L44.417,200L22.209,200L0,200Z'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Mail ru groups revenue in rubles over years 2010 to 2019 has significantly increased from 10000 to 84000",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2019",
+        "y_value": "84000",
+        "svg_x": 200,
+        "svg_y": 5.193
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='297' viewBox='0 0 338 297'><g transform='translate(68.79999999999998,42.5)'><path fill='#d95f02' d='M0,200L22.209,200L44.417,200L66.687,200L88.896,200L111.104,200L133.313,200L155.583,200L177.791,200L200,200L200,5.193L177.791,41.858L155.583,72.291L133.313,104.998L111.104,117.273L88.896,127.316L66.687,130.744L44.417,152.998L22.209,166.189L0,178.084Z'/></g></svg>"
+    }
+  ]
+}

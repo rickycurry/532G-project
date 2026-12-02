@@ -1,0 +1,38 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 314,
+    "viewBox": "0 0 346 314",
+    "plot_transform": "translate(72.69999999999999,65.5)",
+    "chart_palette": [
+      "#666666",
+      "#7F7F7F",
+      "#FFFFFF",
+      "#e5e5e5",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There is no pattern it's very up and down",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Month",
+        "y_value": "Passenger cars in thousands"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='314' viewBox='0 0 346 314'><g transform='translate(72.69999999999999,65.5)'><path fill='#666666' stroke='#666666' stroke-width='1' d='M0,3.143L16.986,66.357L33.973,12.214L83.836,51.071L100.822,40.829L117.808,25.45L133.151,14.129L150.137,45.579L166.575,65.257L183.562,19L200,10.871L200,200L183.562,200L166.575,200L150.137,200L133.151,200L117.808,200L100.822,200L83.836,200L33.973,200L16.986,200L0,200Z'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "There isn't really a pattern",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Month",
+        "y_value": "Passenger cars in thousands"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='314' viewBox='0 0 346 314'><g transform='translate(72.69999999999999,65.5)'><path fill='#666666' stroke='#666666' stroke-width='1' d='M0,3.143L16.986,66.357L33.973,12.214L83.836,51.071L100.822,40.829L117.808,25.45L133.151,14.129L150.137,45.579L166.575,65.257L183.562,19L200,10.871L200,200L183.562,200L166.575,200L150.137,200L133.151,200L117.808,200L100.822,200L83.836,200L33.973,200L16.986,200L0,200Z'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "chart_metadata": {
+    "width": 322,
+    "height": 295,
+    "viewBox": "0 0 322 295",
+    "plot_transform": "translate(61,40.53553390593274)",
+    "chart_palette": [
+      "#ffff99",
+      "#888",
+      "#fff"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There was a marked decline in deaths for many people afyer 1940.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Life expectancy in years",
+        "svg_x": 111.10880131962331,
+        "svg_y": 35.275
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='295' viewBox='0 0 322 295'><g transform='translate(61,40.53553390593274)'><path fill='#ffff99' d='M111.10880131962331,35.275L118.519,29.225L125.925,25.525L133.332,24.275L140.739,24.1L148.149,23.25L155.556,23.175L162.963,22.125L170.369,18.2L177.78,13.5L185.187,11.1L192.593,7.125L200,3.85L200,200L192.593,200L185.187,200L177.78,200L170.369,200L162.963,200L155.556,200L148.149,200L140.739,200L133.332,200L125.925,200L118.519,200L111.10880131962331,200Z' fill='#ffff99' stroke='#888' stroke-width='1' opacity='1'/></g></svg>"
+    }
+  ]
+}

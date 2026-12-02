@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 348,
+    "viewBox": "0 0 330 348",
+    "plot_transform": "translate(64.9,42)",
+    "chart_palette": [
+      "#8ca252",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Chile is the biggest distributer of copper shown by a significant margin",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Chile",
+        "y_value": "0.285",
+        "svg_x": 41,
+        "svg_y": 10.000000000000009
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='348' viewBox='0 0 330 348'><g transform='translate(64.9,42)'><rect x='41' y='10.000000000000009' width='18' height='190' fill='#8ca252' stroke='#8ca252' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "distributing more than double the amount of it's closest competitor",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Chile",
+        "y_value": "0.285",
+        "svg_x": 41,
+        "svg_y": 10.000000000000009
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='348' viewBox='0 0 330 348'><g transform='translate(64.9,42)'><rect x='41' y='10.000000000000009' width='18' height='190' fill='#8ca252' stroke='#8ca252' stroke-width='1'/><rect x='121' y='59.33333333333333' width='18' height='140.66666666666669' fill='#8ca252' stroke='#8ca252' stroke-width='1'/><line x1='41' y1='10.000000000000009' x2='121' y2='59.33333333333333' stroke='#888' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

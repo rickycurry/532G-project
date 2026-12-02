@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 361,
+    "height": 341,
+    "viewBox": "0 0 361 341",
+    "plot_transform": "translate(80.5,100.77499074759311)",
+    "chart_palette": [
+      "#386cb0",
+      "#888",
+      "#fff",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The Value of ginger, saffron, turmeric, thyme, bay leaves and curry was at its highest in 2020.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2020",
+        "y_value": "100,000",
+        "svg_x": 200,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='361' height='341' viewBox='0 0 361 341'><g transform='translate(80.5,100.77499074759311)'><circle cx='200' cy='0' r='5' fill='#386cb0' stroke='none'/><line x1='200' y1='0' x2='200' y2='200' stroke='#fff' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "It was double the value in 2020 than it was during 2008.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "50,000",
+        "svg_x": 160,
+        "svg_y": 40
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='361' height='341' viewBox='0 0 361 341'><g transform='translate(80.5,100.77499074759311)'><rect x='160' y='40' width='10' height='120' fill='#386cb0' stroke='none'/><line x1='160' y1='40' x2='160' y2='200' stroke='#fff' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

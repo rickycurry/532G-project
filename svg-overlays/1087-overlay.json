@@ -1,0 +1,46 @@
+{
+  "chart_metadata": {
+    "width": 382,
+    "height": 288,
+    "viewBox": "0 0 382 288",
+    "plot_transform": "translate(104.7,37)",
+    "chart_palette": [
+      "#7b4173",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "In 2018, Russia produced the highest value of diamonds at around 0.22.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Russia",
+        "y_value": "0.22"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='382' height='288' viewBox='0 0 382 288'><g transform='translate(104.7,37)'><rect x='0' y='141' width='195.7142857142857' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The country that produced the second highest value of diamonds was Botswana at around 0.24.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Botswana",
+        "y_value": "0.24"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='382' height='288' viewBox='0 0 382 288'><g transform='translate(104.7,37)'><rect x='0' y='41' width='173.57142857142856' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/><rect x='0' y='141' width='195.7142857142857' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The graph shows nine countries produced the highest value of diamonds compared to other countries.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Other countries",
+        "y_value": "0.038"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='382' height='288' viewBox='0 0 382 288'><g transform='translate(104.7,37)'><rect x='0' y='121' width='27.142857142857142' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/><rect x='0' y='141' width='195.7142857142857' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/><rect x='0' y='41' width='173.57142857142856' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/><rect x='0' y='61' width='102.85714285714285' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/><rect x='0' y='161' width='60.71428571428571' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/><rect x='0' y='1' width='60' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/><rect x='0' y='101' width='55.71428571428571' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/><rect x='0' y='81' width='18.57142857142857' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/><rect x='0' y='181' width='10.714285714285712' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/><rect x='0' y='21' width='9.285714285714285' height='18' fill='#7b4173' stroke='#7b4173' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

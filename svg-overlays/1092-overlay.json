@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 302,
+    "viewBox": "0 0 338 302",
+    "plot_transform": "translate(68.79999999999998,61.5)",
+    "chart_palette": [
+      "#66a61e",
+      "#888",
+      "#fff",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The New England Patriots income has risen greatly between 2001 and 2019.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2001 to 2019",
+        "y_value": "Rising",
+        "svg_x": "0 to 200",
+        "svg_y": "200 to 7.692"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='302' viewBox='0 0 338 302'><g transform='translate(68.79999999999998,61.5)'><path fill='#66a61e' d='M0,186.923L11.104,148.231L22.209,176.538L33.313,161.154L44.448,166.462L55.552,173.154L66.657,169.846L77.761,145.462L88.896,148.846L100,167L111.104,108.615L122.209,92.923L133.343,86.769L144.448,50L155.552,36.923L166.657,10L177.791,19.231L188.896,15.385L200,7.692L200,200L188.896,200L177.791,200L166.657,200L155.552,200L144.448,200L133.343,200L122.209,200L111.104,200L100,200L88.896,200L77.761,200L66.657,200L55.552,200L44.448,200L33.313,200L22.209,200L11.104,200L0,200Z' stroke='#66a61e' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "It showed its steepest change around 2011",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2011",
+        "y_value": "86.769",
+        "svg_x": "133.343",
+        "svg_y": "86.769"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='302' viewBox='0 0 338 302'><g transform='translate(68.79999999999998,61.5)'><circle cx='133.343' cy='86.769' r='3' fill='#66a61e' stroke='#66a61e' stroke-width='1'/><line x1='133.343' y1='86.769' x2='133.343' y2='200' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "but has continue with a consistent uphill trend besides a slight decrease in income shortly following 2015.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2015 to 2019",
+        "y_value": "Slight decrease then rise",
+        "svg_x": "155.552 to 200",
+        "svg_y": "36.923 to 7.692"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='302' viewBox='0 0 338 302'><g transform='translate(68.79999999999998,61.5)'><path fill='#66a61e' d='M155.552,36.923L166.657,10L177.791,19.231L188.896,15.385L200,7.692L200,200L188.896,200L177.791,200L166.657,200L155.552,200Z' stroke='#66a61e' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

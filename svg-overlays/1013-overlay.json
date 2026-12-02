@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 322,
+    "height": 296,
+    "viewBox": "0 0 322 296",
+    "plot_transform": "translate(61,40.53553390593274)",
+    "chart_palette": [
+      "#00609f",
+      "#979797",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "From 2005 to 2015 there has been a steady increase in inhabitants in Cameroon.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "2015",
+        "svg_x": 100.0,
+        "svg_y": 12.333
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='296' viewBox='0 0 322 296'><g transform='translate(61,40.53553390593274)'><path fill='none' stroke='#00609f' stroke-width='2' d='M0,45.933L19.984,42.067L40.022,38.133L60.005,34.133L79.989,29.933L99.973,25.733'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Overall within the time period mentioned, there has been an increase of over 5 million people.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "2015",
+        "svg_x": 100.0,
+        "svg_y": 12.333
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='296' viewBox='0 0 322 296'><g transform='translate(61,40.53553390593274)'><path fill='none' stroke='#00609f' stroke-width='2' d='M0,45.933L19.984,42.067L40.022,38.133L60.005,34.133L79.989,29.933L99.973,25.733L120.011,21.333L139.995,16.867L159.978,12.333L179.962,7.6L200,2.8'/><circle fill='#00609f' stroke='none' cx='100' cy='12.333' r='2'/><circle fill='#00609f' stroke='none' cx='0' cy='45.933' r='2'/><line fill='none' stroke='#00609f' stroke-width='1' x1='100' y1='12.333' x2='0' y2='45.933'/></g></svg>"
+    }
+  ]
+}

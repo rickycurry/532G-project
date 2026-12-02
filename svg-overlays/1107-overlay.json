@@ -1,0 +1,64 @@
+{
+  "chart_metadata": {
+    "width": 374,
+    "height": 460,
+    "viewBox": "0 0 374 460",
+    "plot_transform": "translate(88.8602540378444,40)",
+    "chart_palette": [
+      "#79706e",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "In 2019, the number of fatalities in road traffic accidents across most regions of Finland was around 8.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "P\u00e4ij\u00e4t-H\u00e4me",
+        "y_value": "8",
+        "svg_x": 100,
+        "svg_y": 221
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='374' height='460' viewBox='0 0 374 460'><g transform='translate(88.8602540378444,40)'><rect x='100' y='221' width='40' height='18' fill='#79706e' stroke='#79706e' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "A significant portion of regions instead found their number of fatalities in these accidents to be around 15.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "North Ostrobothnia",
+        "y_value": "15",
+        "svg_x": 100,
+        "svg_y": 141
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='374' height='460' viewBox='0 0 374 460'><g transform='translate(88.8602540378444,40)'><rect x='100' y='141' width='75' height='18' fill='#79706e' stroke='#79706e' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "Kainuu, Ostrobothnia, and Aland all had less than 5 fatalities from road traffic accidents that year.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Kainuu",
+        "y_value": "2",
+        "svg_x": 100,
+        "svg_y": 41
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='374' height='460' viewBox='0 0 374 460'><g transform='translate(88.8602540378444,40)'><rect x='100' y='41' width='10' height='18' fill='#79706e' stroke='#79706e' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "Uusimaa had significantly more fatalities due to road traffic accidents in 2019 than other regions of Finland, with around 35 fatalities.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Uusimaa",
+        "y_value": "35",
+        "svg_x": 100,
+        "svg_y": 341
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='374' height='460' viewBox='0 0 374 460'><g transform='translate(88.8602540378444,40)'><rect x='100' y='341' width='180' height='18' fill='#79706e' stroke='#79706e' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

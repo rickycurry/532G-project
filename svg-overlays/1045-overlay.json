@@ -1,0 +1,75 @@
+{
+  "chart_metadata": {
+    "width": 315,
+    "height": 306,
+    "viewBox": "0 0 315 306",
+    "plot_transform": "translate(47.099999999999994,47)",
+    "chart_palette": [
+      "#ffff99",
+      "#888",
+      "#fff"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Gambia's national debt has steadily increased since 2014",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "0.71",
+        "svg_x": 1,
+        "svg_y": 121.11111111111113
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='306' viewBox='0 0 315 306'><g transform='translate(47.099999999999994,47)'><path fill='#ffff99' d='M1,121.11111111111113h18v78.88888888888887h-18Z'/><path fill='#ffff99' d='M21,112.22222222222223h18v87.77777777777777h-18Z'/><path fill='#ffff99' d='M41,86.66666666666667h18v113.33333333333333h-18Z'/><path fill='#ffff99' d='M61,67.77777777777779h18v132.22222222222223h-18Z'/><path fill='#ffff99' d='M81,52.222222222222214h18v147.77777777777777h-18Z'/><path fill='#ffff99' d='M101,43.33333333333336h18v156.66666666666663h-18Z'/><path fill='#ffff99' d='M121,36.66666666666667h18v163.33333333333331h-18Z'/><path fill='#ffff99' d='M141,30.000000000000004h18v170h-18Z'/><path fill='#ffff99' d='M161,25.555555555555554h18v174.44444444444446h-18Z'/><path fill='#ffff99' d='M181,21.111111111111104h18v178.88888888888889h-18Z'/><path fill='#ffff99' d='M201,16.666666666666675h18v183.33333333333331h-18Z'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "forecast to continue increasing year on year, to a projected figure of over 1.5 billion US dollars of debt in 2024",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2024",
+        "y_value": "1.65",
+        "svg_x": 201,
+        "svg_y": 16.666666666666675
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='306' viewBox='0 0 315 306'><g transform='translate(47.099999999999994,47)'><path fill='#ffff99' d='M161,25.555555555555554h18v174.44444444444446h-18Z'/><path fill='#ffff99' d='M181,21.111111111111104h18v178.88888888888889h-18Z'/><path fill='#ffff99' d='M201,16.666666666666675h18v183.33333333333331h-18Z'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "By contrast, in 2014, the Gambia's debt was around 0.8 billion US dollars",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "0.8",
+        "svg_x": 1,
+        "svg_y": 112.22222222222223
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='306' viewBox='0 0 315 306'><g transform='translate(47.099999999999994,47)'><circle cx='1' cy='112.22222222222223' r='3'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "the rate of the increase has declined slightly year on year",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2014 to 2024",
+        "y_value": "rate",
+        "svg_x": 1,
+        "svg_y": 121.11111111111113
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='306' viewBox='0 0 315 306'><g transform='translate(47.099999999999994,47)'><line x1='1' y1='121.11111111111113' x2='201' y2='16.666666666666675' stroke='#ffff99' stroke-width='2' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 5,
+      "caption_segment": "This trend is forecast to continue into the 2020s",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2020s",
+        "y_value": "continuation",
+        "svg_x": 121,
+        "svg_y": 36.66666666666667
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='306' viewBox='0 0 315 306'><g transform='translate(47.099999999999994,47)'><line x1='201' y1='16.666666666666675' x2='121' y2='36.66666666666667' stroke='#ffff99' stroke-width='2' stroke-dasharray='4,4'/></g></svg>"
+    }
+  ]
+}

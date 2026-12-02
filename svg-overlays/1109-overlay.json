@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 322,
+    "height": 290,
+    "viewBox": "0 0 322 290",
+    "plot_transform": "translate(61,37)",
+    "chart_palette": [
+      "#d6a5c9",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The Aruba national football ranked at approx 165 in 1993",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "1993",
+        "y_value": "165",
+        "svg_x": 0,
+        "svg_y": 50
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='290' viewBox='0 0 322 290'><g transform='translate(61,37)'><circle cx='0' cy='50' r='2' fill='#d6a5c9' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "however grew to 200th place steadily in 2010",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "200",
+        "svg_x": 130.771,
+        "svg_y": 200
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='290' viewBox='0 0 322 290'><g transform='translate(61,37)'><path d='M0,50L7.687,42.727L15.375,44.545L23.062,35.455L30.771,39.091L38.458,36.364L46.146,26.364L53.833,32.727L61.542,31.818L69.229,28.182L76.917,22.727L84.604,20L92.313,18.182L100,20L107.687,17.273L115.375,24.545L123.083,20L130.771,20Z' fill='#d6a5c9' stroke='#888' stroke-width='1'/><circle cx='130.771' cy='200' r='2' fill='#d6a5c9' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "From here, it faced a dramatic decrease and got to approx 120th place in 2015",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "120",
+        "svg_x": 169.229,
+        "svg_y": 109
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='290' viewBox='0 0 322 290'><g transform='translate(61,37)'><path d='M130.771,200L138.458,50.909L146.146,62.727L153.854,45.455L161.542,82.727L169.229,95.455Z' fill='#d6a5c9' stroke='#888' stroke-width='1'/><circle cx='169.229' cy='109' r='2' fill='#d6a5c9' stroke='#888' stroke-width='1'/></g></svg>"
+    }
+  ]
+}
