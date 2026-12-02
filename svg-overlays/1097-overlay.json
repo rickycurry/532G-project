@@ -1,0 +1,64 @@
+{
+  "chart_metadata": {
+    "width": 406,
+    "height": 358,
+    "viewBox": "0 0 406 358",
+    "plot_transform": "translate(70.91219330881978,96.01219330881975)",
+    "chart_palette": [
+      "#DB4437",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There has been an overall increase in the number of people employed in the financial services sector in the City of London between 2009 and 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Number of people employed",
+        "svg_x": 0,
+        "svg_y": 63.3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='406' height='358' viewBox='0 0 406 358'><g transform='translate(70.91219330881978,96.01219330881975)'><path fill='none' stroke='#DB4437' stroke-width='2' d='M0,63.3L22.209,49L44.417,45L66.626,40.7L88.896,52.4L111.104,38.4L133.313,36L155.522,17.4L177.791,27L200,21.6'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "It has not been a linear increase each year (the actual number of people employed can fluctuate) but overall the trend is an increase.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Number of people employed",
+        "svg_x": 0,
+        "svg_y": 63.3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='406' height='358' viewBox='0 0 406 358'><g transform='translate(70.91219330881978,96.01219330881975)'><path fill='none' stroke='#DB4437' stroke-width='2' d='M0,63.3L22.209,49L44.417,45L66.626,40.7L88.896,52.4L111.104,38.4L133.313,36L155.522,17.4L177.791,27L200,21.6'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The highest number of people employed was in 2016",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2016",
+        "y_value": "155.522",
+        "svg_x": 155.522,
+        "svg_y": 17.4
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='406' height='358' viewBox='0 0 406 358'><g transform='translate(70.91219330881978,96.01219330881975)'><circle cx='155.522' cy='17.4' r='3' fill='#DB4437' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "the lowest number of people employed was in 2009",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2009",
+        "y_value": "63.3",
+        "svg_x": 0,
+        "svg_y": 63.3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='406' height='358' viewBox='0 0 406 358'><g transform='translate(70.91219330881978,96.01219330881975)'><circle cx='0' cy='63.3' r='3' fill='#DB4437' stroke='none'/></g></svg>"
+    }
+  ]
+}

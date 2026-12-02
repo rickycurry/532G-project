@@ -1,0 +1,27 @@
+{
+  "chart_metadata": {
+    "width": 464,
+    "height": 345,
+    "viewBox": "0 0 464 345",
+    "plot_transform": "translate(40.75833024919771,70)",
+    "chart_palette": [
+      "#ec008b",
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The percentage of GDP grew year on year from 2009-2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Response",
+        "y_value": "Percentage of gross domestic product",
+        "svg_x": 0,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='464' height='345' viewBox='0 0 464 345'><g transform='translate(40.75833024919771,70)'><path fill='#ec008b' d='M0,1h66.66666666666667v18h-66.66666666666667Z'/><path fill='#ec008b' d='M0,21h83.33333333333334v18h-83.33333333333334Z'/><path fill='#ec008b' d='M0,41h83.33333333333334v18h-83.33333333333334Z'/><path fill='#ec008b' d='M0,61h100v18h-100Z'/><path fill='#ec008b' d='M0,81h116.66666666666667v18h-116.66666666666667Z'/><path fill='#ec008b' d='M0,101h133.33333333333334v18h-133.33333333333334Z'/><path fill='#ec008b' d='M0,121h166.66666666666669v18h-166.66666666666669Z'/><path fill='#ec008b' d='M0,141h183.33333333333337v18h-183.33333333333337Z'/><path fill='#ec008b' d='M0,161h200v18h-200Z'/><path fill='#ec008b' d='M0,181h200v18h-200Z'/></g></svg>"
+    }
+  ]
+}

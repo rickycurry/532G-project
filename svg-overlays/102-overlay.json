@@ -1,0 +1,37 @@
+{
+  "chart_metadata": {
+    "width": 356,
+    "height": 305,
+    "viewBox": "0 0 356 305",
+    "plot_transform": "translate(50.22050807568878,63)",
+    "chart_palette": [
+      "#AB47BC"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There has been a general decline in number of children born per woman between 2008 to 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2008 to 2018",
+        "y_value": "decline",
+        "svg_x": "0 to 200",
+        "svg_y": "12 to 52.571"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='356' height='305' viewBox='0 0 356 305'><g transform='translate(50.22050807568878,63)'><path fill='none' stroke='#AB47BC' stroke-width='2' d='M0,12L20.038,14.857L40.022,18.286L60.005,21.714L79.989,25.143L100.027,29.714L120.011,34.857L139.995,39.429L159.978,44.571L180.016,49.143L200,52.571'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "As of 2018, the number of children born per woman is at the lowest it has been within the last decade.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "lowest",
+        "svg_x": "200",
+        "svg_y": "52.571"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='356' height='305' viewBox='0 0 356 305'><g transform='translate(50.22050807568878,63)'><circle fill='#AB47BC' stroke='#AB47BC' stroke-width='2' cx='200' cy='52.571' r='3'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 284,
+    "viewBox": "0 0 338 284",
+    "plot_transform": "translate(68.79999999999998,22)",
+    "chart_palette": [
+      "#a99cbc",
+      "#000000",
+      "#888",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The trend decreases from approximately 2012 on.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2012",
+        "y_value": "0.04",
+        "svg_x": 126.311,
+        "svg_y": 127.27272727272727
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='284' viewBox='0 0 338 284'><g transform='translate(68.79999999999998,22)'><path fill='#a99cbc' d='M126.311,127.27272727272727L136.859,16.364L147.378,16.364L157.896,23.636L168.415,23.636L178.963,30.909L189.481,36.364L200,36.364L200,200L189.481,200L178.963,200L168.415,200L157.896,200L147.378,200L136.859,200L126.311,200L115.793,200L105.274,200L94.755,200L84.207,200L73.689,200L63.17,200L52.651,200L42.104,200L31.585,200L21.066,200L10.548,200L0,200Z' stroke='#a99cbc' stroke-width='1' fill-opacity='0.5'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "2004 to 2006 was the sharpest decrease.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2004 to 2006",
+        "y_value": "0.06 to 0.04",
+        "svg_x": 105.274,
+        "svg_y": 20,
+        "svg_x_start": 84.207,
+        "svg_y_start": 52.727,
+        "svg_x_end": 105.274,
+        "svg_y_end": 20
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='284' viewBox='0 0 338 284'><g transform='translate(68.79999999999998,22)'><line x1='84.207' y1='52.727' x2='105.274' y2='20' stroke='#000000' stroke-width='2' stroke-dasharray='4,4'/><circle cx='84.207' cy='52.727' r='2' fill='#000000'/><circle cx='105.274' cy='20' r='2' fill='#000000'/></g></svg>"
+    }
+  ]
+}

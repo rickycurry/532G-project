@@ -1,0 +1,28 @@
+{
+  "chart_metadata": {
+    "width": 315,
+    "height": 285,
+    "viewBox": "0 0 315 285",
+    "plot_transform": "translate(57.099999999999994,37)",
+    "chart_palette": [
+      "#4572a7",
+      "#888",
+      "#000000",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "From the year 2000 the amount of hospitals have decreased.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2000",
+        "y_value": "142",
+        "svg_x": 0,
+        "svg_y": 22.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='285' viewBox='0 0 315 285'><g transform='translate(57.099999999999994,37)'><path fill='#4572a7' stroke='#4572a7' stroke-width='1' d='M0,22.5L11.133,25L22.236,38.75L33.338,36.25L44.441,51.25L55.574,63.75L66.677,67.5L77.779,82.5L88.882,90L100.015,113.75L111.118,116.25L122.221,112.5L133.323,117.5L144.456,118.75L155.559,120L166.662,116.25L177.764,118.75L188.897,121.25L200,122.5L200,200L188.897,200L177.764,200L166.662,200L155.559,200L144.456,200L133.323,200L122.221,200L111.118,200L100.015,200L88.882,200L77.779,200L66.677,200L55.574,200L44.441,200L33.338,200L22.236,200L11.133,200L0,200Z'/></g></svg>"
+    }
+  ]
+}

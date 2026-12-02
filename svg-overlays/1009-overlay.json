@@ -1,0 +1,27 @@
+{
+  "chart_metadata": {
+    "width": 489,
+    "height": 318,
+    "viewBox": "0 0 489 318",
+    "plot_transform": "translate(69.3,70)",
+    "chart_palette": [
+      "#ec008b",
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "it does not fall below 0.15",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "0.15",
+        "svg_x": 152.386,
+        "svg_y": 79
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='489' height='318' viewBox='0 0 489 318'><g transform='translate(69.3,70)'><line x1='152.386' y1='79' x2='152.386' y2='200' stroke='#DEDDDD' stroke-width='1' fill='none'/><circle cx='152.386' cy='79' r='2' fill='#ec008b' stroke='none'/></g></svg>"
+    }
+  ]
+}

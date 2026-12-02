@@ -1,0 +1,41 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 413,
+    "viewBox": "0 0 338 413",
+    "plot_transform": "translate(48.79999999999998,44.33012701892219)",
+    "chart_palette": [
+      "#7F7F7F",
+      "#e5e5e5",
+      "#ddd",
+      "#FFFFFF",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The south east,London and the north west have the most number of households.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Region",
+        "y_value": "Number of households",
+        "svg_x": 141,
+        "svg_y": 15.500000000000004
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='413' viewBox='0 0 338 413'><g transform='translate(48.79999999999998,44.33012701892219)'><path fill='#7F7F7F' d='M141,15.500000000000004h18v184.5h-18Z'/><path fill='#7F7F7F' d='M41,33.00000000000001h18v167h-18Z'/><path fill='#7F7F7F' d='M81,46.50000000000001h18v153.5h-18Z'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The least number of households are in northern Ireland",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Region",
+        "y_value": "Number of households",
+        "svg_x": 101,
+        "svg_y": 161
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='413' viewBox='0 0 338 413'><g transform='translate(48.79999999999998,44.33012701892219)'><path fill='#7F7F7F' d='M101,161h18v39h-18Z'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "chart_metadata": {
+    "width": 453,
+    "height": 298,
+    "viewBox": "0 0 453 298",
+    "plot_transform": "translate(105.3,50)",
+    "chart_palette": [
+      "#1696d2",
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "decreased at a steady rate",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Number of born children per woman",
+        "svg_x": 105.3,
+        "svg_y": 50
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='453' height='298' viewBox='0 0 453 298'><g transform='translate(105.3,50)'><path fill='none' stroke='#1696d2' stroke-width='5' d='M0,12.143L20.038,15L40.022,17.857L60.005,22.143L79.989,25.714L100.027,29.286L120.011,31.429L139.995,34.286L159.978,35.714L180.016,37.143L200,39.286'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "not dipping below the average of 2",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Number of born children per woman",
+        "svg_x": 105.3,
+        "svg_y": 50
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='453' height='298' viewBox='0 0 453 298'><g transform='translate(105.3,50)'><line stroke='#1696d2' stroke-width='2' x1='0' y1='61.14285714285714' x2='200' y2='61.14285714285714'/><circle fill='#1696d2' r='2' cx='0' cy='61.14285714285714'/><circle fill='#1696d2' r='2' cx='200' cy='61.14285714285714'/></g></svg>"
+    }
+  ]
+}

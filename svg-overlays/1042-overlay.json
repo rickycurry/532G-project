@@ -1,0 +1,39 @@
+{
+  "chart_metadata": {
+    "width": 472,
+    "height": 298,
+    "viewBox": "0 0 472 298",
+    "plot_transform": "translate(72.89999999999999,50)",
+    "chart_palette": [
+      "#55b748",
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Overall, the poverty rates in Montana stayed between 0.12 and 0.17",
+      "fact_type": "range",
+      "data_coordinates": {
+        "x_label": "2000",
+        "y_value": "0.17",
+        "svg_x": 0,
+        "svg_y": 51.111
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='472' height='298' viewBox='0 0 472 298'><g transform='translate(72.89999999999999,50)'><circle cx='0' cy='51.111' r='4' fill='#55b748' stroke='none'/><circle cx='200' cy='60' r='4' fill='#55b748' stroke='none'/><line x1='0' y1='51.111' x2='200' y2='60' stroke='#DEDDDD' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "however there isn't a significant overall trend as the rates fluctuated a lot",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2000",
+        "y_value": "0.134",
+        "svg_x": 0,
+        "svg_y": 51.111
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='472' height='298' viewBox='0 0 472 298'><g transform='translate(72.89999999999999,50)'><path d='M0,51.111L10.548,37.778L21.066,37.778L31.585,42.222L42.104,42.222L52.651,40L63.17,48.889L73.689,43.333L84.207,35.556L94.755,32.222L105.274,37.778L115.793,35.556L126.311,27.778L136.859,16.667L147.378,28.889L157.896,37.778L168.415,52.222L178.963,61.111L189.481,55.556L200,60' fill='none' stroke='#55b748' stroke-width='5'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "chart_metadata": {
+    "width": 349,
+    "height": 456,
+    "viewBox": "0 0 349 456",
+    "plot_transform": "translate(49.39081528017131,40.53553390593274)",
+    "chart_palette": [
+      "#4D4D4D",
+      "#7F7F7F",
+      "#FFFFFF",
+      "#e5e5e5",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "American Indian or Alaska Native has the youngest mean age",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "American Indian or Alaska Native, non-Hispanic",
+        "y_value": "23.5",
+        "svg_x": 41,
+        "svg_y": 65.71428571428572
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='349' height='456' viewBox='0 0 349 456'><g transform='translate(49.39081528017131,40.53553390593274)'><rect x='41' y='65.71428571428572' width='18' height='134.28571428571428' fill='#4D4D4D' stroke='#4D4D4D' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Asian, Non Hispanic has the highest mean age",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Asian, non-Hispanic",
+        "y_value": "30.5",
+        "svg_x": 61,
+        "svg_y": 25.71428571428571
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='349' height='456' viewBox='0 0 349 456'><g transform='translate(49.39081528017131,40.53553390593274)'><rect x='61' y='25.71428571428571' width='18' height='174.28571428571428' fill='#4D4D4D' stroke='#4D4D4D' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

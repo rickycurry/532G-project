@@ -1,0 +1,51 @@
+{
+  "chart_metadata": {
+    "width": 493,
+    "height": 335,
+    "viewBox": "0 0 493 335",
+    "plot_transform": "translate(94.5,70)",
+    "chart_palette": [
+      "#55b748",
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "They was already a lot of single parent families in Canada in 2006",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2006",
+        "y_value": "1.47",
+        "svg_x": 0,
+        "svg_y": 36.667
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='493' height='335' viewBox='0 0 493 335'><g transform='translate(94.5,70)'><circle cx='0' cy='36.667' r='4' fill='#55b748' stroke='#55b748' stroke-width='2'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The amount of single parent families steadily grew over the years",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2006 to 2020",
+        "y_value": "1.47 to 2.222",
+        "svg_x": "0 to 200",
+        "svg_y": "36.667 to 2.222"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='493' height='335' viewBox='0 0 493 335'><g transform='translate(94.5,70)'><path d='M0,36.667L14.277,35.556L28.555,32.222L42.871,28.889L57.148,26.667L71.426,22.222L85.703,22.222L100.02,22.222L114.297,22.222L128.574,20L142.852,18.889L157.168,12.222L171.445,7.778L185.723,5.556L200,2.222' fill='none' stroke='#55b748' stroke-width='5'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "In the 2 years between 2107 - 2019 they was a significant increase, more than the average",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2017 to 2019",
+        "y_value": "1.889 to 2.222",
+        "svg_x": "171.445 to 200",
+        "svg_y": "7.778 to 2.222"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='493' height='335' viewBox='0 0 493 335'><g transform='translate(94.5,70)'><path d='M171.445,7.778L185.723,5.556L200,2.222' fill='none' stroke='#55b748' stroke-width='5'/></g></svg>"
+    }
+  ]
+}

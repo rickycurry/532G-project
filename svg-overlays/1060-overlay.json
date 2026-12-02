@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 395,
+    "height": 484,
+    "viewBox": "0 0 395 484",
+    "plot_transform": "translate(137.5,37)",
+    "chart_palette": [
+      "#f58518",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Emilia-Romagna had the highest net internal migration in 2019.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Emilia-Romagna",
+        "y_value": "5.2",
+        "svg_x": 288.57142857142856,
+        "svg_y": 139
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='395' height='484' viewBox='0 0 395 484'><g transform='translate(137.5,37)'><rect x='114.28571428571428' y='121' width='74.28571428571428' height='18' fill='#f58518' stroke='#f58518' stroke-width='1'/><circle cx='288.57142857142856' cy='139' r='2' fill='#000' stroke='#000' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Calabria and Molise had the lowest number of internal migrants in 2019.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Calabria",
+        "y_value": "-7.1",
+        "svg_x": 124.28571428571429,
+        "svg_y": 99
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='395' height='484' viewBox='0 0 395 484'><g transform='translate(137.5,37)'><rect x='12.857142857142861' y='81' width='101.42857142857142' height='18' fill='#f58518' stroke='#f58518' stroke-width='1'/><circle cx='124.28571428571429' cy='99' r='2' fill='#000' stroke='#000' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

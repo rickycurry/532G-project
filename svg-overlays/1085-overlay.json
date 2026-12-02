@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 292,
+    "viewBox": "0 0 346 292",
+    "plot_transform": "translate(72.69999999999999,52)",
+    "chart_palette": [
+      "#f4cae4",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "S2 of the year has always had a higher natural gas price vs S1 of the same year.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Euro cents per kilowatt-hour",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='292' viewBox='0 0 346 292'><g transform='translate(72.69999999999999,52)'><g transform='translate(0,0)'><path fill='#f4cae4' d='M0,181h101.81818181818181v18h-101.81818181818181Z'/><path fill='#f4cae4' d='M0,161h118.54545454545453v18h-118.54545454545453Z'/><path fill='#f4cae4' d='M0,141h102.54545454545453v18h-102.54545454545453Z'/><path fill='#f4cae4' d='M0,121h136.36363636363635v18h-136.36363636363635Z'/><path fill='#f4cae4' d='M0,101h123.8181818181818v18h-123.8181818181818Z'/><path fill='#f4cae4' d='M0,81h145.0909090909091v18h-145.0909090909091Z'/><path fill='#f4cae4' d='M0,61h131.45454545454547v18h-131.45454545454547Z'/><path fill='#f4cae4' d='M0,41h161.45454545454547v18h-161.45454545454547Z'/><path fill='#f4cae4' d='M0,21h140.36363636363635v18h-140.36363636363635Z'/><path fill='#f4cae4' d='M0,1h184.9090909090909v18h-184.9090909090909Z'/></g></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "However, over the years, there has been a general decrease in the natural gas price from 10 cents in 2012 S2 to 6.5 cents in 2016 S2.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Euro cents per kilowatt-hour",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='292' viewBox='0 0 346 292'><g transform='translate(72.69999999999999,52)'><g transform='translate(0,0)'><path fill='#f4cae4' d='M0,1h184.9090909090909v18h-184.9090909090909Z'/><path fill='#f4cae4' d='M0,161h118.54545454545453v18h-118.54545454545453Z'/></g></g></svg>"
+    }
+  ]
+}

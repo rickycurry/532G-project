@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 296,
+    "viewBox": "0 0 330 296",
+    "plot_transform": "translate(64.9,42)",
+    "chart_palette": [
+      "#182429",
+      "#ddd",
+      "#888",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Aid steadily increased until 2012",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2012",
+        "y_value": "3.5",
+        "svg_x": 66.626,
+        "svg_y": 3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='296' viewBox='0 0 330 296'><g transform='translate(64.9,42)'><path fill='#182429' stroke='#182429' stroke-width='2' d='M0,54.286L22.209,41.714L44.417,28.571L66.626,23.429'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "but then plateaued",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2012 to 2018",
+        "y_value": "3.5",
+        "svg_x": 200,
+        "svg_y": 23.429
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='296' viewBox='0 0 330 296'><g transform='translate(64.9,42)'><path fill='#182429' stroke='#182429' stroke-width='2' d='M66.626,23.429L88.896,23.429L111.104,23.429L133.313,23.429L155.522,23.429L177.791,23.429L200,23.429'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "chart_metadata": {
+    "width": 467,
+    "height": 335,
+    "viewBox": "0 0 467 335",
+    "plot_transform": "translate(69.3,70)",
+    "chart_palette": [
+      "#ec008b",
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The youth unemployment rate in Lybia has been growing slowly but steadily from 2000 to 2015.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2000",
+        "y_value": "0.5",
+        "svg_x": 0,
+        "svg_y": 22.181818181818187
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='467' height='335' viewBox='0 0 467 335'><g transform='translate(69.3,70)'><path fill='#ec008b' stroke='#DEDDDD' stroke-width='1' d='M0,22.181818181818187L9.518,22.654L19.061,23.709L28.579,25.418L38.096,25.854L47.614,26.726L57.158,26.581L66.675,25.919L76.193,25.155L85.711,25.628L95.254,30.864L104.772,32.428L114.289,34.392L123.807,34.137L133.351,37.155L142.868,37.513L152.386,38.131L161.904,38.022L171.447,36.058L180.965,35.186L190.482,37.44L200,38.904L200,200L190.482,200L180.965,200L171.447,200L161.904,200L152.386,200L142.868,200L133.351,200L123.807,200L114.289,200L104.772,200L95.254,200L85.711,200L76.193,200L66.675,200L57.158,200L47.614,200L38.096,200L28.579,200L19.061,200L9.518,200L0,200Z' fill-opacity='0.5' stroke-opacity='0.5'/></g></g></svg>"
+    }
+  ]
+}

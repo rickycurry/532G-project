@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 361,
+    "height": 293,
+    "viewBox": "0 0 361 293",
+    "plot_transform": "translate(80.5,42)",
+    "chart_palette": [
+      "#e2ddf2",
+      "#ddd",
+      "#888",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Overall dog ownership has increased",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Penetration rates",
+        "svg_x": 100,
+        "svg_y": 100
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='361' height='293' viewBox='0 0 361 293'><g transform='translate(80.5,42)'><path fill='#e2ddf2' d='M0,52L14.295,48L28.571,48L42.867,56L57.143,52L71.438,44L85.714,44L100.01,44L114.286,44L128.581,44L142.857,17.6L157.153,14.8L171.429,13.2L185.724,24L200,8L200,200L185.724,200L171.429,200L157.153,200L142.857,200L128.581,200L114.286,200L100.01,200L85.714,200L71.438,200L57.143,200L42.867,200L28.571,200L14.295,200L0,200Z' stroke='#e2ddf2' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "and is at its highest level",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Penetration rates",
+        "svg_x": 200,
+        "svg_y": 8
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='361' height='293' viewBox='0 0 361 293'><g transform='translate(80.5,42)'><circle cx='200' cy='8' r='4' fill='#000' stroke='#000' stroke-width='1'/><line x1='200' y1='8' x2='200' y2='200' stroke='#000' stroke-width='1' stroke-dasharray='4,4'/></g></svg>"
+    }
+  ]
+}

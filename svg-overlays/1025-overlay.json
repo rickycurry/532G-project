@@ -1,0 +1,54 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 305,
+    "viewBox": "0 0 330 305",
+    "plot_transform": "translate(64.9,42)",
+    "chart_palette": [
+      "#B0B0B0",
+      "#7F7F7F",
+      "#FFFFFF",
+      "#e5e5e5",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Between the year 2000 and 2015 the youth unemployment rate in Mozambique has risen by roughly 0.01%.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2000",
+        "y_value": "0.0598",
+        "svg_x": 9.518,
+        "svg_y": 50.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='305' viewBox='0 0 330 305'><g transform='translate(64.9,42)'><path fill='#B0B0B0' stroke='#7F7F7F' stroke-width='1' d='M9.518,50.5L19.061,46L28.579,40.75L38.096,37.25L47.614,37.25L57.158,37.5L66.675,40.5L76.193,42.5L85.711,42L95.254,30.5L104.772,26.5L114.289,24.5L123.807,22.5L133.351,20.25L142.868,21L152.386,21.25L161.904,22.75L171.447,26L180.965,29L190.482,28.25L200,28.25L200,200L190.482,200L180.965,200L171.447,200L161.904,200L152.386,200L142.868,200L133.351,200L123.807,200L114.289,200L104.772,200L95.254,200L85.711,200L76.193,200L66.675,200L57.158,200L47.614,200L38.096,200L28.579,200L19.061,200L9.518,200Z' fill-opacity='0.5' stroke-opacity='0.5'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Between 2005 and 2008 unemployment had dropped slightly",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "0.0598",
+        "svg_x": 57.158,
+        "svg_y": 37.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='305' viewBox='0 0 330 305'><g transform='translate(64.9,42)'><path fill='#B0B0B0' stroke='#7F7F7F' stroke-width='1' d='M57.158,37.5L66.675,40.5L76.193,42.5L85.711,42L95.254,30.5L104.772,26.5L114.289,24.5L123.807,22.5L133.351,20.25L142.868,21L152.386,21.25L161.904,22.75L171.447,26L180.965,29L190.482,28.25L200,28.25L200,200L190.482,200L180.965,200L171.447,200L161.904,200L152.386,200L142.868,200L133.351,200L123.807,200L114.289,200L104.772,200L95.254,200L85.711,200L76.193,200L66.675,200L57.158,200Z' fill-opacity='0.5' stroke-opacity='0.5'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "however the figure then began to rise again.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "0.0598",
+        "svg_x": 104.772,
+        "svg_y": 26.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='305' viewBox='0 0 330 305'><g transform='translate(64.9,42)'><path fill='#B0B0B0' stroke='#7F7F7F' stroke-width='1' d='M104.772,26.5L114.289,24.5L123.807,22.5L133.351,20.25L142.868,21L152.386,21.25L161.904,22.75L171.447,26L180.965,29L190.482,28.25L200,28.25L200,200L190.482,200L180.965,200L171.447,200L161.904,200L152.386,200L142.868,200L133.351,200L123.807,200L114.289,200L104.772,200Z' fill-opacity='0.5' stroke-opacity='0.5'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 412,
+    "viewBox": "0 0 338 412",
+    "plot_transform": "translate(68.79999999999998,37)",
+    "chart_palette": [
+      "#ab5787",
+      "#979797",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The domestic tourism expenditure is steadily increasing each year.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Domestic spending in billion euros",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='412' viewBox='0 0 338 412'><g transform='translate(68.79999999999998,37)'><g transform='translate(0,0)'><path fill='#ab5787' d='M0,1h114.6v18h-114.6Z'/><path fill='#ab5787' d='M0,21h124v18h-124Z'/><path fill='#ab5787' d='M0,41h126.70000000000002v18h-126.70000000000002Z'/><path fill='#ab5787' d='M0,61h132.3v18h-132.3Z'/><path fill='#ab5787' d='M0,81h135.9v18h-135.9Z'/><path fill='#ab5787' d='M0,101h139.2v18h-139.2Z'/><path fill='#ab5787' d='M0,121h142.4v18h-142.4Z'/><path fill='#ab5787' d='M0,141h147.2v18h-147.2Z'/><path fill='#ab5787' d='M0,161h153.3v18h-153.3Z'/><path fill='#ab5787' d='M0,181h158.4v18h-158.4Z'/><path fill='#ab5787' d='M0,201h163.7v18h-163.7Z'/><path fill='#ab5787' d='M0,221h168.7v18h-168.7Z'/><path fill='#ab5787' d='M0,241h173.8v18h-173.8Z'/><path fill='#ab5787' d='M0,261h178.9v18h-178.9Z'/><path fill='#ab5787' d='M0,281h184.1v18h-184.1Z'/><path fill='#ab5787' d='M0,301h189.2v18h-189.2Z'/></g></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "From 2020 to 2029, the data is a prediction as it has not yet happened.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Domestic spending in billion euros",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='412' viewBox='0 0 338 412'><g transform='translate(68.79999999999998,37)'><g transform='translate(0,0)'><path fill='#ab5787' d='M0,121h142.4v18h-142.4Z'/><path fill='#ab5787' d='M0,141h147.2v18h-147.2Z'/><path fill='#ab5787' d='M0,161h153.3v18h-153.3Z'/><path fill='#ab5787' d='M0,181h158.4v18h-158.4Z'/><path fill='#ab5787' d='M0,201h163.7v18h-163.7Z'/><path fill='#ab5787' d='M0,221h168.7v18h-168.7Z'/><path fill='#ab5787' d='M0,241h173.8v18h-173.8Z'/><path fill='#ab5787' d='M0,261h178.9v18h-178.9Z'/><path fill='#ab5787' d='M0,281h184.1v18h-184.1Z'/><path fill='#ab5787' d='M0,301h189.2v18h-189.2Z'/></g></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "In 2029, the spending is predicted to be almost 200 billion euros.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2029",
+        "y_value": "189.2",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='412' viewBox='0 0 338 412'><g transform='translate(68.79999999999998,37)'><g transform='translate(0,0)'><path fill='#ab5787' d='M0,301h189.2v18h-189.2Z'/></g></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "chart_metadata": {
+    "width": 496,
+    "height": 331,
+    "viewBox": "0 0 496 331",
+    "plot_transform": "translate(48.90896534380866,70)",
+    "chart_palette": [
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "in 2012, there was a decrease in terror related deaths",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2012",
+        "y_value": "12.783",
+        "svg_x": 123.083,
+        "svg_y": 12.783
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='496' height='331' viewBox='0 0 496 331'><g transform='translate(48.90896534380866,70)'><path fill='none' stroke='#000000' stroke-width='5' d='M107.709,96.766L123.083,12.783'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "however it plummeted in 2014 to over 30,000 deaths",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "12.366",
+        "svg_x": 184.625,
+        "svg_y": 12.366
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='496' height='331' viewBox='0 0 496 331'><g transform='translate(48.90896534380866,70)'><path fill='none' stroke='#000000' stroke-width='5' d='M123.083,12.783L138.458,31.863L153.833,53.017L169.25,92.84L184.625,12.366'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "There is evidence that terror attacks are increasing and causing more deaths",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2016",
+        "y_value": "56.674",
+        "svg_x": 200,
+        "svg_y": 56.674
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='496' height='331' viewBox='0 0 496 331'><g transform='translate(48.90896534380866,70)'><path fill='none' stroke='#000000' stroke-width='5' d='M184.625,12.366L200,56.674'/></g></svg>"
+    }
+  ]
+}

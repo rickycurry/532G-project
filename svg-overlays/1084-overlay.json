@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 282,
+    "viewBox": "0 0 346 282",
+    "plot_transform": "translate(72.69999999999999,37)",
+    "chart_palette": [
+      "#154866",
+      "#979797",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There was a surge in Vodafone employees between 2014 and 2018",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "60,000",
+        "svg_x": 90.914,
+        "svg_y": 93.90909090909092
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='282' viewBox='0 0 346 282'><g transform='translate(72.69999999999999,37)'><path fill='#154866' d='M90.914,93.90909090909092L109.086,15.558L127.259,9.904L145.482,7.509L163.654,11.702L181.827,32.718L200,31.153L200,200L181.827,200L163.654,200L145.482,200L127.259,200L109.086,200L90.914,200L72.741,200L54.518,200L36.346,200L18.173,200L0,200Z' stroke='#154866' stroke-width='1'/><circle cx='109.086' cy='15.558' r='3' fill='#154866' stroke='#154866' stroke-width='1'/><circle cx='127.259' cy='9.904' r='3' fill='#154866' stroke='#154866' stroke-width='1'/><circle cx='145.482' cy='7.509' r='3' fill='#154866' stroke='#154866' stroke-width='1'/><circle cx='163.654' cy='11.702' r='3' fill='#154866' stroke='#154866' stroke-width='1'/><circle cx='181.827' cy='32.718' r='3' fill='#154866' stroke='#154866' stroke-width='1'/><circle cx='200' cy='31.153' r='3' fill='#154866' stroke='#154866' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "peaking at over 100,000",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "100,000",
+        "svg_x": 163.66484109202554,
+        "svg_y": 21.181818181818187
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='282' viewBox='0 0 346 282'><g transform='translate(72.69999999999999,37)'><path fill='#154866' d='M0,56.187L18.173,45.473L36.346,47.524L54.518,42.958L72.741,34.051L90.914,31.251L109.086,15.558L127.259,9.904L145.482,7.509L163.654,11.702L181.827,32.718L200,31.153L200,200L181.827,200L163.654,200L145.482,200L127.259,200L109.086,200L90.914,200L72.741,200L54.518,200L36.346,200L18.173,200L0,200Z' stroke='#154866' stroke-width='1'/><circle cx='163.66484109202554' cy='21.181818181818187' r='3' fill='#154866' stroke='#154866' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "chart_metadata": {
+    "width": 400,
+    "height": 492,
+    "viewBox": "0 0 400 492",
+    "plot_transform": "translate(119.5,52)",
+    "chart_palette": [
+      "#e6f5c9",
+      "#888",
+      "#fff"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The average amount spent by the football clubs was under 100 million dollars.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "association football club",
+        "y_value": "under 100",
+        "svg_x": 0,
+        "svg_y": 261
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='400' height='492' viewBox='0 0 400 492'><g transform='translate(119.5,52)'><rect x='0' y='261' width='40.36' height='18' fill='#e6f5c9' stroke='#fff' stroke-width='1'/><line x1='40.36' y1='261' x2='40.36' y2='261' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Six clubs went above this budget",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "association football club",
+        "y_value": "above 100",
+        "svg_x": 0,
+        "svg_y": 121
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='400' height='492' viewBox='0 0 400 492'><g transform='translate(119.5,52)'><rect x='0' y='121' width='153.07999999999998' height='18' fill='#e6f5c9' stroke='#fff' stroke-width='1'/><rect x='0' y='21' width='101.08' height='18' fill='#e6f5c9' stroke='#fff' stroke-width='1'/><rect x='0' y='41' width='18.64' height='18' fill='#e6f5c9' stroke='#fff' stroke-width='1'/><rect x='0' y='81' width='16.8' height='18' fill='#e6f5c9' stroke='#fff' stroke-width='1'/><rect x='0' y='101' width='13.84' height='18' fill='#e6f5c9' stroke='#fff' stroke-width='1'/><rect x='0' y='141' width='21.04' height='18' fill='#e6f5c9' stroke='#fff' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "Real Madrid spending much more with a figure close to 500 million dollars.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Real Madrid",
+        "y_value": "close to 500",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='400' height='492' viewBox='0 0 400 492'><g transform='translate(119.5,52)'><rect x='0' y='0' width='187.4' height='18' fill='#e6f5c9' stroke='#fff' stroke-width='1'/><line x1='187.4' y1='0' x2='187.4' y2='0' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "Fc Barcelona was next spending a bit less than Read Madrid.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "FC Barcelona",
+        "y_value": "less than Real Madrid",
+        "svg_x": 0,
+        "svg_y": 121
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='400' height='492' viewBox='0 0 400 492'><g transform='translate(119.5,52)'><rect x='0' y='121' width='153.07999999999998' height='18' fill='#e6f5c9' stroke='#fff' stroke-width='1'/><rect x='0' y='0' width='187.4' height='18' fill='#e6f5c9' stroke='#fff' stroke-width='1'/><line x1='153.07999999999998' y1='121' x2='187.4' y2='0' stroke='#888' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

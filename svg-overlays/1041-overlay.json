@@ -1,0 +1,39 @@
+{
+  "chart_metadata": {
+    "width": 458,
+    "height": 418,
+    "viewBox": "0 0 458 418",
+    "plot_transform": "translate(55.699999999999996,90)",
+    "chart_palette": [
+      "#ec008b",
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "there is a small, but regular increase in cheese consumption within the EU.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Volume in thousand tonnes",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='458' height='418' viewBox='0 0 458 418'><g transform='translate(55.699999999999996,90)'><path fill='#ec008b' d='M0,261h190.9v18h-190.9Z'/><path fill='#ec008b' d='M0,241h189.5v18h-189.5Z'/><path fill='#ec008b' d='M0,221h188.12v18h-188.12Z'/><path fill='#ec008b' d='M0,201h186.82000000000002v18h-186.82000000000002Z'/><path fill='#ec008b' d='M0,181h185.44v18h-185.44Z'/><path fill='#ec008b' d='M0,161h184.06v18h-184.06Z'/><path fill='#ec008b' d='M0,141h182.6v18h-182.6Z'/><path fill='#ec008b' d='M0,121h180.96v18h-180.96Z'/><path fill='#ec008b' d='M0,101h179.06v18h-179.06Z'/><path fill='#ec008b' d='M0,81h178.74v18h-178.74Z'/><path fill='#ec008b' d='M0,61h176.4v18h-176.4Z'/><path fill='#ec008b' d='M0,41h173.18v18h-173.18Z'/><path fill='#ec008b' d='M0,21h172.14000000000001v18h-172.14000000000001Z'/><path fill='#ec008b' d='M0,1h169.48000000000002v18h-169.48000000000002Z'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "the growth over a 13 year period is not massively significant.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Volume in thousand tonnes",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='458' height='418' viewBox='0 0 458 418'><g transform='translate(55.699999999999996,90)'><path fill='#ec008b' d='M0,261h190.9v18h-190.9Z'/><path fill='#DEDDDD' d='M0,261h169.48000000000002v18h-169.48000000000002Z'/><path fill='#DEDDDD' d='M0,241h148.96000000000003v18h-148.96000000000003Z'/><path fill='#DEDDDD' d='M0,221h128.44000000000002v18h-128.44000000000002Z'/><path fill='#DEDDDD' d='M0,201h107.92000000000002v18h-107.92000000000002Z'/><path fill='#DEDDDD' d='M0,181h87.40000000000001v18h-87.40000000000001Z'/><path fill='#DEDDDD' d='M0,161h66.88000000000001v18h-66.88000000000001Z'/><path fill='#DEDDDD' d='M0,141h46.360000000000014v18h-46.360000000000014Z'/><path fill='#DEDDDD' d='M0,121h25.840000000000003v18h-25.840000000000003Z'/><path fill='#DEDDDD' d='M0,101h5.320000000000007v18h-5.320000000000007Z'/><path fill='#DEDDDD' d='M0,81h-15.200000000000045v18h15.200000000000045Z'/><path fill='#DEDDDD' d='M0,61h-35.72000000000003v18h35.72000000000003Z'/><path fill='#DEDDDD' d='M0,41h-56.24000000000002v18h56.24000000000002Z'/><path fill='#DEDDDD' d='M0,21h-76.76000000000001v18h76.76000000000001Z'/><path fill='#DEDDDD' d='M0,1h-97.28000000000001v18h97.28000000000001Z'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "chart_metadata": {
+    "width": 391,
+    "height": 372,
+    "viewBox": "0 0 391 372",
+    "plot_transform": "translate(117.36025403784441,64)",
+    "chart_palette": [
+      "#e6f5c9",
+      "#888",
+      "#fff"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Medtronic Plc. taking over 0.30 points",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Medtronic Plc",
+        "y_value": "0.30",
+        "svg_x": 174.85714285714286,
+        "svg_y": 181
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='391' height='372' viewBox='0 0 391 372'><g transform='translate(117.36025403784441,64)'><rect x='0' y='181' width='174.85714285714286' height='18' fill='#e6f5c9' stroke='#e6f5c9' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Johnson and Johnson is second with 0.17 points",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Johnson &amp; Johnson",
+        "y_value": "0.17",
+        "svg_x": 98.28571428571429,
+        "svg_y": 141
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='391' height='372' viewBox='0 0 391 372'><g transform='translate(117.36025403784441,64)'><rect x='0' y='141' width='98.28571428571429' height='18' fill='#e6f5c9' stroke='#e6f5c9' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "Olympus corporation is third with 0.9 points",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Olympus Corporation",
+        "y_value": "0.9",
+        "svg_x": 49.714285714285715,
+        "svg_y": 221
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='391' height='372' viewBox='0 0 391 372'><g transform='translate(117.36025403784441,64)'><rect x='0' y='221' width='49.714285714285715' height='18' fill='#e6f5c9' stroke='#e6f5c9' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "Other smaller companies share 0.11 points",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Others",
+        "y_value": "0.11",
+        "svg_x": 89.71428571428572,
+        "svg_y": 241
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='391' height='372' viewBox='0 0 391 372'><g transform='translate(117.36025403784441,64)'><rect x='0' y='241' width='89.71428571428572' height='18' fill='#e6f5c9' stroke='#e6f5c9' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "chart_metadata": {
+    "width": 661,
+    "height": 364,
+    "viewBox": "0 0 661 364",
+    "plot_transform": "translate(66.3,107)",
+    "chart_palette": [
+      "#fc4f30",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#000",
+      "#f0f0f0",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Prevalence goes up in the 90s",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "1995",
+        "y_value": "0.15",
+        "svg_x": 28.571,
+        "svg_y": 50.857
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='661' height='364' viewBox='0 0 661 364'><g transform='translate(66.3,107)'><path fill='#fc4f30' stroke='#fc4f30' stroke-width='1' d='M0,114.286L7.138,118.286L14.295,98.857L21.433,71.429L28.571,50.857'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "down in the 2000s",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "0.10",
+        "svg_x": 100.01385222124442,
+        "svg_y": 145.85714285714283
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='661' height='364' viewBox='0 0 661 364'><g transform='translate(66.3,107)'><path fill='#fc4f30' stroke='#fc4f30' stroke-width='1' d='M28.571,50.857L35.709,34.286L42.867,28L50.005,38.857L57.143,40.571L64.281,44.571L71.438,42.857L78.576,50.857L85.714,59.429L92.852,64L100.01,66.286'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "stabilises from the 2010s",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "0.05",
+        "svg_x": 171.43264561129035,
+        "svg_y": 174.42857142857142
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='661' height='364' viewBox='0 0 661 364'><g transform='translate(66.3,107)'><path fill='#fc4f30' stroke='#fc4f30' stroke-width='1' d='M100.01,66.286L107.148,74.286L114.286,77.714L121.424,77.143L128.581,69.143L135.719,60L142.857,57.143L149.995,58.857L157.153,52.571L164.291,61.714L171.429,64.571L178.567,70.857L185.724,63.429L192.862,61.143L200,56L200,200L192.862,200L185.724,200L178.567,200L171.429,200L164.291,200L157.153,200L149.995,200L142.857,200L135.719,200L128.581,200L121.424,200L114.286,200L107.148,200L100.01,200'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 315,
+    "viewBox": "0 0 346 315",
+    "plot_transform": "translate(62.69999999999999,49.020815280171306)",
+    "chart_palette": [
+      "#a99cbc",
+      "#888",
+      "#000000",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "It is shown that the population of Uganda has increased from 2015 to 2017",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "35.49",
+        "svg_x": 1,
+        "svg_y": 58.040000000000006
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='315' viewBox='0 0 346 315'><g transform='translate(62.69999999999999,49.020815280171306)'><path fill='#a99cbc' d='M1,58.040000000000006h18v141.95999999999998h-18Z'/><path fill='#a99cbc' d='M21,53.759999999999984h18v146.24h-18Z'/><path fill='#a99cbc' d='M41,49.319999999999986h18v150.68h-18Z'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "and it is predicted that it will continue to rise until 2025",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2025",
+        "y_value": "47.79",
+        "svg_x": 201,
+        "svg_y": 8.840000000000003
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='315' viewBox='0 0 346 315'><g transform='translate(62.69999999999999,49.020815280171306)'><path fill='#a99cbc' d='M1,58.040000000000006h18v141.95999999999998h-18Z'/><path fill='#a99cbc' d='M21,53.759999999999984h18v146.24h-18Z'/><path fill='#a99cbc' d='M41,49.319999999999986h18v150.68h-18Z'/><path fill='#a99cbc' d='M61,44.720000000000006h18v155.28h-18Z'/><path fill='#a99cbc' d='M81,40.72h18v159.28h-18Z'/><path fill='#a99cbc' d='M101,35.12h18v164.88h-18Z'/><path fill='#a99cbc' d='M121,30.159999999999986h18v169.84h-18Z'/><path fill='#a99cbc' d='M141,25.080000000000013h18v174.92h-18Z'/><path fill='#a99cbc' d='M161,19.80000000000002h18v180.2h-18Z'/><path fill='#a99cbc' d='M181,14.400000000000013h18v185.6h-18Z'/><path fill='#a99cbc' d='M201,8.840000000000003h18v191.16h-18Z'/></g></svg>"
+    }
+  ]
+}

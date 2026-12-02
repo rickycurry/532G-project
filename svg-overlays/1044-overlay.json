@@ -1,0 +1,28 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 282,
+    "viewBox": "0 0 346 282",
+    "plot_transform": "translate(72.69999999999999,41.33012701892219)",
+    "chart_palette": [
+      "#3e5c69",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There has been a slow but steady increase in Grey population from 2009 to 2019.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Grey population pressure",
+        "svg_x": 0,
+        "svg_y": 60
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='282' viewBox='0 0 346 282'><g transform='translate(72.69999999999999,41.33012701892219)'><path fill='#3e5c69' stroke='#3e5c69' stroke-width='2' d='M0,60L19.989,56.571L39.978,53.714L59.967,46.857L80.011,40L100,34.286L119.989,29.143L139.978,25.143L160.022,21.143L180.011,17.143L200,13.714'/></g></svg>"
+    }
+  ]
+}

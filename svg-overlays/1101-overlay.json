@@ -1,0 +1,37 @@
+{
+  "chart_metadata": {
+    "width": 369,
+    "height": 296,
+    "viewBox": "0 0 369 296",
+    "plot_transform": "translate(84.4,55.5)",
+    "chart_palette": [
+      "#ccebc5"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "After a short increase initally, families below the poverty line declined until 2000",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "1990",
+        "y_value": "10000",
+        "svg_x": 0,
+        "svg_y": 58.04
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='369' height='296' viewBox='0 0 369 296'><g transform='translate(84.4,55.5)'><path fill='#ccebc5' stroke='#ccebc5' stroke-width='2' d='M0,58.04L6.892,45.76L13.784,37.12L20.695,32.14L27.587,38.94L34.479,49.36L41.371,45.84L48.282,53.52L55.174,56.28L62.066,64.16L68.958,72L75.869,63.74L82.761,55.42L89.653,47.86L96.545,43.3L103.455,46.86L110.347,46.64L117.239,47.54L124.131,37.06L131.042,24.16L137.934,12'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "From there, families in poverty increased until 2014 when it sharply declined",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2000",
+        "y_value": "4000",
+        "svg_x": 137.934,
+        "svg_y": 12
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='369' height='296' viewBox='0 0 369 296'><g transform='translate(84.4,55.5)'><path fill='#ccebc5' stroke='#ccebc5' stroke-width='2' d='M137.934,12L144.826,10.06L151.718,9.6L158.629,17.4L165.521,10.66L172.413,28.22L179.305,38.38L186.216,44.2L193.108,49.92L200,68.92'/></g></svg>"
+    }
+  ]
+}
