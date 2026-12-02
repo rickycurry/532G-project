@@ -1,0 +1,88 @@
+{
+    "chart_metadata": {
+    "width": 351,
+    "height": 333,
+    "viewBox": "0 0 351 333",
+    "plot_transform": "translate(51.8602540378444,61.095624388564104)",
+    "chart_palette": [
+    "#bf5b17",
+    "#fff",
+    "#888",
+    "#ddd"
+    ]
+    },
+    "annotations": [
+    {
+    "id": 1,
+    "caption_segment": "The monthly percentage of change in disposable income in the US from November 2019 to November 2020 fluctuates very rapidly.",
+    "fact_type": "trend",
+    "data_coordinates": {
+    "x_label": "Nov '19 to Nov '20*",
+    "y_value": "0.005 to -0.012",
+    "svg_x": 130,
+    "svg_y": 145.45454545454547
+    },
+    "overlay_svg": "<svg xmlns='[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)' width='351' height='333' viewBox='0 0 351 333'><g transform='translate(51.8602540378444,61.095624388564104)'><rect x='0' y='8' width='260' height='185' fill='#bf5b17' fill-opacity='0.12' stroke='#fff' stroke-width='1.5' stroke-dasharray='4,2'/><line x1='0' y1='145.45454545454547' x2='260' y2='145.45454545454547' stroke='#fff' stroke-width='1' stroke-dasharray='2,2'/></g></svg>"
+    },
+    {
+    "id": 2,
+    "caption_segment": "The largest change is between April and August, where the percentage drops around 0.18.",
+    "fact_type": "comparison",
+    "data_coordinates": {
+    "x_label": "Apr '20 to Aug '20",
+    "y_value": "0.148 to -0.031",
+    "svg_x": 20,
+    "svg_y": 10.909090909090914
+    },
+    "overlay_svg": "<svg xmlns='[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)' width='351' height='333' viewBox='0 0 351 333'><g transform='translate(51.8602540378444,61.095624388564104)'><rect x='1' y='10.909090909090914' width='18' height='134.54545454545456' fill='#bf5b17' fill-opacity='0.25' stroke='#fff' stroke-width='1.8'/><rect x='21' y='145.45454545454547' width='18' height='28.18181818181816' fill='#bf5b17' fill-opacity='0.25' stroke='#fff' stroke-width='1.8'/><line x1='10' y1='10.909090909090914' x2='30' y2='173.63636363636363' stroke='#fff' stroke-width='2' stroke-dasharray='3,2'/><circle cx='10' cy='10.909090909090914' r='4' fill='#bf5b17' stroke='#fff' stroke-width='1.5'/><circle cx='30' cy='173.63636363636363' r='4' fill='#bf5b17' stroke='#fff' stroke-width='1.5'/></g></svg>"
+    },
+    {
+    "id": 3,
+    "caption_segment": "There is no visual data for December, meaning the percentage was not recorded, or at 0.",
+    "fact_type": "point_value",
+    "data_coordinates": {
+    "x_label": "Dec '19",
+    "y_value": "0",
+    "svg_x": 50,
+    "svg_y": 145.45454545454547
+    },
+    "overlay_svg": "<svg xmlns='[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)' width='351' height='333' viewBox='0 0 351 333'><g transform='translate(51.8602540378444,61.095624388564104)'><rect x='41' y='143.45454545454547' width='18' height='4' fill='#fff' fill-opacity='0.4' stroke='#fff' stroke-width='1.2'/><circle cx='50' cy='145.45454545454547' r='4.5' fill='#bf5b17' stroke='#fff' stroke-width='1.5'/></g></svg>"
+    },
+    {
+    "id": 4,
+    "caption_segment": "Since December, the percentage fluctuates between being positive for a few months, to negative.",
+    "fact_type": "trend",
+    "data_coordinates": {
+    "x_label": "Dec '19 to Nov '20*",
+    "y_value": "0.148 to -0.048",
+    "svg_x": 130,
+    "svg_y": 145.45454545454547
+    },
+    "overlay_svg": "<svg xmlns='[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)' width='351' height='333' viewBox='0 0 351 333'><g transform='translate(51.8602540378444,61.095624388564104)'><line x1='0' y1='145.45454545454547' x2='260' y2='145.45454545454547' stroke='#fff' stroke-width='1.5' stroke-dasharray='4,2'/><rect x='1' y='10.909090909090914' width='18' height='134.54545454545456' fill='#fff' fill-opacity='0.18' stroke='#fff' stroke-width='1.2'/><rect x='61' y='139.0909090909091' width='18' height='6.363636363636374' fill='#fff' fill-opacity='0.18' stroke='#fff' stroke-width='1.2'/><rect x='81' y='137.27272727272728' width='18' height='8.181818181818187' fill='#fff' fill-opacity='0.18' stroke='#fff' stroke-width='1.2'/><rect x='141' y='145.45454545454547' width='18' height='15.454545454545439' fill='#bf5b17' fill-opacity='0.35' stroke='#bf5b17' stroke-width='1.5'/><rect x='161' y='145.45454545454547' width='18' height='43.636363636363626' fill='#bf5b17' fill-opacity='0.35' stroke='#bf5b17' stroke-width='1.5'/></g></svg>"
+    },
+    {
+    "id": 5,
+    "caption_segment": "The lowest percentage is in may 2020 at almost -0.05.",
+    "fact_type": "minimum",
+    "data_coordinates": {
+    "x_label": "May '20",
+    "y_value": "-0.048",
+    "svg_x": 170,
+    "svg_y": 189.0909090909091
+    },
+    "overlay_svg": "<svg xmlns='[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)' width='351' height='333' viewBox='0 0 351 333'><g transform='translate(51.8602540378444,61.095624388564104)'><line x1='170' y1='145.45454545454547' x2='170' y2='189.0909090909091' stroke='#fff' stroke-width='1.8' stroke-dasharray='3,2'/><circle cx='170' cy='189.0909090909091' r='4.5' fill='#bf5b17' stroke='#fff' stroke-width='1.5'/><rect x='161' y='145.45454545454547' width='18' height='43.636363636363626' fill='none' stroke='#fff' stroke-width='1.8'/></g></svg>"
+    },
+    {
+    "id": 6,
+    "caption_segment": "The percentage does not rise to the original again at all on the chart, showing a significant decrease overall.",
+    "fact_type": "comparison",
+    "data_coordinates": {
+    "x_label": "Nov '19 to Nov '20*",
+    "y_value": "0.005 to -0.012",
+    "svg_x": 210,
+    "svg_y": 156.36363636363635
+    },
+    "overlay_svg": "<svg xmlns='[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)' width='351' height='333' viewBox='0 0 351 333'><g transform='translate(51.8602540378444,61.095624388564104)'><line x1='0' y1='140.9090909090909' x2='260' y2='140.9090909090909' stroke='#fff' stroke-width='1.2' stroke-dasharray='3,2'/><circle cx='190' cy='140.9090909090909' r='4' fill='#bf5b17' stroke='#fff' stroke-width='1.5'/><circle cx='210' cy='156.36363636363635' r='4' fill='#bf5b17' stroke='#fff' stroke-width='1.5'/><line x1='190' y1='140.9090909090909' x2='210' y2='156.36363636363635' stroke='#fff' stroke-width='1.8'/></g></svg>"
+    }
+    ]
+    }
