@@ -1,0 +1,56 @@
+{
+  "chart_metadata": {
+    "width": 332,
+    "height": 365,
+    "viewBox": "0 0 332 365",
+    "plot_transform": "translate(74.7,37)",
+    "chart_palette": [
+      "#666666",
+      "#888",
+      "#fff",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There are thousands of Bayern Munich fans",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Nov 2018",
+        "y_value": "350.92",
+        "svg_x": 375.16,
+        "svg_y": 261
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='332' height='365' viewBox='0 0 332 365'><g transform='translate(74.7,37)'><rect x='375.16' y='261' width='175.46' height='18' fill='#666666' stroke='#666666' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "this number has seen a steady growth over the last twelve years",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005/06 to Nov 2018",
+        "y_value": "156.67 to 350.92",
+        "svg_x_start": 100.5,
+        "svg_y_start": 1,
+        "svg_x_end": 375.16,
+        "svg_y_end": 261
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='332' height='365' viewBox='0 0 332 365'><g transform='translate(74.7,37)'><rect x='100.5' y='1' width='78.335' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='178.835' y='21' width='82.29' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='261.125' y='41' width='88.49' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='349.615' y='61' width='90.845' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='440.46' y='81' width='95.375' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='535.835' y='101' width='102.12' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='638.955' y='121' width='115.6' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='754.555' y='141' width='131.04' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='885.595' y='161' width='141.78' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='1027.375' y='181' width='153.385' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='1180.76' y='201' width='162.71' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='1343.47' y='221' width='165.28' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='1508.755' y='241' width='170.235' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='1678.99' y='261' width='175.46' height='18' fill='#666666' stroke='#666666' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The number of fans has grown by about a third",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2005/06 to Nov 2018",
+        "y_value": "156.67 to 350.92",
+        "svg_x_start": 100.5,
+        "svg_y_start": 1,
+        "svg_x_end": 375.16,
+        "svg_y_end": 261
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='332' height='365' viewBox='0 0 332 365'><g transform='translate(74.7,37)'><rect x='100.5' y='1' width='78.335' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='178.835' y='21' width='82.29' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='261.125' y='41' width='88.49' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='349.615' y='61' width='90.845' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='440.46' y='81' width='95.375' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='535.835' y='101' width='102.12' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='638.955' y='121' width='115.6' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='754.555' y='141' width='131.04' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='885.595' y='161' width='141.78' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='1027.375' y='181' width='153.385' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='1180.76' y='201' width='162.71' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='1343.47' y='221' width='165.28' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='1508.755' y='241' width='170.235' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><rect x='1678.99' y='261' width='175.46' height='18' fill='#666666' stroke='#666666' stroke-width='1'/><line x1='100.5' y1='1' x2='375.16' y2='261' stroke='#888' stroke-width='1' stroke-dasharray='4,4'/></g></svg>"
+    }
+  ]
+}

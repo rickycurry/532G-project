@@ -1,0 +1,42 @@
+{
+  "chart_metadata": {
+    "width": 331,
+    "height": 300,
+    "viewBox": "0 0 331 300",
+    "plot_transform": "translate(65.5302540378444,37)",
+    "chart_palette": [
+      "#B0B0B0",
+      "#7F7F7F",
+      "#FFFFFF",
+      "#e5e5e5",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The worldwide number of full time employees is back at similar levels in 2019 compared to 2006 to just over 120,000.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2006",
+        "y_value": "120,000",
+        "svg_x": 184.63388093232237,
+        "svg_y": 15.384615384615374
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='331' height='300' viewBox='0 0 331 300'><g transform='translate(65.5302540378444,37)'><g transform='translate(0,0)'><path fill='#B0B0B0' d='M0,9.269L15.375,13.298L30.75,19.131L46.167,30.308L61.542,42L76.917,38.308L92.291,34.923L107.709,37.385L123.083,35.846L138.458,37.231L153.833,37.385L169.25,34.154L184.625,29.077L200,13.385L200,200L184.625,200L169.25,200L153.833,200L138.458,200L123.083,200L107.709,200L92.291,200L76.917,200L61.542,200L46.167,200L30.75,200L15.375,200L0,200Z'/><circle fill='#7F7F7F' cx='184.63388093232237' cy='15.384615384615374' r='2'/><circle fill='#7F7F7F' cx='184.63388093232237' cy='15.384615384615374' r='2'/></g></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The worldwide number of full time employees dropped to 100,000 in 2010.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "100,000",
+        "svg_x": 153.833,
+        "svg_y": 46.153846153846146
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='331' height='300' viewBox='0 0 331 300'><g transform='translate(65.5302540378444,37)'><g transform='translate(0,0)'><path fill='#B0B0B0' d='M0,9.269L15.375,13.298L30.75,19.131L46.167,30.308L61.542,42L76.917,38.308L92.291,34.923L107.709,37.385L123.083,35.846L138.458,37.231L153.833,37.385L169.25,34.154L184.625,29.077L200,13.385L200,200L184.625,200L169.25,200L153.833,200L138.458,200L123.083,200L107.709,200L92.291,200L76.917,200L61.542,200L46.167,200L30.75,200L15.375,200L0,200Z'/><circle fill='#7F7F7F' cx='153.833' cy='46.153846153846146' r='2'/><circle fill='#7F7F7F' cx='153.833' cy='46.153846153846146' r='2'/></g></g></svg>"
+    }
+  ]
+}
