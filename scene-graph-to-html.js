@@ -2,6 +2,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import * as vega from 'vega';
+import { JSDOM } from 'jsdom';
+import * as d3 from 'd3';
 
 const args = process.argv.slice(2);
 const opt = (name, dflt) => {
@@ -65,6 +67,11 @@ function toSVG(json) {
     .svg();
 }
 
+function fixupD3(body) {
+  d3.select(body).selectAll("path")
+    .attr("aria-label", null);
+}
+
 const page = (title, svg) => `<!DOCTYPE html>
 <html>
 <head><meta charset="utf-8"><title>${title}</title>
@@ -85,7 +92,11 @@ for (const file of files) {
   try {
     const svg = toSVG(JSON.parse(await fs.readFile(file, 'utf8')));
     const name = path.basename(file, '.json') + '.html';
-    await fs.writeFile(path.join(outDir, name), page(name, svg));
+    const dom = new JSDOM(page(name, svg), { runScripts: "outside-only" });
+
+    fixupD3(dom.window.document.body);
+
+    await fs.writeFile(path.join(outDir, name), dom.serialize());
     console.log(`ok    ${file} -> ${path.join(outDir, name)}`);
   } catch (err) {
     console.error(`FAIL  ${file}: ${err.message}`);
