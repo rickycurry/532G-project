@@ -1,0 +1,66 @@
+{
+  "chart_metadata": {
+    "width": 393,
+    "height": 347,
+    "viewBox": "0 0 393 347",
+    "plot_transform": "translate(96.1,97.5)",
+    "chart_palette": [
+      "#666666",
+      "#e5e5e5",
+      "#ddd",
+      "#FFFFFF",
+      "#7F7F7F",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "In 1979 there was 4,000,000",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "1979",
+        "y_value": "4,000,000",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='393' height='347' viewBox='0 0 393 347'><g transform='translate(96.1,97.5)'><circle cx='0' cy='0' r='4' fill='#666666' stroke='#666666' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "by 2019 this had reduced to 300,000",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2019",
+        "y_value": "300,000",
+        "svg_x": 200,
+        "svg_y": 160
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='393' height='347' viewBox='0 0 393 347'><g transform='translate(96.1,97.5)'><circle cx='200' cy='160' r='4' fill='#666666' stroke='#666666' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "While the general trend is downwards",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "1979 to 2019",
+        "y_value": "4,000,000 to 300,000",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='393' height='347' viewBox='0 0 393 347'><g transform='translate(96.1,97.5)'><path d='M0,0L200,160' fill='none' stroke='#666666' stroke-width='2'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "in 1991 and 2010 there were big increases",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "1991, 2010",
+        "y_value": "approx 1,000, 1,000",
+        "svg_x": 10,
+        "svg_y": 180
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='393' height='347' viewBox='0 0 393 347'><g transform='translate(96.1,97.5)'><circle cx='10' cy='180' r='4' fill='#666666' stroke='#666666' stroke-width='1'/><circle cx='100' cy='180' r='4' fill='#666666' stroke='#666666' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

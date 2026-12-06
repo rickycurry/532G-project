@@ -1,0 +1,28 @@
+{
+  "chart_metadata": {
+    "width": 322,
+    "height": 456,
+    "viewBox": "0 0 322 456",
+    "plot_transform": "translate(61,42)",
+    "chart_palette": [
+      "#51b2e5",
+      "#979797",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The difference between the hospitals with the highest and lowest number of transplants is around 100.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "University of Alabama",
+        "y_value": "400",
+        "svg_x": 149.5,
+        "svg_y": 3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='456' viewBox='0 0 322 456'><g transform='translate(61,42)'><rect x='141' y='57.00000000000001' width='18' height='143' fill='#51b2e5' stroke='#51b2e5' stroke-width='1' /><rect x='1' y='16.999999999999993' width='18' height='183' fill='#51b2e5' stroke='#51b2e5' stroke-width='1' /></g></svg>"
+    }
+  ]
+}

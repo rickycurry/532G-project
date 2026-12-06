@@ -1,0 +1,53 @@
+{
+  "chart_metadata": {
+    "width": 618,
+    "height": 343,
+    "viewBox": "0 0 618 343",
+    "plot_transform": "translate(83.59976541518077,99.24011537017762)",
+    "chart_palette": [
+      "#3580b1",
+      "#888",
+      "#ddd",
+      "#000",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The mean number of games played is around 1,000.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "1,000",
+        "y_value": "around 1,000",
+        "svg_x": 83.33333333333334,
+        "svg_y": 161
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='618' height='343' viewBox='0 0 618 343'><g transform='translate(83.59976541518077,99.24011537017762)'><circle cx='83.33333333333334' cy='161' r='4' fill='#3580b1' stroke='#000' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The median number of games played is around 1,100.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "1,100",
+        "y_value": "around 1,100",
+        "svg_x": 83.33333333333334,
+        "svg_y": 141
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='618' height='343' viewBox='0 0 618 343'><g transform='translate(83.59976541518077,99.24011537017762)'><circle cx='83.33333333333334' cy='141' r='4' fill='#3580b1' stroke='#000' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The number of games played by Todd Helton is likely to be a statistical anomaly.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Todd Helton",
+        "y_value": "statistical anomaly",
+        "svg_x": 83.33333333333334,
+        "svg_y": 161
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='618' height='343' viewBox='0 0 618 343'><g transform='translate(83.59976541518077,99.24011537017762)'><circle cx='83.33333333333334' cy='161' r='4' fill='#3580b1' stroke='#000' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

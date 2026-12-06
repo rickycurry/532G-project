@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 364,
+    "height": 362,
+    "viewBox": "0 0 364 362",
+    "plot_transform": "translate(81.51879502661797,69.34062043356595)",
+    "chart_palette": [
+      "#DB4437",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There are range of social media platforms being used.",
+      "fact_type": "range",
+      "data_coordinates": {
+        "x_label": "Response",
+        "y_value": "0 to 100",
+        "svg_x": 81.51879502661797,
+        "svg_y": 69.34062043356595
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='364' height='362' viewBox='0 0 364 362'><g transform='translate(81.51879502661797,69.34062043356595)'><rect x='0' y='221' width='194' height='18' fill='#DB4437'/><rect x='0' y='21' width='184' height='18' fill='#DB4437'/><rect x='0' y='181' width='172' height='18' fill='#DB4437'/><rect x='0' y='121' width='144' height='18' fill='#DB4437'/><rect x='0' y='1' width='113.99999999999999' height='18' fill='#DB4437'/><rect x='0' y='101' width='113.99999999999999' height='18' fill='#DB4437'/><rect x='0' y='61' width='104' height='18' fill='#DB4437'/><rect x='0' y='81' width='100' height='18' fill='#DB4437'/><rect x='0' y='41' width='82' height='18' fill='#DB4437'/><rect x='0' y='201' width='18' height='18' fill='#DB4437'/><rect x='0' y='141' width='18' height='18' fill='#DB4437'/><rect x='0' y='161' width='6' height='18' fill='#DB4437'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The most used are twitter Facebook and YouTube",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Response",
+        "y_value": "0 to 100",
+        "svg_x": 81.51879502661797,
+        "svg_y": 69.34062043356595
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='364' height='362' viewBox='0 0 364 362'><g transform='translate(81.51879502661797,69.34062043356595)'><rect x='0' y='221' width='194' height='18' fill='#DB4437'/><rect x='0' y='21' width='184' height='18' fill='#DB4437'/><rect x='0' y='181' width='172' height='18' fill='#DB4437'/><rect x='0' y='121' width='144' height='18' fill='#DB4437'/><rect x='0' y='1' width='113.99999999999999' height='18' fill='#DB4437'/><rect x='0' y='101' width='113.99999999999999' height='18' fill='#DB4437'/><rect x='0' y='61' width='104' height='18' fill='#DB4437'/><rect x='0' y='81' width='100' height='18' fill='#DB4437'/><rect x='0' y='41' width='82' height='18' fill='#DB4437'/><rect x='0' y='201' width='18' height='18' fill='#DB4437'/><rect x='0' y='141' width='18' height='18' fill='#DB4437'/><rect x='0' y='161' width='6' height='18' fill='#DB4437'/></g></svg>"
+    }
+  ]
+}

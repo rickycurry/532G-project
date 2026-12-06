@@ -1,0 +1,42 @@
+{
+  "chart_metadata": {
+    "width": 361,
+    "height": 300,
+    "viewBox": "0 0 361 300",
+    "plot_transform": "translate(80.5,37)",
+    "chart_palette": [
+      "#666666",
+      "#7F7F7F",
+      "#FFFFFF",
+      "#e5e5e5",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Starting from about 34,000 euros a year it has been progressively increasing, with the exception of a dip in 2001 of about 1,000 euros.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2000",
+        "y_value": "34,000",
+        "svg_x": 0,
+        "svg_y": 111.11111111111111
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='361' height='300' viewBox='0 0 361 300'><g transform='translate(80.5,37)'><path fill='#666666' stroke='#666666' stroke-width='1' d='M0,111.11111111111111L20.038,105.924L40.022,115.756L60.005,114.04L79.989,124.716L100.027,129.702L120.011,131.071L139.995,132.116L159.978,135.324L180.016,149.316L200,147.476L200,200L180.016,200L159.978,200L139.995,200L120.011,200L100.027,200L79.989,200L60.005,200L40.022,200L20.038,200L0,200Z' fill-opacity='0.5' stroke-opacity='0.5'/><circle fill='#000' stroke='#000' stroke-width='1' cx='0' cy='111.11111111111111' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='20.038' cy='105.924' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='40.022' cy='115.756' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='60.005' cy='114.04' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='79.989' cy='124.716' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='100.027' cy='129.702' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='120.011' cy='131.071' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='139.995' cy='132.116' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='159.978' cy='135.324' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='180.016' cy='149.316' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='200' cy='147.476' r='2'/></g></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "It then kept going up from 2002, when it was about 35,000 euros, to a peak in the first half of 2008 of about 46,000 euros, with a slight dip in the latter half of 2008 to about 45,000 euros.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2002",
+        "y_value": "35,000",
+        "svg_x": 40.022,
+        "svg_y": 115.756
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='361' height='300' viewBox='0 0 361 300'><g transform='translate(80.5,37)'><path fill='#666666' stroke='#666666' stroke-width='1' d='M40.022,115.756L60.005,114.04L79.989,124.716L100.027,129.702L120.011,131.071L139.995,132.116L159.978,135.324L180.016,149.316L200,147.476L200,200L180.016,200L159.978,200L139.995,200L120.011,200L100.027,200L79.989,200L60.005,200L40.022,200L20.038,200L0,200Z' fill-opacity='0.5' stroke-opacity='0.5'/><circle fill='#000' stroke='#000' stroke-width='1' cx='40.022' cy='115.756' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='60.005' cy='114.04' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='79.989' cy='124.716' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='100.027' cy='129.702' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='120.011' cy='131.071' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='139.995' cy='132.116' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='159.978' cy='135.324' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='180.016' cy='149.316' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='200' cy='147.476' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='200' cy='200' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='180.016' cy='200' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='159.978' cy='200' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='139.995' cy='200' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='120.011' cy='200' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='100.027' cy='200' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='79.989' cy='200' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='60.005' cy='200' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='40.022' cy='200' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='20.038' cy='200' r='2'/><circle fill='#000' stroke='#000' stroke-width='1' cx='0' cy='200' r='2'/></g></g></svg>"
+    }
+  ]
+}

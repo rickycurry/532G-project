@@ -1,0 +1,112 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 314,
+    "viewBox": "0 0 346 314",
+    "plot_transform": "translate(72.69999999999999,54.83012701892219)",
+    "chart_palette": [
+      "#d190b6",
+      "#979797",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "In 1990 acetic acid production the United states was aproximately 1600 x 1000 metric tons",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "1990",
+        "y_value": "1600",
+        "svg_x": 0,
+        "svg_y": 105.029
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='314' viewBox='0 0 346 314'><g transform='translate(72.69999999999999,54.83012701892219)'><circle cx='0' cy='105.029' r='2' fill='#d190b6' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "this increased steadily to just over 3000 x 1000 metric tons in the year 2000",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2000",
+        "y_value": "3000",
+        "svg_x": 103.455,
+        "svg_y": 26
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='314' viewBox='0 0 346 314'><g transform='translate(72.69999999999999,54.83012701892219)'><path d='M0,105.029L103.455,26' fill='none' stroke='#d190b6' stroke-width='2'/><circle cx='103.455' cy='26' r='2' fill='#d190b6' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "Production remained at this level for five years",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "3000",
+        "svg_x": 137.934,
+        "svg_y": 42.857
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='314' viewBox='0 0 346 314'><g transform='translate(72.69999999999999,54.83012701892219)'><path d='M103.455,26L137.934,42.857' fill='none' stroke='#d190b6' stroke-width='2'/><circle cx='137.934' cy='42.857' r='2' fill='#d190b6' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "when the production levels started to decline, falling to around 2750 x 1000 metric tons in the year 2010",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "2750",
+        "svg_x": 172.413,
+        "svg_y": 41.429
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='314' viewBox='0 0 346 314'><g transform='translate(72.69999999999999,54.83012701892219)'><path d='M137.934,42.857L172.413,41.429' fill='none' stroke='#d190b6' stroke-width='2'/><circle cx='172.413' cy='41.429' r='2' fill='#d190b6' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 5,
+      "caption_segment": "Production dipped to almost 2500x1000 metric tonnes in 2011",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2011",
+        "y_value": "2500",
+        "svg_x": 186.216,
+        "svg_y": 29.429
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='314' viewBox='0 0 346 314'><g transform='translate(72.69999999999999,54.83012701892219)'><circle cx='186.216' cy='29.429' r='2' fill='#d190b6' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 6,
+      "caption_segment": "then increased to around 2750 x 1000 metric tons for the years 2012 to 2015",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "2750",
+        "svg_x": 200,
+        "svg_y": 23.143
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='314' viewBox='0 0 346 314'><g transform='translate(72.69999999999999,54.83012701892219)'><path d='M186.216,29.429L200,23.143' fill='none' stroke='#d190b6' stroke-width='2'/><circle cx='200' cy='23.143' r='2' fill='#d190b6' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 7,
+      "caption_segment": "It increased to 3000 x1000 metric tons in 2017",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2017",
+        "y_value": "3000",
+        "svg_x": 200,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='314' viewBox='0 0 346 314'><g transform='translate(72.69999999999999,54.83012701892219)'><circle cx='200' cy='0' r='2' fill='#d190b6' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 8,
+      "caption_segment": "further increasing to 3100 x1000 in 2020",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2020",
+        "y_value": "3100",
+        "svg_x": 200,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='314' viewBox='0 0 346 314'><g transform='translate(72.69999999999999,54.83012701892219)'><circle cx='200' cy='0' r='2' fill='#d190b6' stroke='none'/></g></svg>"
+    }
+  ]
+}

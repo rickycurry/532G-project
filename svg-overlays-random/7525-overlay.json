@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 397,
+    "height": 385,
+    "viewBox": "0 0 397 385",
+    "plot_transform": "translate(123.86471820493492,49)",
+    "chart_palette": [
+      "#a6bddb",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The Pacific Coast League had the highest attendance in that time period with around 7 million.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Pacific Coast League",
+        "y_value": "7",
+        "svg_x": 123.86471820493492,
+        "svg_y": 129.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='397' height='385' viewBox='0 0 397 385'><g transform='translate(123.86471820493492,49)'><circle cx='123.86471820493492' cy='129.5' r='4' fill='#a6bddb' stroke='#000' stroke-width='1.5'/><line x1='123.86471820493492' y1='129.5' x2='123.86471820493492' y2='129.5' stroke='#000' stroke-width='1' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The lowest attendance was for the Appalachian League with less than 0.5 million.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Appalachian League",
+        "y_value": "0.5",
+        "svg_x": 123.86471820493492,
+        "svg_y": 289.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='397' height='385' viewBox='0 0 397 385'><g transform='translate(123.86471820493492,49)'><circle cx='123.86471820493492' cy='289.5' r='4' fill='#a6bddb' stroke='#000' stroke-width='1.5'/><line x1='123.86471820493492' y1='289.5' x2='123.86471820493492' y2='289.5' stroke='#000' stroke-width='1' stroke-dasharray='4,4'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 282,
+    "viewBox": "0 0 338 282",
+    "plot_transform": "translate(68.79999999999998,37)",
+    "chart_palette": [
+      "#D9B300",
+      "#C8C6C4",
+      "#605E5C",
+      "#252423",
+      "#000",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There has been a steady growth of apple stores between 2005 to 2015.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005 to 2015",
+        "y_value": "growth",
+        "svg_x": "0,19.989,39.978,59.967,80.011,100,119.989,139.978,160.022,180.011,200",
+        "svg_y": "153.6,134,121.2,101.2,90.8,73.2,57.2,44,33.6,25.2,14.8"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='282' viewBox='0 0 338 282'><g transform='translate(68.79999999999998,37)'><path fill='#D9B300' stroke='#D9B300' stroke-width='3' stroke-linecap='round' d='M0,153.6L19.989,134L39.978,121.2L59.967,101.2L80.011,90.8L100,73.2L119.989,57.2L139.978,44L160.022,33.6L180.011,25.2L200,14.8'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "At no point does the number of stores reduce.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "14.8",
+        "svg_x": 200,
+        "svg_y": 200
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='282' viewBox='0 0 338 282'><g transform='translate(68.79999999999998,37)'><circle cx='200' cy='200' r='4' fill='#D9B300' stroke='#D9B300' stroke-width='2'/><line x1='200' y1='200' x2='200' y2='200' stroke='#D9B300' stroke-width='1' stroke-dasharray='2,2'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "However there is some yearly variation in the rate of growth.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2006 to 2014",
+        "y_value": "variation",
+        "svg_x": "0,19.989,39.978,59.967,80.011,100,119.989,139.978,160.022,180.011",
+        "svg_y": "153.6,134,121.2,101.2,90.8,73.2,57.2,44,33.6,25.2"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='282' viewBox='0 0 338 282'><g transform='translate(68.79999999999998,37)'><rect x='0' y='153.6' width='19.989' height='19.6' fill='#D9B300' stroke='#D9B300' stroke-width='1'/><rect x='19.989' y='134' width='19.989' height='19.6' fill='#D9B300' stroke='#D9B300' stroke-width='1'/><rect x='39.978' y='121.2' width='19.989' height='19.6' fill='#D9B300' stroke='#D9B300' stroke-width='1'/><rect x='59.967' y='101.2' width='19.989' height='19.6' fill='#D9B300' stroke='#D9B300' stroke-width='1'/><rect x='80.011' y='90.8' width='19.989' height='19.6' fill='#D9B300' stroke='#D9B300' stroke-width='1'/><rect x='100' y='73.2' width='19.989' height='19.6' fill='#D9B300' stroke='#D9B300' stroke-width='1'/><rect x='119.989' y='57.2' width='19.989' height='19.6' fill='#D9B300' stroke='#D9B300' stroke-width='1'/><rect x='139.978' y='44' width='19.989' height='19.6' fill='#D9B300' stroke='#D9B300' stroke-width='1'/><rect x='160.022' y='33.6' width='19.989' height='19.6' fill='#D9B300' stroke='#D9B300' stroke-width='1'/><rect x='180.011' y='25.2' width='19.989' height='19.6' fill='#D9B300' stroke='#D9B300' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

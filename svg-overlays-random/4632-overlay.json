@@ -1,0 +1,64 @@
+{
+  "chart_metadata": {
+    "width": 377,
+    "height": 278,
+    "viewBox": "0 0 377 278",
+    "plot_transform": "translate(88.29999999999998,38)",
+    "chart_palette": [
+      "#d8b5a5",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The highest average number of viewers of Fortnite was in mid-2018.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "200",
+        "svg_x": 18.0,
+        "svg_y": 21.181818181818187
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='377' height='278' viewBox='0 0 377 278'><g transform='translate(88.29999999999998,38)'><circle cx='18.0' cy='21.181818181818187' r='3' fill='#d8b5a5' stroke='none'/><line x1='18.0' y1='21.181818181818187' x2='18.0' y2='0' stroke='#888' stroke-width='1' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The lowest number of viewers of Fortnite (ignoring the initial start point in early 2018) was at the start of 2020.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2020",
+        "y_value": "95.136",
+        "svg_x": 182.0,
+        "svg_y": 95.136
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='377' height='278' viewBox='0 0 377 278'><g transform='translate(88.29999999999998,38)'><circle cx='182.0' cy='95.136' r='3' fill='#d8b5a5' stroke='none'/><line x1='182.0' y1='95.136' x2='182.0' y2='200' stroke='#888' stroke-width='1' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "In general, there was an overall decline in the average number of viewers from the high point in the middle of 2018 to the start of 2020",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2018 to 2020",
+        "y_value": "200 to 95.136",
+        "svg_x": "18.0 to 182.0",
+        "svg_y": "21.181818181818187 to 95.136"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='377' height='278' viewBox='0 0 377 278'><g transform='translate(88.29999999999998,38)'><path d='M18.0,21.181818181818187 L5.99,111.273 L11.401,55.127 L17.391,37.509 L23.188,23.382 L29.179,39.736 L34.976,13.4 L40.966,39.191 L46.957,65.927 L52.754,63.073 L58.744,61 L64.541,55.927 L70.531,45.327 L76.522,86.373 L81.932,76.155 L87.923,73.245 L93.72,69 L99.71,82.873 L105.507,89.364 L111.498,91.264 L117.488,123.709 L123.285,103.636 L129.275,125.936 L135.072,121.482 L141.063,134.236 L147.053,127.564 L152.657,119 L158.647,76.7 L164.444,49.845 L170.435,58.909 L176.232,71.164 L182.222,79.191 L188.213,101.809 L194.01,95.291 L182.0,95.136' fill='none' stroke='#d8b5a5' stroke-width='2'/><circle cx='18.0' cy='21.181818181818187' r='3' fill='#d8b5a5' stroke='none'/><circle cx='182.0' cy='95.136' r='3' fill='#d8b5a5' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "when there was a marked increase again.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2020 to 2020",
+        "y_value": "95.136 to 95.136",
+        "svg_x": "182.0 to 182.0",
+        "svg_y": "95.136 to 95.136"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='377' height='278' viewBox='0 0 377 278'><g transform='translate(88.29999999999998,38)'><line x1='182.0' y1='95.136' x2='182.0' y2='95.136' stroke='#d8b5a5' stroke-width='2' stroke-dasharray='4,4'/></g></svg>"
+    }
+  ]
+}

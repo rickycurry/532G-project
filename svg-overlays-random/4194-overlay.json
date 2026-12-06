@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 417,
+    "height": 382,
+    "viewBox": "0 0 417 382",
+    "plot_transform": "translate(155.5,37)",
+    "chart_palette": [
+      "#d6a5c9",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The most valuable brand is nearly as valuable as the next 2 combined.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "LVMH Group",
+        "y_value": "approx 60",
+        "svg_x": 155.5,
+        "svg_y": 121
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='417' height='382' viewBox='0 0 417 382'><g transform='translate(155.5,37)'><path fill='#d6a5c9' d='M0,121h63.7v18h-63.7Z'/><path fill='#d6a5c9' d='M0,241h72.1v18h-72.1Z'/><path fill='#d6a5c9' d='M0,1h95.375v18h-95.375Z'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Most of the brands are valued under 30 Billion Euros",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "All brands except top 3",
+        "y_value": "< 30",
+        "svg_x": 155.5,
+        "svg_y": 155.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='417' height='382' viewBox='0 0 417 382'><g transform='translate(155.5,37)'><path fill='#d6a5c9' d='M0,161h59.74999999999999v18h-59.74999999999999Z'/><path fill='#d6a5c9' d='M0,221h58.724999999999994v18h-58.724999999999994Z'/><path fill='#d6a5c9' d='M0,101h56.025000000000006v18h-56.025000000000006Z'/><path fill='#d6a5c9' d='M0,141h49.025v18h-49.025Z'/><path fill='#d6a5c9' d='M0,261h49.00000000000001v18h-49.00000000000001Z'/><path fill='#d6a5c9' d='M0,41h45.12500000000001v18h-45.12500000000001Z'/><path fill='#d6a5c9' d='M0,21h43.4v18h-43.4Z'/></g></svg>"
+    }
+  ]
+}

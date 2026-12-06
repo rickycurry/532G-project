@@ -1,0 +1,41 @@
+{
+  "chart_metadata": {
+    "width": 580,
+    "height": 424,
+    "viewBox": "0 0 580 424",
+    "plot_transform": "translate(56.8,79)",
+    "chart_palette": [
+      "#ec8431",
+      "#888",
+      "#000",
+      "#000000",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The divorce population in Italy in 2019hot is higher figures in Lombardy with 200000 divorces",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Lombardy",
+        "y_value": "200,000",
+        "svg_x": 209.5,
+        "svg_y": 3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='580' height='424' viewBox='0 0 580 424'><g transform='translate(56.8,79)'><rect x='201' y='0.6180000000000074' width='18' height='199.382' fill='#ec8431' stroke='#888' stroke-width='1'/><circle cx='210' cy='0.6180000000000074' r='2' fill='#000' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Molise is the region with less divorces with figures very close to 0",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Molise",
+        "y_value": "0",
+        "svg_x": 249.5,
+        "svg_y": 200
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='580' height='424' viewBox='0 0 580 424'><g transform='translate(56.8,79)'><rect x='241' y='196.401' width='18' height='3.5989999999999895' fill='#ec8431' stroke='#888' stroke-width='1'/><circle cx='250' cy='196.401' r='2' fill='#000' stroke='none'/><line x1='241' y1='196.401' x2='241' y2='200' stroke='#888' stroke-width='1' stroke-dasharray='4,2'/></g></svg>"
+    }
+  ]
+}

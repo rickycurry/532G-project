@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 399,
+    "viewBox": "0 0 330 399",
+    "plot_transform": "translate(64.9,65)",
+    "chart_palette": [
+      "#7fc97f",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Sungjae Im was the lowest earning player at just shy of 1.5m USD",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Sungjae Im",
+        "y_value": "1.5",
+        "svg_x": 169.5,
+        "svg_y": 121.14285714285715
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='399' viewBox='0 0 330 399'><g transform='translate(64.9,65)'><path fill='#7fc97f' stroke='#fff' stroke-width='1' d='M161,121.14285714285715h18v78.85714285714285h-18Z'/><circle cx='169.5' cy='121.14285714285715' r='2' fill='#fff' stroke='#888' stroke-width='1'/><line x1='169.5' y1='121.14285714285715' x2='169.5' y2='121.14285714285715' stroke='#888' stroke-width='1' stroke-dasharray='4,2'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "whilst the highest earning player earnt just over double that figure",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Bryson DeChambeau",
+        "y_value": "3.0",
+        "svg_x": 41,
+        "svg_y": 22.285714285714285
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='399' viewBox='0 0 330 399'><g transform='translate(64.9,65)'><path fill='#7fc97f' stroke='#fff' stroke-width='1' d='M41,22.285714285714285h18v177.71428571428572h-18Z'/><circle cx='41' cy='22.285714285714285' r='2' fill='#fff' stroke='#888' stroke-width='1'/><line x1='41' y1='22.285714285714285' x2='41' y2='22.285714285714285' stroke='#888' stroke-width='1' stroke-dasharray='4,2'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The average money earnt was just under 2m USD",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Average",
+        "y_value": "2.0",
+        "svg_x": 100,
+        "svg_y": 88.71428571428572
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='399' viewBox='0 0 330 399'><g transform='translate(64.9,65)'><line x1='100' y1='88.71428571428572' x2='100' y2='88.71428571428572' stroke='#888' stroke-width='1' stroke-dasharray='4,2'/><circle cx='100' cy='88.71428571428572' r='2' fill='#fff' stroke='#888' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

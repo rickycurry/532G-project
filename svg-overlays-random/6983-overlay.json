@@ -1,0 +1,64 @@
+{
+  "chart_metadata": {
+    "width": 445,
+    "height": 377,
+    "viewBox": "0 0 445 377",
+    "plot_transform": "translate(167.5,37)",
+    "chart_palette": [
+      "#cedb9c",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "In 2018 China has the highest rate of Carbon dioxide emissions.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "China (Mainland)",
+        "y_value": "10,000",
+        "svg_x": 182.99436363636366,
+        "svg_y": 41
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='445' height='377' viewBox='0 0 445 377'><g transform='translate(167.5,37)'><rect x='182.99436363636366' y='41' width='182.99436363636366' height='18' fill='#cedb9c' stroke='#888' stroke-width='1' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Argentina has the lowest rate of Carbon dioxide emissions.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Argentina",
+        "y_value": "10,000",
+        "svg_x": 0,
+        "svg_y": 281
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='445' height='377' viewBox='0 0 445 377'><g transform='translate(167.5,37)'><rect x='0' y='281' width='98.47781818181818' height='18' fill='#cedb9c' stroke='#888' stroke-width='1' /></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "Most countries range between 0 to 2000, except a few.",
+      "fact_type": "range",
+      "data_coordinates": {
+        "x_label": "0 to 2000",
+        "y_value": "2000",
+        "svg_x": 0,
+        "svg_y": 241
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='445' height='377' viewBox='0 0 445 377'><g transform='translate(167.5,37)'><rect x='0' y='241' width='7.7850909090909095' height='18' fill='#cedb9c' stroke='#888' stroke-width='1' /><rect x='0' y='261' width='6.891636363636364' height='18' fill='#cedb9c' stroke='#888' stroke-width='1' /><rect x='0' y='61' width='6.143818181818182' height='18' fill='#cedb9c' stroke='#888' stroke-width='1' /><rect x='0' y='1' width='3.555090909090909' height='18' fill='#cedb9c' stroke='#888' stroke-width='1' /></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "United States has the second highest rate",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "United States",
+        "y_value": "10,000",
+        "svg_x": 182.99436363636366,
+        "svg_y": 41
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='445' height='377' viewBox='0 0 445 377'><g transform='translate(167.5,37)'><rect x='182.99436363636366' y='41' width='182.99436363636366' height='18' fill='#cedb9c' stroke='#888' stroke-width='1' /><rect x='0' y='241' width='7.7850909090909095' height='18' fill='#cedb9c' stroke='#888' stroke-width='1' /></g></svg>"
+    }
+  ]
+}

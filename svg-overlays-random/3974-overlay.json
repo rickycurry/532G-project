@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 315,
+    "height": 288,
+    "viewBox": "0 0 315 288",
+    "plot_transform": "translate(57.099999999999994,48)",
+    "chart_palette": [
+      "#7570b3",
+      "#ddd",
+      "#888",
+      "#fff"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The density of hospital beds in Canada is decreasing from 7 units per 1000 population in 1976 to only 2.5 units per 1000 population in 2019.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "1976",
+        "y_value": "7",
+        "svg_x": 0,
+        "svg_y": 3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='288' viewBox='0 0 315 288'><g transform='translate(57.099999999999994,48)'><path fill='#7570b3' stroke='#7570b3' stroke-width='2' d='M0,3L4.661,3.429L9.309,3.714L13.956,6L18.604,7.143L23.265,4L27.913,4.857L32.561,4.571L37.209,5.143L41.869,7.143L46.517,8.571L51.165,11.143L55.813,14.571L60.474,18.857L65.122,28.857L69.77,35.429L74.417,42.571L79.078,45.429L88.374,65.714L93.022,69.429L97.682,70L102.33,74.857L106.978,88L111.626,92.286L116.287,94.571L120.935,96L125.583,100L130.23,101.714L134.891,111.429L139.539,113.714L144.187,115.429L148.835,118.571L153.495,120L158.143,120.571L162.791,120L167.439,120.286L172.1,122.286L176.748,123.714L181.396,125.143L186.044,125.714L190.704,127.714L195.352,127.143L200,128' fill-opacity='0.2' stroke-opacity='1' stroke-dasharray='5,5'/><circle cx='0' cy='3' r='3' fill='#7570b3' stroke='none'/><circle cx='200' cy='128' r='3' fill='#7570b3' stroke='none'/><line x1='0' y1='3' x2='200' y2='128' stroke='#888' stroke-width='1' stroke-dasharray='2,2'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The density of hospital beds in Canada is decreasing from 7 units per 1000 population in 1976 to only 2.5 units per 1000 population in 2019.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "1976",
+        "y_value": "7",
+        "svg_x": 0,
+        "svg_y": 3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='288' viewBox='0 0 315 288'><g transform='translate(57.099999999999994,48)'><path fill='#7570b3' stroke='#7570b3' stroke-width='2' d='M0,3L4.661,3.429L9.309,3.714L13.956,6L18.604,7.143L23.265,4L27.913,4.857L32.561,4.571L37.209,5.143L41.869,7.143L46.517,8.571L51.165,11.143L55.813,14.571L60.474,18.857L65.122,28.857L69.77,35.429L74.417,42.571L79.078,45.429L88.374,65.714L93.022,69.429L97.682,70L102.33,74.857L106.978,88L111.626,92.286L116.287,94.571L120.935,96L125.583,100L130.23,101.714L134.891,111.429L139.539,113.714L144.187,115.429L148.835,118.571L153.495,120L158.143,120.571L162.791,120L167.439,120.286L172.1,122.286L176.748,123.714L181.396,125.143L186.044,125.714L190.704,127.714L195.352,127.143L200,128' fill-opacity='0.2' stroke-opacity='1' stroke-dasharray='5,5'/><circle cx='0' cy='3' r='3' fill='#7570b3' stroke='none'/><circle cx='200' cy='128' r='3' fill='#7570b3' stroke='none'/><line x1='0' y1='3' x2='200' y2='128' stroke='#888' stroke-width='1' stroke-dasharray='2,2'/><rect x='0' y='3' width='4.661' height='0.429' fill='#7570b3' stroke='none'/><rect x='195.352' y='127.143' width='4.648' height='0.857' fill='#7570b3' stroke='none'/></g></svg>"
+    }
+  ]
+}

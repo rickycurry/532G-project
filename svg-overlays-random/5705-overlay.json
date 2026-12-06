@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 355,
+    "height": 425,
+    "viewBox": "0 0 355 425",
+    "plot_transform": "translate(89.8602540378444,79.46152422706632)",
+    "chart_palette": [
+      "#8c6d31",
+      "#ddd",
+      "#888",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There is very little difference in the bars.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Car model",
+        "y_value": "Rating out of 5",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='355' height='425' viewBox='0 0 355 425'><g transform='translate(89.8602540378444,79.46152422706632)'><rect x='0' y='141' width='194.04' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='161' width='193.8' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='181' width='193.52' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='1' width='193.34' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='101' width='193.18' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='121' width='192.88' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='221' width='191.8' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='261' width='190.52' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='81' width='190.02' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='21' width='190' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='241' width='190' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='201' width='189.78' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='281' width='189.62' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='41' width='189.6' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='61' width='189.56' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The highest is equally shared with 7 manufacturers.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Car model",
+        "y_value": "Rating out of 5",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='355' height='425' viewBox='0 0 355 425'><g transform='translate(89.8602540378444,79.46152422706632)'><rect x='0' y='141' width='194.04' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='161' width='193.8' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='181' width='193.52' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='1' width='193.34' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='101' width='193.18' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='121' width='192.88' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='221' width='191.8' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='261' width='190.52' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='81' width='190.02' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='21' width='190' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='241' width='190' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='201' width='189.78' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='281' width='189.62' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='41' width='189.6' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/><rect x='0' y='61' width='189.56' height='18' fill='#8c6d31' stroke='#8c6d31' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

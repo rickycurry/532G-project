@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 381,
+    "height": 480,
+    "viewBox": "0 0 381 480",
+    "plot_transform": "translate(49.9,124)",
+    "chart_palette": [
+      "#C2185B",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There is a significant link between an increase in age, underlying health conditions and covid-related morbidity.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Age",
+        "y_value": "Patients with an underlying health condition",
+        "svg_x": 141,
+        "svg_y": 1.200000000000001
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='381' height='480' viewBox='0 0 381 480'><g transform='translate(49.9,124)'><path fill='#C2185B' d='M141,1.200000000000001h18v198.8h-18Z' stroke='#ccc' stroke-width='1' opacity='1'></path></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Younger people are much less likely to be impacted by a secondary condition.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Age",
+        "y_value": "Patients with an underlying health condition",
+        "svg_x": 1,
+        "svg_y": 196.8
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='381' height='480' viewBox='0 0 381 480'><g transform='translate(49.9,124)'><path fill='#C2185B' d='M1,196.8h18v3.1999999999999886h-18Z' stroke='#ccc' stroke-width='1' opacity='1'></path><path fill='#C2185B' d='M21,194.4h18v5.599999999999994h-18Z' stroke='#ccc' stroke-width='1' opacity='1'></path><path fill='#C2185B' d='M41,188.79999999999998h18v11.200000000000017h-18Z' stroke='#ccc' stroke-width='1' opacity='1'></path><path fill='#C2185B' d='M61,182h18v18h-18Z' stroke='#ccc' stroke-width='1' opacity='1'></path><path fill='#C2185B' d='M81,168.79999999999998h18v31.200000000000017h-18Z' stroke='#ccc' stroke-width='1' opacity='1'></path><path fill='#C2185B' d='M101,133.2h18v66.80000000000001h-18Z' stroke='#ccc' stroke-width='1' opacity='1'></path><path fill='#C2185B' d='M121,73.2h18v126.8h-18Z' stroke='#ccc' stroke-width='1' opacity='1'></path><path fill='#C2185B' d='M141,1.200000000000001h18v198.8h-18Z' stroke='#ccc' stroke-width='1' opacity='1'></path><path fill='#C2185B' d='M181,122h18v78h-18Z' stroke='#ccc' stroke-width='1' opacity='1'></path></g></svg>"
+    }
+  ]
+}

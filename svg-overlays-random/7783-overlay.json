@@ -1,0 +1,62 @@
+{
+  "chart_metadata": {
+    "width": 493,
+    "height": 351,
+    "viewBox": "0 0 493 351",
+    "plot_transform": "translate(44.099999999999994,90)",
+    "chart_palette": [
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The graph shows thats in 2004 there was 0.06 share of companies in the United States that had a racially and ethnically diverse of CEO's.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2004",
+        "y_value": "0.06",
+        "svg_x": 57.1454178073263,
+        "svg_y": 50
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='493' height='351' viewBox='0 0 493 351'><g transform='translate(44.099999999999994,90)'><circle cx='57.1454178073263' cy='50' r='2' fill='#000000' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "This dropped to 0.04 the following year.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2006",
+        "y_value": "0.04",
+        "svg_x": 28.588,
+        "svg_y": 100
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='493' height='351' viewBox='0 0 493 351'><g transform='translate(44.099999999999994,90)'><path d='M57.1454178073263,50L28.588,100' fill='none' stroke='#000000' stroke-width='2'/><circle cx='28.588' cy='100' r='2' fill='#000000' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "In 2008 also the share of companies in the United States that had racially and ethnically diverse of CEO's also stayed at 0.06.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "0.06",
+        "svg_x": 114.275,
+        "svg_y": 50
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='493' height='351' viewBox='0 0 493 351'><g transform='translate(44.099999999999994,90)'><path d='M28.588,100L114.275,50' fill='none' stroke='#000000' stroke-width='2'/><circle cx='114.275' cy='50' r='2' fill='#000000' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "After 2012 the level started rising again",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2012",
+        "y_value": "0.02",
+        "svg_x": 142.863,
+        "svg_y": 150
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='493' height='351' viewBox='0 0 493 351'><g transform='translate(44.099999999999994,90)'><path d='M114.275,50L142.863,150' fill='none' stroke='#000000' stroke-width='2'/><circle cx='142.863' cy='150' r='2' fill='#000000' stroke='none'/></g></svg>"
+    }
+  ]
+}

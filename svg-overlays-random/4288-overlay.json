@@ -1,0 +1,54 @@
+{
+  "chart_metadata": {
+    "width": 589,
+    "height": 382,
+    "viewBox": "0 0 589 382",
+    "plot_transform": "translate(57.3,111)",
+    "chart_palette": [
+      "#fc4f30",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#f0f0f0",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The price of tickets dropped to around $23 in 2012",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2012",
+        "y_value": "23",
+        "svg_x": 92.30026677899467,
+        "svg_y": 114.11111111111111
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='589' height='382' viewBox='0 0 589 382'><g transform='translate(57.3,111)'><circle cx='92.30026677899467' cy='114.11111111111111' r='4' fill='#fc4f30' stroke='#cbcbcb' stroke-width='1'/><line x1='92.30026677899467' y1='114.11111111111111' x2='92.30026677899467' y2='114.11111111111111' stroke='#fc4f30' stroke-width='2' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "and further to around $20 in 2013",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2013",
+        "y_value": "20",
+        "svg_x": 107.709,
+        "svg_y": 158.55555555555557
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='589' height='382' viewBox='0 0 589 382'><g transform='translate(57.3,111)'><circle cx='107.709' cy='158.55555555555557' r='4' fill='#fc4f30' stroke='#cbcbcb' stroke-width='1'/><line x1='107.709' y1='158.55555555555557' x2='107.709' y2='158.55555555555557' stroke='#fc4f30' stroke-width='2' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "before increasing sharply, meaning that the 2018 price was over $40",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "40",
+        "svg_x": 184.63388093232237,
+        "svg_y": 25.222222222222232
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='589' height='382' viewBox='0 0 589 382'><g transform='translate(57.3,111)'><path d='M184.63388093232237,25.222222222222232L184.63388093232237,200Z' fill='#fc4f30' stroke='#cbcbcb' stroke-width='1'/><circle cx='184.63388093232237' cy='25.222222222222232' r='4' fill='#fc4f30' stroke='#cbcbcb' stroke-width='1'/><line x1='184.63388093232237' y1='25.222222222222232' x2='184.63388093232237' y2='25.222222222222232' stroke='#fc4f30' stroke-width='2' stroke-dasharray='4,4'/></g></svg>"
+    }
+  ]
+}

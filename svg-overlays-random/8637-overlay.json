@@ -1,0 +1,49 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 398,
+    "viewBox": "0 0 338 398",
+    "plot_transform": "translate(68.79999999999998,52)",
+    "chart_palette": [
+      "#de9ed6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The percentage of the global population accessing the internet increased steadily from 2005 to 2019.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Percentage",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='398' viewBox='0 0 338 398'><g transform='translate(68.79999999999998,52)'><path fill='#de9ed6' d='M0,281h188v18h-188Z M0,261h178.8v18h-178.8Z M0,241h169.6v18h-169.6Z M0,221h149.6v18h-149.6Z M0,201h136.8v18h-136.8Z M0,181h126v18h-126Z M0,161h117.19999999999999v18h-117.19999999999999Z M0,141h107.2v18h-107.2Z M0,121h96.39999999999999v18h-96.39999999999999Z M0,101h84.39999999999999v18h-84.39999999999999Z M0,81h70.39999999999999v18h-70.39999999999999Z M0,61h58.4v18h-58.4Z M0,41h47.599999999999994v18h-47.599999999999994Z M0,21h38.4v18h-38.4Z M0,1h32.4v18h-32.4Z' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "It was at its lowest (for this period) in 2005 with a percentage of under 0.1%.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "under 0.1%",
+        "svg_x": 0,
+        "svg_y": 281
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='398' viewBox='0 0 338 398'><g transform='translate(68.79999999999998,52)'><path fill='#de9ed6' d='M0,281h188v18h-188Z' /><circle cx='0' cy='281' r='3' fill='#000' /><line x1='-5' y1='281' x2='0' y2='281' stroke='#888' stroke-width='1' /></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "It was at its highest (for this period) in 2019 with a percentage of about 0.46%.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2019",
+        "y_value": "about 0.46%",
+        "svg_x": 0,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='398' viewBox='0 0 338 398'><g transform='translate(68.79999999999998,52)'><path fill='#de9ed6' d='M0,1h32.4v18h-32.4Z' /><circle cx='0' cy='1' r='3' fill='#000' /><line x1='-5' y1='1' x2='0' y2='1' stroke='#888' stroke-width='1' /></g></svg>"
+    }
+  ]
+}

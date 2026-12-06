@@ -1,0 +1,54 @@
+{
+  "chart_metadata": {
+    "width": 603,
+    "height": 498,
+    "viewBox": "0 0 603 498",
+    "plot_transform": "translate(76.37883832488647,190)",
+    "chart_palette": [
+      "#ff9e27",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#f0f0f0",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "consistent in crease in gdp since 2000",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2000",
+        "y_value": "45.03",
+        "svg_x": 0,
+        "svg_y": 45.03
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='603' height='498' viewBox='0 0 603 498'><g transform='translate(76.37883832488647,190)'><path fill='none' stroke='#ff9e27' stroke-width='2' d='M0,45.03L10.548,47.683L21.066,44.273L31.585,37.913L42.104,30.063L52.651,23.203L63.17,20.82L73.689,19.633L84.207,20.627L94.755,28.98L105.274,26.47L115.793,25.81L126.311,24.15L136.859,24.183L147.378,24.373L157.896,19.077L168.415,15.757L178.963,11.11L189.481,6.063L200,3.397'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "approx 2008 where there was a small drop",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "11.11",
+        "svg_x": 178.963,
+        "svg_y": 11.11
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='603' height='498' viewBox='0 0 603 498'><g transform='translate(76.37883832488647,190)'><path fill='none' stroke='#ff9e27' stroke-width='2' d='M168.415,15.757L178.963,11.11L189.481,6.063'/><circle cx='178.963' cy='11.11' r='2' fill='#ff9e27' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "very minor one approx. 2014",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "24.183",
+        "svg_x": 136.859,
+        "svg_y": 24.183
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='603' height='498' viewBox='0 0 603 498'><g transform='translate(76.37883832488647,190)'><path fill='none' stroke='#ff9e27' stroke-width='2' d='M136.859,24.183L147.378,24.373'/><circle cx='136.859' cy='24.183' r='2' fill='#ff9e27' stroke='none'/></g></svg>"
+    }
+  ]
+}

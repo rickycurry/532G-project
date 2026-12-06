@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 476,
+    "viewBox": "0 0 330 476",
+    "plot_transform": "translate(64.9,67.5)",
+    "chart_palette": [
+      "#182429",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The largest tin producing countries in 2017 were from China and Indonesia.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Gejiu Zi-Li (China)",
+        "y_value": "80",
+        "svg_x": 121,
+        "svg_y": 124.50000000000001
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='476' viewBox='0 0 330 476'><g transform='translate(64.9,67.5)'><rect x='121' y='124.50000000000001' width='18' height='75.49999999999999' fill='#182429' stroke='#888' stroke-width='0.5'/><rect x='149.5' y='173.5' width='18' height='26.5' fill='#182429' stroke='#888' stroke-width='0.5'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The largest tin producing countries in 2017 were from China and Indonesia.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Yunnan Tin (China)",
+        "y_value": "80",
+        "svg_x": 189.5,
+        "svg_y": 178.25
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='476' viewBox='0 0 330 476'><g transform='translate(64.9,67.5)'><rect x='189.5' y='178.25' width='18' height='21.75' fill='#182429' stroke='#888' stroke-width='0.5'/><rect x='149.5' y='173.5' width='18' height='26.5' fill='#182429' stroke='#888' stroke-width='0.5'/></g></svg>"
+    }
+  ]
+}

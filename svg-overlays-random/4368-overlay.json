@@ -1,0 +1,99 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 434,
+    "viewBox": "0 0 346 434",
+    "plot_transform": "translate(72.69999999999999,62.5)",
+    "chart_palette": [
+      "#B0B0B0",
+      "#7F7F7F",
+      "#FFFFFF",
+      "#D6D6D6",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Most of the soccer players with highest all-time transfer fees are between 100 and 150 million Euros.",
+      "fact_type": "range",
+      "data_coordinates": {
+        "x_label": "Soccer player",
+        "y_value": "100 to 150",
+        "svg_x": [
+          101,
+          121,
+          141,
+          161,
+          181
+        ],
+        "svg_y": [
+          119.66666666666666,
+          14.999999999999991,
+          91.66666666666667,
+          112.5,
+          79.16666666666667
+        ]
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='434' viewBox='0 0 346 434'><g transform='translate(72.69999999999999,62.5)'><rect x='101' y='119.66666666666666' width='18' height='87.5' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='121' y='14.999999999999991' width='18' height='185' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='141' y='91.66666666666667' width='18' height='108.33333333333333' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='161' y='112.5' width='18' height='87.5' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='181' y='79.16666666666667' width='18' height='120.83333333333333' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Only one player (Neymar) has ever been sold for a transfer fee of above 150 and 200 million Euros.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Neymar",
+        "y_value": "175",
+        "svg_x": 129.5,
+        "svg_y": 36.33333333333333
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='434' viewBox='0 0 346 434'><g transform='translate(72.69999999999999,62.5)'><rect x='129.5' y='36.33333333333333' width='18' height='120.83333333333333' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "It is an anomaly.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Neymar",
+        "y_value": "175",
+        "svg_x": 129.5,
+        "svg_y": 36.33333333333333
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='434' viewBox='0 0 346 434'><g transform='translate(72.69999999999999,62.5)'><rect x='129.5' y='36.33333333333333' width='18' height='120.83333333333333' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "The highest all-time transfer fees are trending upwards, as the two lowest fees on the chart are the furthest back historically.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Historical Trend",
+        "y_value": "Increasing",
+        "svg_x": [
+          1,
+          21,
+          41,
+          61,
+          81,
+          101,
+          121,
+          141,
+          161,
+          181
+        ],
+        "svg_y": [
+          100,
+          102.49999999999999,
+          104.16666666666666,
+          115.83333333333331,
+          112.5,
+          14.999999999999991,
+          79.16666666666667,
+          91.66666666666667,
+          112.5,
+          79.16666666666667
+        ]
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='434' viewBox='0 0 346 434'><g transform='translate(72.69999999999999,62.5)'><rect x='1' y='100' width='18' height='100' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='21' y='102.49999999999999' width='18' height='97.50000000000001' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='41' y='104.16666666666666' width='18' height='95.83333333333334' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='61' y='115.83333333333331' width='18' height='84.16666666666669' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='81' y='94' width='18' height='106' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='101' y='79.16666666666667' width='18' height='120.83333333333333' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='121' y='14.999999999999991' width='18' height='185' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='141' y='91.66666666666667' width='18' height='108.33333333333333' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='161' y='112.5' width='18' height='87.5' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/><rect x='181' y='79.16666666666667' width='18' height='120.83333333333333' fill='#B0B0B0' stroke='#B0B0B0' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

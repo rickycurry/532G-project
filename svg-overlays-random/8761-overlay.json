@@ -1,0 +1,30 @@
+{
+  "chart_metadata": {
+    "width": 603,
+    "height": 391,
+    "viewBox": "0 0 603 391",
+    "plot_transform": "translate(59.92435565298214,121)",
+    "chart_palette": [
+      "#e5ae38",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#f0f0f0",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The graph shows that the net amount of electricity generated in the United States has drastically changed in recent years in comparison to the mid 90s.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Hydroelectric pumped storage",
+        "svg_x": 172.413,
+        "svg_y": 145.429
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='603' height='391' viewBox='0 0 603 391'><g transform='translate(59.92435565298214,121)'><path fill='#e5ae38' d='M103.455,187.429L137.934,157.143L144.826,183.429L151.718,141.429L158.629,133.714L165.521,176.286L172.413,145.429L179.305,191.143L186.216,185.714L193.108,168.857L200,150.286L200,0L193.108,0L186.216,0L179.305,0L172.413,0L165.521,0L158.629,0L151.718,0L144.826,0L137.934,0L103.455,0L68.958,0L34.479,0L0,0Z' stroke='#e5ae38' stroke-width='1' fill-opacity='1' stroke-opacity='1' fill-rule='evenodd' stroke-linecap='butt' stroke-linejoin='miter' transform='translate(0,0)'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 373,
+    "height": 349,
+    "viewBox": "0 0 373 349",
+    "plot_transform": "translate(136.67312395916863,77.8)",
+    "chart_palette": [
+      "#FF7043",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The shortest speeches were 2 words long.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2",
+        "y_value": "161",
+        "svg_x": 100,
+        "svg_y": 161
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='373' height='349' viewBox='0 0 373 349'><g transform='translate(136.67312395916863,77.8)'><rect x='100' y='161' width='40' height='18' fill='#FF7043' stroke='#ccc' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The majority were 4-8 words long",
+      "fact_type": "range",
+      "data_coordinates": {
+        "x_label": "4-8",
+        "y_value": "101",
+        "svg_x": 180,
+        "svg_y": 101
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='373' height='349' viewBox='0 0 373 349'><g transform='translate(136.67312395916863,77.8)'><rect x='180' y='101' width='80' height='18' fill='#FF7043' stroke='#ccc' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "while the longest shortest award speech was 10 words long",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "10",
+        "y_value": "1",
+        "svg_x": 260,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='373' height='349' viewBox='0 0 373 349'><g transform='translate(136.67312395916863,77.8)'><rect x='260' y='1' width='100' height='18' fill='#FF7043' stroke='#ccc' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

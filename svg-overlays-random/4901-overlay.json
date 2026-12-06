@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 322,
+    "height": 282,
+    "viewBox": "0 0 322 282",
+    "plot_transform": "translate(61,41.33012701892219)",
+    "chart_palette": [
+      "#3690c0",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Revenue has increased thought out the years",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Revenue in million U.S. dollars",
+        "svg_x": 0,
+        "svg_y": 142
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='282' viewBox='0 0 322 282'><g transform='translate(61,41.33012701892219)'><path fill='none' stroke='#3690c0' stroke-width='2' d='M0,142L11.104,136.4L22.209,132L33.313,124L44.448,122.4L55.552,114L66.657,107.2L77.761,103.2L88.896,101.2L100,98.8L111.104,94L122.209,92.8L133.343,87.6L144.448,71.2L155.552,56.4L166.657,49.6L177.791,34.4L188.896,22.8L200,15.6'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "In comparison 2005 had \u00a3150 mill revenue",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "150",
+        "svg_x": 44,
+        "svg_y": 100
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='282' viewBox='0 0 322 282'><g transform='translate(61,41.33012701892219)'><circle fill='#3690c0' stroke='#3690c0' stroke-width='2' cx='44' cy='100' r='2'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "and 2015 had \u00a3450Million",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "450",
+        "svg_x": 155.55851333536154,
+        "svg_y": 39.99999999999999
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='282' viewBox='0 0 322 282'><g transform='translate(61,41.33012701892219)'><circle fill='#3690c0' stroke='#3690c0' stroke-width='2' cx='155.55851333536154' cy='39.99999999999999' r='2'/></g></svg>"
+    }
+  ]
+}

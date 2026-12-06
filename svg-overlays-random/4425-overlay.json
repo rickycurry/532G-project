@@ -1,0 +1,55 @@
+{
+  "chart_metadata": {
+    "width": 646,
+    "height": 510,
+    "viewBox": "0 0 646 510",
+    "plot_transform": "translate(73.4602540378444,86.55276852537087)",
+    "chart_palette": [
+      "#b96db8",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#000",
+      "#f0f0f0",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The number of fatalities in World War II was over 400,000",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "World War II (1941-19...",
+        "y_value": "over 400,000",
+        "svg_x": 189.5,
+        "svg_y": 22.222222222222232
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='646' height='510' viewBox='0 0 646 510'><g transform='translate(73.4602540378444,86.55276852537087)'><rect x='189.5' y='22.222222222222232' width='18' height='177.77777777777777' fill='#b96db8' stroke='#cbcbcb' stroke-width='1'/><circle cx='189.5' cy='22.222222222222232' r='2' fill='#000' stroke='none'/><line x1='189.5' y1='22.222222222222232' x2='189.5' y2='22.222222222222232' stroke='#cbcbcb' stroke-width='1' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "this is the highest number of fatalities recorded in this bar chart",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "World War II (1941-19...",
+        "y_value": "over 400,000",
+        "svg_x": 189.5,
+        "svg_y": 22.222222222222232
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='646' height='510' viewBox='0 0 646 510'><g transform='translate(73.4602540378444,86.55276852537087)'><rect x='189.5' y='22.222222222222232' width='18' height='177.77777777777777' fill='#b96db8' stroke='#cbcbcb' stroke-width='1'/><circle cx='189.5' cy='22.222222222222232' r='2' fill='#000' stroke='none'/><line x1='189.5' y1='22.222222222222232' x2='189.5' y2='22.222222222222232' stroke='#cbcbcb' stroke-width='1' stroke-dasharray='4,4'/><rect x='161' y='148.2151111111111' width='18' height='51.7848888888889' fill='#cbcbcb' stroke='none'/><rect x='181' y='19.822666666666677' width='18' height='180.1773333333333' fill='#cbcbcb' stroke='none'/><rect x='1' y='183.74488888888888' width='18' height='16.25511111111112' fill='#cbcbcb' stroke='none'/><rect x='141' y='174.12444444444444' width='18' height='25.875555555555565' fill='#cbcbcb' stroke='none'/><rect x='121' y='198.85066666666665' width='18' height='1.1493333333333453' fill='#cbcbcb' stroke='none'/><rect x='21' y='198.956' width='18' height='1.0440000000000111' fill='#cbcbcb' stroke='none'/><rect x='81' y='198.03644444444444' width='18' height='1.9635555555555584' fill='#cbcbcb' stroke='none'/><rect x='101' y='199.9671111111111' width='18' height='0.03288888888889119' fill='#cbcbcb' stroke='none'/><rect x='61' y='199.956' width='18' height='0.04400000000001114' fill='#cbcbcb' stroke='none'/><rect x='41' y='199.95866666666666' width='18' height='0.041333333333341216' fill='#cbcbcb' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The number of fatalities in World War II is greater than all the other wars/armed conflicts combined recorded in this bar chart",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "World War II (1941-19...",
+        "y_value": "over 400,000",
+        "svg_x": 189.5,
+        "svg_y": 22.222222222222232
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='646' height='510' viewBox='0 0 646 510'><g transform='translate(73.4602540378444,86.55276852537087)'><rect x='189.5' y='22.222222222222232' width='18' height='177.77777777777777' fill='#b96db8' stroke='#cbcbcb' stroke-width='1'/><circle cx='189.5' cy='22.222222222222232' r='2' fill='#000' stroke='none'/><line x1='189.5' y1='22.222222222222232' x2='189.5' y2='22.222222222222232' stroke='#cbcbcb' stroke-width='1' stroke-dasharray='4,4'/><rect x='161' y='148.2151111111111' width='18' height='51.7848888888889' fill='#cbcbcb' stroke='none'/><rect x='181' y='19.822666666666677' width='18' height='180.1773333333333' fill='#cbcbcb' stroke='none'/><rect x='1' y='183.74488888888888' width='18' height='16.25511111111112' fill='#cbcbcb' stroke='none'/><rect x='141' y='174.12444444444444' width='18' height='25.875555555555565' fill='#cbcbcb' stroke='none'/><rect x='121' y='198.85066666666665' width='18' height='1.1493333333333453' fill='#cbcbcb' stroke='none'/><rect x='21' y='198.956' width='18' height='1.0440000000000111' fill='#cbcbcb' stroke='none'/><rect x='81' y='198.03644444444444' width='18' height='1.9635555555555584' fill='#cbcbcb' stroke='none'/><rect x='101' y='199.9671111111111' width='18' height='0.03288888888889119' fill='#cbcbcb' stroke='none'/><rect x='61' y='199.956' width='18' height='0.04400000000001114' fill='#cbcbcb' stroke='none'/><rect x='41' y='199.95866666666666' width='18' height='0.041333333333341216' fill='#cbcbcb' stroke='none'/><line x1='161' y1='148.2151111111111' x2='181' y2='19.822666666666677' stroke='#cbcbcb' stroke-width='1' stroke-dasharray='4,4'/><line x1='1' y1='183.74488888888888' x2='141' y2='174.12444444444444' stroke='#cbcbcb' stroke-width='1' stroke-dasharray='4,4'/><line x1='121' y1='198.85066666666665' x2='21' y2='198.956' stroke='#cbcbcb' stroke-width='1' stroke-dasharray='4,4'/><line x1='81' y1='198.03644444444444' x2='101' y2='199.9671111111111' stroke='#cbcbcb' stroke-width='1' stroke-dasharray='4,4'/><line x1='61' y1='199.956' x2='41' y2='199.95866666666666' stroke='#cbcbcb' stroke-width='1' stroke-dasharray='4,4'/></g></svg>"
+    }
+  ]
+}

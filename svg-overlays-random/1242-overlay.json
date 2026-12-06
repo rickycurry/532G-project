@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 322,
+    "height": 311,
+    "viewBox": "0 0 322 311",
+    "plot_transform": "translate(61,56.33012701892219)",
+    "chart_palette": [
+      "#666666",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "fell sharply from nearly 400 billion (2007) to 150 billion (2009)",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2007",
+        "y_value": "400",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='311' viewBox='0 0 322 311'><g transform='translate(61,56.33012701892219)'><path fill='#666666' stroke='#666666' stroke-width='2' d='M0,0L16.655,74.8L33.356,126.02L50.011,126.915L66.667,123.395L83.322,123.82L100.023,111.61L116.678,97.05L133.333,88.335L149.989,75.365L166.689,68.5L183.345,62.245L200,61.915' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "remained static until it began to increase again from 2012 to 2018",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2012",
+        "y_value": "126.02",
+        "svg_x": 33.356,
+        "svg_y": 126.02
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='311' viewBox='0 0 322 311'><g transform='translate(61,56.33012701892219)'><path fill='#666666' stroke='#666666' stroke-width='2' d='M33.356,126.02L50.011,126.915L66.667,123.395L83.322,123.82L100.023,111.61L116.678,97.05L133.333,88.335L149.989,75.365L166.689,68.5L183.345,62.245L200,61.915' /></g></svg>"
+    }
+  ]
+}

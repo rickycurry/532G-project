@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 312,
+    "viewBox": "0 0 346 312",
+    "plot_transform": "translate(72.69999999999999,72)",
+    "chart_palette": [
+      "#386cb0",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The worldwide  revenue of johnson & johnson im the pther consumer category is decreasin of almost 2 billion us dollar from 2012 to 2016",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2012",
+        "y_value": "4.1",
+        "svg_x": 0,
+        "svg_y": 31.2
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='312' viewBox='0 0 346 312'><g transform='translate(72.69999999999999,72)'><path fill='#386cb0' stroke='#386cb0' stroke-width='2' d='M0,31.2L16.701,13.2L33.356,24.4L50.011,41.6L66.667,62.8L83.368,68.8L100.023,71.6L116.678,74L133.333,76.8L150.034,78L166.689,79.2L183.345,80.4L200,81.6' stroke-linecap='round' stroke-linejoin='round'/></path></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "then levels are assessing and stable",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2016",
+        "y_value": "8.04",
+        "svg_x": 183.345,
+        "svg_y": 80.4
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='312' viewBox='0 0 346 312'><g transform='translate(72.69999999999999,72)'><path fill='#386cb0' stroke='#386cb0' stroke-width='2' d='M166.689,79.2L183.345,80.4L200,81.6' stroke-linecap='round' stroke-linejoin='round'/></path></g></svg>"
+    }
+  ]
+}

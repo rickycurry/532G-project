@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 369,
+    "height": 293,
+    "viewBox": "0 0 369 293",
+    "plot_transform": "translate(84.4,44.5)",
+    "chart_palette": [
+      "#aa4643",
+      "#888",
+      "#000000",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The price of a ticket has doubled over the 13 years shown on the graph.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2006",
+        "y_value": "110.169",
+        "svg_x": 0,
+        "svg_y": 110.169
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='369' height='293' viewBox='0 0 369 293'><g transform='translate(84.4,44.5)'><path fill='none' stroke='#aa4643' stroke-width='2' d='M0,110.169L200,11.262' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The increase year to year is not consistent.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2006-2019",
+        "y_value": "11.262-110.169",
+        "svg_x": "0-200",
+        "svg_y": "11.262-110.169"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='369' height='293' viewBox='0 0 369 293'><g transform='translate(84.4,44.5)'><path fill='none' stroke='#aa4643' stroke-width='2' d='M0,110.169L15.375,102.477L30.75,102.477L46.167,102.477L61.542,88.677L76.917,83.615L92.291,78.708L107.709,72.908L123.083,68.292L138.458,62.508L153.833,54.662L184.625,35.2L200,11.262' /></g></svg>"
+    }
+  ]
+}

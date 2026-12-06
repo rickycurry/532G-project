@@ -1,0 +1,39 @@
+{
+  "chart_metadata": {
+    "width": 369,
+    "height": 292,
+    "viewBox": "0 0 369 292",
+    "plot_transform": "translate(84.4,51.33012701892219)",
+    "chart_palette": [
+      "#d95f02",
+      "#888",
+      "#fff"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Sales of automobiles in india was steadily going up from 2.5 million per financial year to 3.5 million and above till 2019.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "FY 2011",
+        "y_value": "2.5",
+        "svg_x": 142.85714285714286,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='369' height='292' viewBox='0 0 369 292'><g transform='translate(84.4,51.33012701892219)'><path fill='#d95f02' d='M142.85714285714286,1L142.85714285714286,19'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "However sales went down by 1 million in 2020.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "FY 2020",
+        "y_value": "2.5",
+        "svg_x": 189.5,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='369' height='292' viewBox='0 0 369 292'><g transform='translate(84.4,51.33012701892219)'><path fill='#d95f02' d='M142.85714285714286,1L142.85714285714286,19'/><path fill='#d95f02' d='M189.5,1L189.5,19'/><line stroke='#fff' stroke-width='1' x1='142.85714285714286' y1='1' x2='189.5' y2='19'/></g></svg>"
+    }
+  ]
+}

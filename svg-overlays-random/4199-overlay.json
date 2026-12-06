@@ -1,0 +1,39 @@
+{
+  "chart_metadata": {
+    "width": 483,
+    "height": 315,
+    "viewBox": "0 0 483 315",
+    "plot_transform": "translate(148.5,50)",
+    "chart_palette": [
+      "#ec008b",
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Urbanization increased gradually from 2009 at 0.42 to 0.51 in 2019",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2009",
+        "y_value": "0.42",
+        "svg_x": 100,
+        "svg_y": 29.164
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='483' height='315' viewBox='0 0 483 315'><g transform='translate(148.5,50)'><path fill='none' stroke='#ec008b' stroke-width='5' d='M100,29.164L119.989,26.036L139.978,22.982L160.022,19.927L180.011,16.945L200,13.964' stroke-linecap='round' stroke-linejoin='round' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Urbanization increased gradually from 2009 at 0.42 to 0.51 in 2019",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2019",
+        "y_value": "0.51",
+        "svg_x": 200,
+        "svg_y": 13.964
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='483' height='315' viewBox='0 0 483 315'><g transform='translate(148.5,50)'><circle cx='200' cy='13.964' r='4' fill='#ec008b' stroke='none' /></g></svg>"
+    }
+  ]
+}

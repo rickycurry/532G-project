@@ -1,0 +1,54 @@
+{
+  "chart_metadata": {
+    "width": 403,
+    "height": 457,
+    "viewBox": "0 0 403 457",
+    "plot_transform": "translate(55.370000000000005,96)",
+    "chart_palette": [
+      "#B0B0B0",
+      "#7F7F7F",
+      "#FFFFFF",
+      "#e5e5e5",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The lowest wage earned by manufacturing workers is in retail bakeries",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Retail bakeries",
+        "y_value": "400",
+        "svg_x": 269.5,
+        "svg_y": 145
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='403' height='457' viewBox='0 0 403 457'><g transform='translate(55.370000000000005,96)'><circle cx='269.5' cy='145' r='4' fill='#B0B0B0' stroke='#7F7F7F' stroke-width='2'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "with the highest in petroleum refining",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Petroleum refining",
+        "y_value": "800",
+        "svg_x": 209.5,
+        "svg_y": 14.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='403' height='457' viewBox='0 0 403 457'><g transform='translate(55.370000000000005,96)'><circle cx='209.5' cy='14.5' r='4' fill='#B0B0B0' stroke='#7F7F7F' stroke-width='2'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "All salaries are between 400 and 800 U.S. dollars",
+      "fact_type": "range",
+      "data_coordinates": {
+        "x_label": "All product types",
+        "y_value": "400 to 800",
+        "svg_x": 170,
+        "svg_y": 100
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='403' height='457' viewBox='0 0 403 457'><g transform='translate(55.370000000000005,96)'><rect x='170' y='100' width='6' height='150' fill='#7F7F7F' stroke='#7F7F7F' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

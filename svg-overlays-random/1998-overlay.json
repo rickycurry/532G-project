@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 412,
+    "height": 343,
+    "viewBox": "0 0 412 343",
+    "plot_transform": "translate(150.7115057222525,37)",
+    "chart_palette": [
+      "#0570b0",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The largest rates of homicides occur in Ontario",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Ontario",
+        "y_value": "161",
+        "svg_x": 185.45454545454544,
+        "svg_y": 161
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='412' height='343' viewBox='0 0 412 343'><g transform='translate(150.7115057222525,37)'><rect x='185.45454545454544' y='161' width='185.45454545454544' height='18' fill='#0570b0' stroke='#0570b0' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "with British Columbia and Quebec coming second and third",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "British Columbia",
+        "y_value": "21",
+        "svg_x": 120,
+        "svg_y": 21
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='412' height='343' viewBox='0 0 412 343'><g transform='translate(150.7115057222525,37)'><rect x='120' y='21' width='120' height='18' fill='#0570b0' stroke='#0570b0' stroke-width='1'/><rect x='229.09090909090908' y='221' width='29.09090909090909' height='18' fill='#0570b0' stroke='#0570b0' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "There are four areas that have no instances at all",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Alberta",
+        "y_value": "0",
+        "svg_x": 0,
+        "svg_y": 260
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='412' height='343' viewBox='0 0 412 343'><g transform='translate(150.7115057222525,37)'><rect x='0' y='260' width='0' height='18' fill='#0570b0' stroke='#0570b0' stroke-width='1'/><rect x='0' y='241' width='0' height='18' fill='#0570b0' stroke='#0570b0' stroke-width='1'/><rect x='0' y='221' width='0' height='18' fill='#0570b0' stroke='#0570b0' stroke-width='1'/><rect x='0' y='201' width='0' height='18' fill='#0570b0' stroke='#0570b0' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

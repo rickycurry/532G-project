@@ -1,0 +1,76 @@
+{
+  "chart_metadata": {
+    "width": 385,
+    "height": 310,
+    "viewBox": "0 0 385 310",
+    "plot_transform": "translate(92.19999999999999,57)",
+    "chart_palette": [
+      "#b79a20",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The X-axis increases in increments of 2 years.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": null,
+        "svg_x": null,
+        "svg_y": null
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='385' height='310' viewBox='0 0 385 310'><g transform='translate(92.19999999999999,57)'><line x1='92.2' y1='157' x2='92.2' y2='157' stroke='#888' stroke-width='1' /><line x1='136.4' y1='157' x2='136.4' y2='157' stroke='#888' stroke-width='1' /><line x1='180.6' y1='157' x2='180.6' y2='157' stroke='#888' stroke-width='1' /><line x1='224.8' y1='157' x2='224.8' y2='157' stroke='#888' stroke-width='1' /><line x1='269' y1='157' x2='269' y2='157' stroke='#888' stroke-width='1' /><line x1='313.2' y1='157' x2='313.2' y2='157' stroke='#888' stroke-width='1' /><line x1='357.4' y1='157' x2='357.4' y2='157' stroke='#888' stroke-width='1' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The Y-axis increases in increments of 100 billion GDP retail sales excluding fuel.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": null,
+        "y_value": null,
+        "svg_x": null,
+        "svg_y": null
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='385' height='310' viewBox='0 0 385 310'><g transform='translate(92.19999999999999,57)'><line x1='92.2' y1='200' x2='92.2' y2='200' stroke='#888' stroke-width='1' /><line x1='92.2' y1='150' x2='92.2' y2='150' stroke='#888' stroke-width='1' /><line x1='92.2' y1='100' x2='92.2' y2='100' stroke='#888' stroke-width='1' /><line x1='92.2' y1='50' x2='92.2' y2='50' stroke='#888' stroke-width='1' /><line x1='92.2' y1='0' x2='92.2' y2='0' stroke='#888' stroke-width='1' /></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The lowest retail sales excluding fuel in Great Britain was during 2008 with approximately 280 billion GDP.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "280",
+        "svg_x": 92.2,
+        "svg_y": 112.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='385' height='310' viewBox='0 0 385 310'><g transform='translate(92.19999999999999,57)'><circle cx='92.2' cy='112.5' r='3' fill='#b79a20' /><line x1='92.2' y1='112.5' x2='92.2' y2='112.5' stroke='#888' stroke-width='1' stroke-dasharray='4,2' /></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "The highest retail sales excluding fuel in Great Britain was in 2017 with over 350 billion GDP.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2017",
+        "y_value": "350",
+        "svg_x": 357.4,
+        "svg_y": 42.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='385' height='310' viewBox='0 0 385 310'><g transform='translate(92.19999999999999,57)'><circle cx='357.4' cy='42.5' r='3' fill='#b79a20' /><line x1='357.4' y1='42.5' x2='357.4' y2='42.5' stroke='#888' stroke-width='1' stroke-dasharray='4,2' /></g></svg>"
+    },
+    {
+      "id": 5,
+      "caption_segment": "There has been a steady increase in sales excluding fuel in Great Britain from 2008 to 2017.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2008 to 2017",
+        "y_value": "increase",
+        "svg_x": null,
+        "svg_y": null
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='385' height='310' viewBox='0 0 385 310'><g transform='translate(92.19999999999999,57)'><path d='M92.2,112.5 L136.4,92.5 L180.6,72.5 L224.8,62.5 L269,52.5 L313.2,47.5 L357.4,42.5' fill='none' stroke='#b79a20' stroke-width='2' /></g></svg>"
+    }
+  ]
+}

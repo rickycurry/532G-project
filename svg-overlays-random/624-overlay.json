@@ -1,0 +1,43 @@
+{
+  "chart_metadata": {
+    "width": 632,
+    "height": 498,
+    "viewBox": "0 0 632 498",
+    "plot_transform": "translate(78.3,190)",
+    "chart_palette": [
+      "#8b8b8b",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#000",
+      "#f0f0f0",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "it remained fairly steady apart from a sharp drop around 2007/2009",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "30,000",
+        "svg_x": 52.65730067243035,
+        "svg_y": 42.99999999999999
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='632' height='498' viewBox='0 0 632 498'><g transform='translate(78.3,190)'><path d='M52.65730067243035,42.99999999999999L63.17,23.316' stroke='#8b8b8b' stroke-width='2' fill='none' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "it is now rising at a slow but steady rate",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "40,000",
+        "svg_x": 157.90225744476464,
+        "svg_y": 3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='632' height='498' viewBox='0 0 632 498'><g transform='translate(78.3,190)'><path d='M136.859,28.784L147.378,26.176L157.896,21.792L168.415,18.192L178.963,15.852L189.481,11.488L200,10.208' stroke='#8b8b8b' stroke-width='2' fill='none' stroke-dasharray='4,4'/></g></svg>"
+    }
+  ]
+}

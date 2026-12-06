@@ -1,0 +1,28 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 310,
+    "viewBox": "0 0 338 310",
+    "plot_transform": "translate(68.79999999999998,57)",
+    "chart_palette": [
+      "#7570b3",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Services reduced over time from 0.6 to closer to 0.5 from years 2009 to 2019.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "0.6 to 0.5",
+        "svg_x": 0,
+        "svg_y": 3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='310' viewBox='0 0 338 310'><g transform='translate(68.79999999999998,57)'><path fill='#7570b3' stroke='#7570b3' stroke-width='2' d='M0,1.267L19.989,18.167L39.978,25.433L59.967,22.4L80.011,16.4L100,23.433L119.989,32.067L139.978,26.733L160.022,22.133L180.011,29.067L200,28.5'/></g></svg>"
+    }
+  ]
+}

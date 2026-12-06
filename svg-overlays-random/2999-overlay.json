@@ -1,0 +1,53 @@
+{
+  "chart_metadata": {
+    "width": 327,
+    "height": 282,
+    "viewBox": "0 0 327 282",
+    "plot_transform": "translate(69.22627944162882,37)",
+    "chart_palette": [
+      "#12239E",
+      "#C8C6C4",
+      "#605E5C",
+      "#252423",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The number of employees at ecolab has doubled since the year 2010, up to roughy 50,000.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "50,000",
+        "svg_x": 59.967,
+        "svg_y": 54.54545454545454
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='327' height='282' viewBox='0 0 327 282'><g transform='translate(69.22627944162882,37)'><g transform='translate(0,0)'><path fill='#12239E' stroke='#12239E' stroke-width='3' d='M0,105.705L19.989,103.658L39.978,53.818L59.967,51.418L80.011,34.855L100,27.527L119.989,28.564L139.978,27.036L160.022,24L180.011,21.818L200,17.455L200,200L180.011,200L160.022,200L139.978,200L119.989,200L100,200L80.011,200L59.967,200L39.978,200L19.989,200L0,200Z' opacity='0.7'></path><circle cx='59.967' cy='54.54545454545454' r='3' fill='#12239E' stroke='#12239E' stroke-width='2' opacity='0.7'></circle><line x1='59.967' y1='54.54545454545454' x2='59.967' y2='200' stroke='#12239E' stroke-width='1' stroke-dasharray='2,2' opacity='0.5'></line></g></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "This increase was the most rapid between 2010 and 2012.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "2012",
+        "svg_x": 59.967,
+        "svg_y": 54.54545454545454
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='327' height='282' viewBox='0 0 327 282'><g transform='translate(69.22627944162882,37)'><g transform='translate(0,0)'><path fill='#12239E' stroke='#12239E' stroke-width='3' d='M39.978,53.818L59.967,51.418L80.011,34.855L100,27.527' stroke='#12239E' stroke-width='3' stroke-dasharray='5,5' opacity='0.8'></path><circle cx='59.967' cy='51.418' r='4' fill='#12239E' stroke='#12239E' stroke-width='2' opacity='0.7'></circle><circle cx='80.011' cy='34.855' r='4' fill='#12239E' stroke='#12239E' stroke-width='2' opacity='0.7'></circle></g></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "After this the growth has slowed substantially and the increase was at a constant rate.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2012",
+        "y_value": "2018",
+        "svg_x": 80.011,
+        "svg_y": 34.855
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='327' height='282' viewBox='0 0 327 282'><g transform='translate(69.22627944162882,37)'><g transform='translate(0,0)'><path fill='#12239E' stroke='#12239E' stroke-width='3' d='M80.011,34.855L100,27.527L119.989,28.564L139.978,27.036L160.022,24L180.011,21.818L200,17.455' stroke='#12239E' stroke-width='3' stroke-dasharray='5,5' opacity='0.8'></path><circle cx='80.011' cy='34.855' r='4' fill='#12239E' stroke='#12239E' stroke-width='2' opacity='0.7'></circle><circle cx='180.011' cy='21.818' r='4' fill='#12239E' stroke='#12239E' stroke-width='2' opacity='0.7'></circle></g></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 364,
+    "height": 303,
+    "viewBox": "0 0 364 303",
+    "plot_transform": "translate(53.9,61)",
+    "chart_palette": [
+      "#C2185B",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There is a steady increase of green buildings certified up to 2017",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2008 to 2017",
+        "y_value": "increasing",
+        "svg_x": 163.664,
+        "svg_y": 42
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='364' height='303' viewBox='0 0 364 303'><g transform='translate(53.9,61)'><path fill='#C2185B' d='M18.218,192L36.386,186L54.555,174L72.723,158L90.941,148L109.109,130L127.277,116L145.445,90L163.664,42Z' stroke='#C2185B' stroke-width='1' opacity='1' fill-opacity='1' stroke-opacity='1' pointer-events='none' aria-hidden='true'></path></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "it then levels out in 2018",
+      "fact_type": "plateau",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "38",
+        "svg_x": 181.832,
+        "svg_y": 38
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='364' height='303' viewBox='0 0 364 303'><g transform='translate(53.9,61)'><path fill='#C2185B' d='M163.664,42L181.832,38Z' stroke='#C2185B' stroke-width='1' opacity='1' fill-opacity='1' stroke-opacity='1' pointer-events='none' aria-hidden='true'></path></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "but then increases again in 2019",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2019",
+        "y_value": "200",
+        "svg_x": 200,
+        "svg_y": 16
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='364' height='303' viewBox='0 0 364 303'><g transform='translate(53.9,61)'><path fill='#C2185B' d='M181.832,38L200,16Z' stroke='#C2185B' stroke-width='1' opacity='1' fill-opacity='1' stroke-opacity='1' pointer-events='none' aria-hidden='true'></path></g></svg>"
+    }
+  ]
+}

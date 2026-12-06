@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 444,
+    "height": 316,
+    "viewBox": "0 0 444 316",
+    "plot_transform": "translate(159.3717597600969,52)",
+    "chart_palette": [
+      "#d6a5c9",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "I cannot see any trends of patterns in this graph.",
+      "fact_type": "no_trend",
+      "data_coordinates": {
+        "x_label": "Container shipping company",
+        "y_value": "Number of ships",
+        "svg_x": null,
+        "svg_y": null
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='444' height='316' viewBox='0 0 444 316'><g transform='translate(159.3717597600969,52)'><rect x='0' y='1' width='197.14285714285717' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='121' width='164.28571428571428' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='41' width='155.14285714285714' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='61' width='142.57142857142858' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='101' width='66.57142857142857' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='141' width='60.57142857142858' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='81' width='54.57142857142857' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='181' width='32.857142857142854' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='21' width='31.428571428571427' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='161' width='27.142857142857142' height='18' fill='#d6a5c9' stroke='#888' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "There is nothing to indicate a pattern, its just a graph of how many ships each company has.",
+      "fact_type": "categorical_summary",
+      "data_coordinates": {
+        "x_label": "Container shipping company",
+        "y_value": "Number of ships",
+        "svg_x": null,
+        "svg_y": null
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='444' height='316' viewBox='0 0 444 316'><g transform='translate(159.3717597600969,52)'><rect x='0' y='1' width='197.14285714285717' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='121' width='164.28571428571428' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='41' width='155.14285714285714' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='61' width='142.57142857142858' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='101' width='66.57142857142857' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='141' width='60.57142857142858' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='81' width='54.57142857142857' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='181' width='32.857142857142854' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='21' width='31.428571428571427' height='18' fill='#d6a5c9' stroke='#888' /><rect x='0' y='161' width='27.142857142857142' height='18' fill='#d6a5c9' stroke='#888' /></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "chart_metadata": {
+    "width": 578,
+    "height": 445,
+    "viewBox": "0 0 578 445",
+    "plot_transform": "translate(165.03649646984564,147.19615242270663)",
+    "chart_palette": [
+      "#3580b1",
+      "#888",
+      "#ddd",
+      "#000",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "0.6 (60 percent?) of Germans had the worry \"health of my family\"",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "My family's health",
+        "y_value": "0.6",
+        "svg_x": 185.0,
+        "svg_y": 21.0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='578' height='445' viewBox='0 0 578 445'><g transform='translate(165.03649646984564,147.19615242270663)'><rect x='185.0' y='21.0' width='36.92307692307692' height='18' fill='#3580b1' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "while 0.0 responded with the worry (don't know)",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Don't know",
+        "y_value": "0.0",
+        "svg_x": 0.0,
+        "svg_y": 221.0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='578' height='445' viewBox='0 0 578 445'><g transform='translate(165.03649646984564,147.19615242270663)'><rect x='0.0' y='221.0' width='33.84615384615384' height='18' fill='#3580b1' stroke='#888' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

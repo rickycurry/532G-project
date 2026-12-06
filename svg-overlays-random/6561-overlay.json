@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 348,
+    "height": 342,
+    "viewBox": "0 0 348 342",
+    "plot_transform": "translate(82.7,57)",
+    "chart_palette": [
+      "#a99cbc",
+      "#000000",
+      "#888",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "It seems that Walt Disney's revenue had a good improvement in Q1 with nearly 4000 million dollars for studio entertainments",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Q1 2019",
+        "y_value": "4000",
+        "svg_x": 100,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='348' height='342' viewBox='0 0 348 342'><g transform='translate(82.7,57)'><rect x='100' y='1' width='125.45' height='18' fill='#a99cbc' stroke='#a99cbc' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "however it decreased significantly in Q2 2019",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Q2 2019",
+        "y_value": "181",
+        "svg_x": 150,
+        "svg_y": 181
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='348' height='342' viewBox='0 0 348 342'><g transform='translate(82.7,57)'><path d='M100,1 L150,181' stroke='#a99cbc' stroke-width='2' fill='none'/><circle cx='150' cy='181' r='3' fill='#a99cbc'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "Although, it rose back up again and reached to its highest pick in Q3 of the same year",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Q3 2019",
+        "y_value": "191.8",
+        "svg_x": 200,
+        "svg_y": 141
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='348' height='342' viewBox='0 0 348 342'><g transform='translate(82.7,57)'><path d='M150,181 L200,141' stroke='#a99cbc' stroke-width='2' fill='none'/><circle cx='200' cy='141' r='3' fill='#a99cbc'/></g></svg>"
+    }
+  ]
+}

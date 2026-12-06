@@ -1,0 +1,28 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 304,
+    "viewBox": "0 0 330 304",
+    "plot_transform": "translate(64.9,63.8700576850888)",
+    "chart_palette": [
+      "#d6616b",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "That income almost doubled over the 18 year period.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Income in Canadian dollars",
+        "svg_x": 0,
+        "svg_y": 88.75
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='304' viewBox='0 0 330 304'><g transform='translate(64.9,63.8700576850888)'><path fill='none' stroke='#d6616b' stroke-width='2' d='M0,88.75L11.133,82.75L22.236,78.5L33.338,75L44.441,71.25L55.574,65L66.677,59L77.779,52L88.882,45.05L100.015,43.625L111.118,39.75L122.221,34.925L133.323,30.225L144.456,24.95L155.559,19.325L166.662,15.25L177.764,13.525L188.897,8.225L200,2.7' /></g></svg>"
+    }
+  ]
+}

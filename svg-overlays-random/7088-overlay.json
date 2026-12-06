@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 306,
+    "viewBox": "0 0 330 306",
+    "plot_transform": "translate(64.9,52)",
+    "chart_palette": [
+      "#e7298a",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The Portland Trail blazers started trending in 2017.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2017",
+        "y_value": "2.0",
+        "svg_x": 187.406,
+        "svg_y": 50.769
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='306' viewBox='0 0 330 306'><g transform='translate(64.9,52)'><path fill='none' stroke='#e7298a' stroke-width='2' d='M174.949,10.769L187.406,11.538'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Between 2012 and 2017 The Portland Trail Blazers have gained over 2 million fans.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2012",
+        "y_value": "2.5",
+        "svg_x": 0,
+        "svg_y": 10.69230769230771
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='306' viewBox='0 0 330 306'><g transform='translate(64.9,52)'><path fill='none' stroke='#e7298a' stroke-width='2' d='M0,169.231L10.472,166.923L24.983,163.846L37.372,114.615L49.966,71.538L62.355,50.769L74.949,38.462L87.406,27.692L100,16.154L112.389,15.385L124.983,15.385L137.372,15.385L149.966,15.385L162.355,15.385L174.949,10.769'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The Portland Trailblazers had the most fans in 2017",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2017",
+        "y_value": "2.0",
+        "svg_x": 187.406,
+        "svg_y": 50.769
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='306' viewBox='0 0 330 306'><g transform='translate(64.9,52)'><circle fill='#e7298a' stroke='#fff' stroke-width='1' cx='187.406' cy='50.769' r='3'/></g></svg>"
+    }
+  ]
+}

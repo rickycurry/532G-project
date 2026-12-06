@@ -1,0 +1,41 @@
+{
+  "chart_metadata": {
+    "width": 331,
+    "height": 308,
+    "viewBox": "0 0 331 308",
+    "plot_transform": "translate(73.7,43)",
+    "chart_palette": [
+      "#D9B300",
+      "#C8C6C4",
+      "#605E5C",
+      "#252423",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The number of crimes steadily rises from the year 2011 and peaks during the year 2017.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2011",
+        "y_value": "approx 500",
+        "svg_x": 55.5,
+        "svg_y": 104
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='331' height='308' viewBox='0 0 331 308'><g transform='translate(73.7,43)'><path fill='none' stroke='#D9B300' stroke-width='3' stroke-linecap='round' d='M55.5,104L77.758,94.6L100,65.2L122.209,32.8L144.417,13.8L166.687,13.2L188.896,5.6L211.104,21.2L233.313,83'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The number of crimes declines from roughly 1000 crimes in 2017 to under 600 crimes in 2019.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2017",
+        "y_value": "1000",
+        "svg_x": 188.896,
+        "svg_y": 5.6
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='331' height='308' viewBox='0 0 331 308'><g transform='translate(73.7,43)'><circle cx='188.896' cy='5.6' r='3' fill='#D9B300' stroke='#D9B300' stroke-width='3'/><circle cx='233.313' cy='83' r='3' fill='#D9B300' stroke='#D9B300' stroke-width='3'/><path fill='none' stroke='#D9B300' stroke-width='3' stroke-linecap='round' d='M188.896,5.6L211.104,21.2L233.313,83'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 398,
+    "height": 297,
+    "viewBox": "0 0 398 297",
+    "plot_transform": "translate(75.1583302491977,55)",
+    "chart_palette": [
+      "#F06292",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "McDonalds has the highest proportion of covid relaxers",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "McDonald's",
+        "y_value": "0.5",
+        "svg_x": 100,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='398' height='297' viewBox='0 0 398 297'><g transform='translate(75.1583302491977,55)'><rect x='100' y='1' width='100' height='18' fill='#F06292' stroke='#ccc' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Enfagrow has the lowest proportion of covid relaxers",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Enfagrow",
+        "y_value": "0.0",
+        "svg_x": 40,
+        "svg_y": 200
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='398' height='297' viewBox='0 0 398 297'><g transform='translate(75.1583302491977,55)'><rect x='40' y='200' width='120' height='18' fill='#F06292' stroke='#ccc' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

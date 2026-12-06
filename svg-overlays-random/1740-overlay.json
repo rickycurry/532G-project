@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 347,
+    "viewBox": "0 0 346 347",
+    "plot_transform": "translate(72.69999999999999,83)",
+    "chart_palette": [
+      "#e2ddf2",
+      "#ddd",
+      "#888",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "It started at about 55k in 2000",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2000",
+        "y_value": "55k",
+        "svg_x": 10.548,
+        "svg_y": 58.702
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='347' viewBox='0 0 346 347'><g transform='translate(72.69999999999999,83)'><circle cx='10.548' cy='58.702' r='3' fill='#e2ddf2' stroke='#000' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "reached about 75k in 2019",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2019",
+        "y_value": "75k",
+        "svg_x": 200,
+        "svg_y": 11.855
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='347' viewBox='0 0 346 347'><g transform='translate(72.69999999999999,83)'><circle cx='200' cy='11.855' r='3' fill='#e2ddf2' stroke='#000' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

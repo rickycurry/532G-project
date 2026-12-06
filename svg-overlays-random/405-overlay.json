@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 481,
+    "height": 340,
+    "viewBox": "0 0 481 340",
+    "plot_transform": "translate(65.7,70)",
+    "chart_palette": [
+      "#fdbf11",
+      "#DEDDDD",
+      "#000000",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "A bar chart about employment in Ireland from 2010-2020 in millions.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "0.0",
+        "svg_x": 201,
+        "svg_y": 5.833333333333313
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='481' height='340' viewBox='0 0 481 340'><g transform='translate(65.7,70)'><rect x='201' y='5.833333333333313' width='18' height='194.16666666666669' fill='#fdbf11' stroke='#000000' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Axis Y shows the range of employment from 0-2 (million).",
+      "fact_type": "range",
+      "data_coordinates": {
+        "x_label": "Employment in millions",
+        "y_value": "0.0",
+        "svg_x": 18,
+        "svg_y": 204
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='481' height='340' viewBox='0 0 481 340'><g transform='translate(65.7,70)'><line x1='18' y1='204' x2='18' y2='37.33333333333333' stroke='#000000' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "Axis X shoes the year from 2010-2020.",
+      "fact_type": "range",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "2010",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='481' height='340' viewBox='0 0 481 340'><g transform='translate(65.7,70)'><line x1='0' y1='0' x2='220' y2='0' stroke='#000000' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

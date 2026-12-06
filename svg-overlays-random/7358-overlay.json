@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 359,
+    "height": 292,
+    "viewBox": "0 0 359 292",
+    "plot_transform": "translate(89.8602540378444,52)",
+    "chart_palette": [
+      "#b5cf6b",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Absolutely no clue.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "5G",
+        "y_value": "0.0",
+        "svg_x": 100,
+        "svg_y": 201
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='359' height='292' viewBox='0 0 359 292'><g transform='translate(89.8602540378444,52)'><circle cx='100' cy='201' r='4' fill='#b5cf6b' stroke='#000' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "It is hard to read and interpret.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "5G",
+        "y_value": "0.0",
+        "svg_x": 100,
+        "svg_y": 201
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='359' height='292' viewBox='0 0 359 292'><g transform='translate(89.8602540378444,52)'><rect x='0' y='101' width='95.38461538461537' height='18' fill='#b5cf6b' stroke='#000' stroke-width='1'/><rect x='0' y='61' width='113.84615384615384' height='18' fill='#b5cf6b' stroke='#000' stroke-width='1'/><rect x='0' y='181' width='123.07692307692308' height='18' fill='#b5cf6b' stroke='#000' stroke-width='1'/><rect x='0' y='141' width='150.76923076923077' height='18' fill='#b5cf6b' stroke='#000' stroke-width='1'/><rect x='0' y='21' width='135.38461538461536' height='18' fill='#b5cf6b' stroke='#000' stroke-width='1'/><rect x='0' y='161' width='184.6153846153846' height='18' fill='#b5cf6b' stroke='#000' stroke-width='1'/><rect x='0' y='1' width='181.53846153846152' height='18' fill='#b5cf6b' stroke='#000' stroke-width='1'/><rect x='0' y='41' width='187.69230769230768' height='18' fill='#b5cf6b' stroke='#000' stroke-width='1'/><rect x='0' y='121' width='200' height='18' fill='#b5cf6b' stroke='#000' stroke-width='1'/><rect x='0' y='81' width='187.69230769230768' height='18' fill='#b5cf6b' stroke='#000' stroke-width='1'/><circle cx='100' cy='201' r='4' fill='#000' stroke='#000' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

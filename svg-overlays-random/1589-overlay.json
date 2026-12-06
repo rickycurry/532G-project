@@ -1,0 +1,41 @@
+{
+  "chart_metadata": {
+    "width": 369,
+    "height": 405,
+    "viewBox": "0 0 369 405",
+    "plot_transform": "translate(84.4,72.5)",
+    "chart_palette": [
+      "#E044A7",
+      "#605E5C",
+      "#C8C6C4",
+      "#252423",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The largest consumer of uranium is the United States",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "United States",
+        "y_value": "20",
+        "svg_x": 181,
+        "svg_y": 8.400000000000007
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='369' height='405' viewBox='0 0 369 405'><g transform='translate(84.4,72.5)'><rect x='181' y='8.400000000000007' width='18' height='191.6' fill='#E044A7' stroke='#E044A7' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "which used approximately twice as much as the next largest consumers China and France",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "China",
+        "y_value": "5",
+        "svg_x": 41,
+        "svg_y": 112.6
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='369' height='405' viewBox='0 0 369 405'><g transform='translate(84.4,72.5)'><rect x='41' y='112.6' width='18' height='87.4' fill='#E044A7' stroke='#E044A7' stroke-width='1'/><rect x='21' y='112.9' width='18' height='87.1' fill='#E044A7' stroke='#E044A7' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

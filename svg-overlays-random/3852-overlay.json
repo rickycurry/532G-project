@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 369,
+    "height": 314,
+    "viewBox": "0 0 369 314",
+    "plot_transform": "translate(107.7,37)",
+    "chart_palette": [
+      "#b3e2cd",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Australia imports the highest volume of wine to India in 2018",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Australia",
+        "y_value": "21",
+        "svg_x": 195.35545454545453,
+        "svg_y": 21
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='369' height='314' viewBox='0 0 369 314'><g transform='translate(107.7,37)'><rect x='0' y='21' width='195.35545454545453' height='18' fill='#b3e2cd' stroke='#b3e2cd' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Argentina imports the lowest",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Argentina",
+        "y_value": "1",
+        "svg_x": 9.943636363636363,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='369' height='314' viewBox='0 0 369 314'><g transform='translate(107.7,37)'><rect x='0' y='1' width='9.943636363636363' height='18' fill='#b3e2cd' stroke='#b3e2cd' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "All countries' import volume remains below 1000 litres except Australia which is over 2000",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Australia",
+        "y_value": "21",
+        "svg_x": 195.35545454545453,
+        "svg_y": 21
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='369' height='314' viewBox='0 0 369 314'><g transform='translate(107.7,37)'><rect x='0' y='21' width='195.35545454545453' height='18' fill='#b3e2cd' stroke='#b3e2cd' stroke-width='1'/><rect x='0' y='1' width='9.943636363636363' height='18' fill='#888' stroke='#888' stroke-width='1'/><rect x='0' y='41' width='48.99272727272727' height='18' fill='#888' stroke='#888' stroke-width='1'/><rect x='0' y='61' width='56.06727272727273' height='18' fill='#888' stroke='#888' stroke-width='1'/><rect x='0' y='81' width='47.7890909090909' height='18' fill='#888' stroke='#888' stroke-width='1'/><rect x='0' y='101' width='24.14909090909091' height='18' fill='#888' stroke='#888' stroke-width='1'/><rect x='0' y='121' width='17.45' height='18' fill='#888' stroke='#888' stroke-width='1'/><rect x='0' y='141' width='18.973636363636366' height='18' fill='#888' stroke='#888' stroke-width='1'/><rect x='0' y='161' width='22.967272727272725' height='18' fill='#888' stroke='#888' stroke-width='1'/><rect x='0' y='181' width='12.706363636363637' height='18' fill='#888' stroke='#888' stroke-width='1'/><rect x='0' y='201' width='17.64909090909091' height='18' fill='#888' stroke='#888' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

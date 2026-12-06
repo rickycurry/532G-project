@@ -1,0 +1,42 @@
+{
+  "chart_metadata": {
+    "width": 343,
+    "height": 394,
+    "viewBox": "0 0 343 394",
+    "plot_transform": "translate(73.64499074759311,96.5)",
+    "chart_palette": [
+      "#C9C9C9",
+      "#e5e5e5",
+      "#ddd",
+      "#FFFFFF",
+      "#7F7F7F",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "the assets of Enbridge have trended upward since 2010",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "166.422",
+        "svg_x": 0,
+        "svg_y": 166.422
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='343' height='394' viewBox='0 0 343 394'><g transform='translate(73.64499074759311,96.5)'><path fill='#C9C9C9' stroke='#C9C9C9' stroke-width='1' d='M0,166.422L22.209,161.841L44.417,148L66.687,136.449L88.896,119.689L111.104,106.496L133.313,105.323L155.583,19.897L177.791,14.55L200,18.59L200,200L177.791,200L155.583,200L133.313,200L111.104,200L88.896,200L66.687,200L44.417,200L22.209,200L0,200Z' pointer-events='none' aria-hidden='true'></path></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "with a massive spike occurring in the year 2017",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2017",
+        "y_value": "155.583",
+        "svg_x": 155.583,
+        "svg_y": 19.897
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='343' height='394' viewBox='0 0 343 394'><g transform='translate(73.64499074759311,96.5)'><circle fill='#C9C9C9' stroke='#C9C9C9' stroke-width='1' cx='155.583' cy='19.897' r='4' pointer-events='none' aria-hidden='true'></circle><line stroke='#C9C9C9' stroke-width='1' stroke-dasharray='4,4' x1='155.583' y1='19.897' x2='155.583' y2='200' pointer-events='none' aria-hidden='true'></line></g></svg>"
+    }
+  ]
+}

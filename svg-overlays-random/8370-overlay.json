@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 301,
+    "viewBox": "0 0 338 301",
+    "plot_transform": "translate(68.79999999999998,41.33012701892219)",
+    "chart_palette": [
+      "#ab5787",
+      "#979797",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Over the last decade (from 2007 to 2020), the % change in number of organic food sales in Italy has seen a patttern of both an upwards increased  followed by a downward decreased in sales.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2007 to 2020",
+        "y_value": "upwards increased followed by downward decreased",
+        "svg_x": "0 to 200",
+        "svg_y": "187.273 to 140"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='301' viewBox='0 0 338 301'><g transform='translate(68.79999999999998,41.33012701892219)'><path fill='none' stroke='#ab5787' stroke-width='2' d='M0,187.273L15.375,94.545L30.792,124.545L46.167,101.818L61.542,66.364L76.917,90L92.334,79.091L107.709,70.909L123.083,13.636L138.458,9.091L153.875,30L169.25,114.545L184.625,149.091L200,140'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The highest % of organic food sales peaked in 2016",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2016",
+        "y_value": "peak",
+        "svg_x": 138.458,
+        "svg_y": 9.091
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='301' viewBox='0 0 338 301'><g transform='translate(68.79999999999998,41.33012701892219)'><circle cx='138.458' cy='9.091' r='3' fill='#ab5787' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "Between 2008 and 2016 % change appear to follow an incremental increase with some volatile / rebound with a decrease in sales.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2008 to 2016",
+        "y_value": "incremental increase with some volatile / rebound with a decrease",
+        "svg_x": "15.375 to 138.458",
+        "svg_y": "94.545 to 9.091"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='301' viewBox='0 0 338 301'><g transform='translate(68.79999999999998,41.33012701892219)'><path fill='none' stroke='#ab5787' stroke-width='2' d='M15.375,94.545L30.792,124.545L46.167,101.818L61.542,66.364L76.917,90L92.334,79.091L107.709,70.909L123.083,13.636L138.458,9.091'/></g></svg>"
+    }
+  ]
+}

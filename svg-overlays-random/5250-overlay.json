@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 389,
+    "height": 342,
+    "viewBox": "0 0 389 342",
+    "plot_transform": "translate(149.9,55)",
+    "chart_palette": [
+      "#0F9D58",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Car hire or rental related search terms in the UK in January 2016 have to been found as \"other keywords \" to be the most popular",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Other keywords",
+        "y_value": "1,000",
+        "svg_x": 200,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='389' height='342' viewBox='0 0 389 342'><g transform='translate(149.9,55)'><rect x='0' y='1' width='186.62' height='18' fill='#0F9D58' stroke='#0F9D58' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "\"car hire comparison\" and \"car hire orlando\" the least popular searches.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "car hire orlando",
+        "y_value": "1",
+        "svg_x": 0,
+        "svg_y": 201
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='389' height='342' viewBox='0 0 389 342'><g transform='translate(149.9,55)'><rect x='0' y='201' width='5.42' height='18' fill='#0F9D58' stroke='#0F9D58' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 830,
+    "height": 402,
+    "viewBox": "0 0 830 402",
+    "plot_transform": "translate(533.5,82)",
+    "chart_palette": [
+      "#0570b0",
+      "#ddd",
+      "#888",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Overall, you can tell that technology has impacted people's relationships with friends and family in a positive and negative way.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Response",
+        "y_value": "0.0 to 0.8",
+        "svg_x": "0",
+        "svg_y": "0"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='830' height='402' viewBox='0 0 830 402'><g transform='translate(533.5,82)'><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,181h200v18h-200Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,1h175v18h-175Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,121h165v18h-165Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,201h160v18h-160Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,41h152.5v18h-152.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,21h142.5v18h-142.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,101h137.5v18h-137.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,161h135v18h-135Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,261h117.5v18h-117.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,81h82.5v18h-82.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,221h82.5v18h-82.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,141h77.5v18h-77.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,61h70v18h-70Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,241h60v18h-60Z'/></g></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The most agreed upon statement was that technology makes getting in touch...",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Technology makes getting in touch",
+        "y_value": "0.8",
+        "svg_x": "200",
+        "svg_y": "0"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='830' height='402' viewBox='0 0 830 402'><g transform='translate(533.5,82)'><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,181h200v18h-200Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,1h175v18h-175Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,121h165v18h-165Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,201h160v18h-160Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,41h152.5v18h-152.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,21h142.5v18h-142.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,101h137.5v18h-137.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,161h135v18h-135Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,261h117.5v18h-117.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,81h82.5v18h-82.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,221h82.5v18h-82.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,141h77.5v18h-77.5Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,61h70v18h-70Z'/><path fill='#0570b0' stroke='#0570b0' stroke-width='1' d='M0,241h60v18h-60Z'/><circle cx='200' cy='0' r='4' fill='#0570b0' stroke='#0570b0' stroke-width='1'/><line x1='200' y1='0' x2='200' y2='-280' stroke='#888' stroke-width='1'/></g></g></svg>"
+    }
+  ]
+}

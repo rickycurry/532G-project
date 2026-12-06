@@ -1,0 +1,41 @@
+{
+  "chart_metadata": {
+    "width": 463,
+    "height": 301,
+    "viewBox": "0 0 463 301",
+    "plot_transform": "translate(55.7,42)",
+    "chart_palette": [
+      "#fdcdac",
+      "#888",
+      "#fff"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The number of households mostly decreasing across the years but at times does slightly rise but not as high as the first year data is recorded from.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Three persons",
+        "svg_x": 41,
+        "svg_y": 17.1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='463' height='301' viewBox='0 0 463 301'><g transform='translate(55.7,42)'><path fill='#fdcdac' d='M1,13.4h18v186.6h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M21,16.6h18v183.4h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M41,17.1h18v182.9h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M61,17.9h18v182.1h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M81,19.6h18v180.4h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M101,17.4h18v182.6h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M121,21.4h18v178.6h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M141,23.0h18v177.0h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M161,25.1h18v174.9h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M181,28.7h18v171.3h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M201,30.4h18v169.6h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M221,33.3h18v166.7h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M241,33.6h18v166.4h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M261,33.7h18v166.3h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M281,34.4h18v165.6h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M301,35.3h18v164.7h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M321,32.4h18v167.6h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M341,34.3h18v165.7h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M361,35.9h18v164.1h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M381,34.9h18v165.1h-18Z' stroke='#fff' stroke-width='1'/></g></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "It looks like the households have decreased around 500-600 from the start of the data to the end figure.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Three persons",
+        "svg_x": 1,
+        "svg_y": 13.4,
+        "svg_x_end": 381,
+        "svg_y_end": 34.9
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='463' height='301' viewBox='0 0 463 301'><g transform='translate(55.7,42)'><path fill='#fdcdac' d='M1,13.4h18v186.6h-18Z' stroke='#fff' stroke-width='1'/><path fill='#fdcdac' d='M381,34.9h18v165.1h-18Z' stroke='#fff' stroke-width='1'/></g></g></svg>"
+    }
+  ]
+}

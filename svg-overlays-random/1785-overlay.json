@@ -1,0 +1,51 @@
+{
+  "chart_metadata": {
+    "width": 494,
+    "height": 517,
+    "viewBox": "0 0 494 517",
+    "plot_transform": "translate(149.29999999999998,90)",
+    "chart_palette": [
+      "#1696d2",
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Andalucia has the highest value of Installed solar photovoltaic capacity in Spain (in excess of 1,500 MW)",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Andalusia",
+        "y_value": "1,500",
+        "svg_x": 149.29999999999998,
+        "svg_y": 141
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='494' height='517' viewBox='0 0 494 517'><g transform='translate(149.29999999999998,90)'><rect x='0' y='141' width='198.22222222222223' height='18' fill='#1696d2' stroke='#000000' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "and are closely followed by Castile La-Mancha",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Castile-La Mancha",
+        "y_value": "500",
+        "svg_x": 149.29999999999998,
+        "svg_y": 173.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='494' height='517' viewBox='0 0 494 517'><g transform='translate(149.29999999999998,90)'><rect x='0' y='173.5' width='30.444444444444446' height='18' fill='#1696d2' stroke='#000000' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "There are several communities that have no capacity at all - Asturias, Cantabria and Melilla",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Asturias",
+        "y_value": "0",
+        "svg_x": 149.29999999999998,
+        "svg_y": 221
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='494' height='517' viewBox='0 0 494 517'><g transform='translate(149.29999999999998,90)'><rect x='0' y='221' width='138.55555555555557' height='18' fill='#1696d2' stroke='#000000' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

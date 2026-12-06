@@ -1,0 +1,66 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 334,
+    "viewBox": "0 0 338 334",
+    "plot_transform": "translate(68.79999999999998,69.82050807568876)",
+    "chart_palette": [
+      "#118DFF",
+      "#C8C6C4",
+      "#605E5C",
+      "#252423",
+      "#000",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Since 2010 the gross domestic product in Madagascar has been growing",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "0.0",
+        "svg_x": 100,
+        "svg_y": 200
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='334' viewBox='0 0 338 334'><g transform='translate(68.79999999999998,69.82050807568876)'><path fill='#118DFF' stroke='#118DFF' stroke-width='3' stroke-linecap='round' d='M0,24.5L19.989,22.333L39.978,20.833L59.967,17.8L80.011,17.833L100,18.9' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "until 2016",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2016",
+        "y_value": "0.2",
+        "svg_x": 139.98950346841914,
+        "svg_y": 133.33333333333331
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='334' viewBox='0 0 338 334'><g transform='translate(68.79999999999998,69.82050807568876)'><path fill='#118DFF' stroke='#118DFF' stroke-width='3' stroke-linecap='round' d='M100,18.9L119.989,16.233L139.978,17.067L160.022,15.033L180.011,25.933L200,25.167' /></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "2h3n it started to reduce",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "0.4",
+        "svg_x": 180.02236217597664,
+        "svg_y": 66.66666666666666
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='334' viewBox='0 0 338 334'><g transform='translate(68.79999999999998,69.82050807568876)'><path fill='#118DFF' stroke='#118DFF' stroke-width='3' stroke-linecap='round' d='M180.011,25.933L200,25.167' /></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "However in 2018 a recovery is visible",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "0.4",
+        "svg_x": 180.02236217597664,
+        "svg_y": 66.66666666666666
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='334' viewBox='0 0 338 334'><g transform='translate(68.79999999999998,69.82050807568876)'><path fill='#118DFF' stroke='#118DFF' stroke-width='3' stroke-linecap='round' d='M200,25.167L200,200' /></g></svg>"
+    }
+  ]
+}

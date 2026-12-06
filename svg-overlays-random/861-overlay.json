@@ -1,0 +1,77 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 337,
+    "viewBox": "0 0 346 337",
+    "plot_transform": "translate(72.69999999999999,67.69999999999999)",
+    "chart_palette": [
+      "#744EC2",
+      "#C8C6C4",
+      "#605E5C",
+      "#252423",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The highest net profit in the plotted years was in 2013.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2013",
+        "y_value": "150",
+        "svg_x": 155.583,
+        "svg_y": 59.388
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='337' viewBox='0 0 346 337'><g transform='translate(72.69999999999999,67.69999999999999)'><circle cx='155.583' cy='59.388' r='4' fill='#744EC2' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The lowest years net profit shown were in 2010 and 2018.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "150",
+        "svg_x": 0,
+        "svg_y": 97
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='337' viewBox='0 0 346 337'><g transform='translate(72.69999999999999,67.69999999999999)'><circle cx='0' cy='97' r='4' fill='#744EC2' stroke='none'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The largest increase in net profit in one year (of roughly 50 million Japanese Yen) was between 2018 and 2019.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "40.612",
+        "svg_x": 200,
+        "svg_y": 40.612
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='337' viewBox='0 0 346 337'><g transform='translate(72.69999999999999,67.69999999999999)'><path d='M200,40.612L222.209,22.875' stroke='#744EC2' stroke-width='3' stroke-linecap='round' fill='none'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "The largest drop of profit in one year was between 2014 and 2015, this was a drop of roughly 40 million Japanese Yen).",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "100",
+        "svg_x": 88.90832572761383,
+        "svg_y": 79
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='337' viewBox='0 0 346 337'><g transform='translate(72.69999999999999,67.69999999999999)'><path d='M88.90832572761383,79L66.687,11.25' stroke='#744EC2' stroke-width='3' stroke-linecap='round' fill='none'/></g></svg>"
+    },
+    {
+      "id": 5,
+      "caption_segment": "The variance in the highest and lowest net profit of the company in the presented dates is over 60 million Japanese Yen.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2013",
+        "y_value": "150",
+        "svg_x": 155.583,
+        "svg_y": 59.388
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='337' viewBox='0 0 346 337'><g transform='translate(72.69999999999999,67.69999999999999)'><rect x='0' y='97' width='200' height='37.612' fill='#744EC2' stroke='none'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "chart_metadata": {
+    "width": 374,
+    "height": 320,
+    "viewBox": "0 0 374 320",
+    "plot_transform": "translate(104.7,52)",
+    "chart_palette": [
+      "#fdc086",
+      "#888",
+      "#fff"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "As of April 9 to March 10",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Apr 09 - Mar 10",
+        "y_value": "182.384",
+        "svg_x": 0,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='374' height='320' viewBox='0 0 374 320'><g transform='translate(104.7,52)'><rect x='0' y='1' width='182.384' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "and oct 18 to September 19",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Oct 18 - Sep 19",
+        "y_value": "182.384",
+        "svg_x": 0,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='374' height='320' viewBox='0 0 374 320'><g transform='translate(104.7,52)'><rect x='0' y='1' width='182.384' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "there were 500 arcades that were involved with the gambling industry",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Apr 09 - Mar 10",
+        "y_value": "500",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='374' height='320' viewBox='0 0 374 320'><g transform='translate(104.7,52)'><rect x='0' y='0' width='200' height='220' fill='#fdc086' stroke='#fff' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "and the dates in between were fluctuating",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Apr 09 - Mar 19",
+        "y_value": "182.384",
+        "svg_x": 0,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='374' height='320' viewBox='0 0 374 320'><g transform='translate(104.7,52)'><rect x='0' y='1' width='182.384' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/><rect x='0' y='21' width='156.8' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/><rect x='0' y='41' width='152.424' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/><rect x='0' y='61' width='143.48399999999998' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/><rect x='0' y='81' width='151.644' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/><rect x='0' y='101' width='154.888' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/><rect x='0' y='121' width='167.224' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/><rect x='0' y='141' width='169.972' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/><rect x='0' y='161' width='169.792' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/><rect x='0' y='181' width='174.37199999999999' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/><rect x='0' y='201' width='184.68800000000002' height='18' fill='#fdc086' stroke='#fff' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

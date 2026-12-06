@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 332,
+    "viewBox": "0 0 338 332",
+    "plot_transform": "translate(68.79999999999998,52)",
+    "chart_palette": [
+      "#a6761d",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The price is highest in 2014 at over 800",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "over 800",
+        "svg_x": 186,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='332' viewBox='0 0 338 332'><g transform='translate(68.79999999999998,52)'><path fill='#a6761d' stroke='#fff' stroke-width='1' d='M0,221h172.66666666666666v18h-172.66666666666666Z'/><circle cx='186' cy='1' r='4' fill='#a6761d' stroke='#fff' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "which falls to 600 in 2019",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2019",
+        "y_value": "600",
+        "svg_x": 133,
+        "svg_y": 61
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='332' viewBox='0 0 338 332'><g transform='translate(68.79999999999998,52)'><path fill='#a6761d' stroke='#fff' stroke-width='1' d='M0,61h166.22222222222223v18h-166.22222222222223Z'/><circle cx='133' cy='61' r='4' fill='#a6761d' stroke='#fff' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "then is predicted to rise back to almost 800 in 2025",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2025",
+        "y_value": "almost 800",
+        "svg_x": 232,
+        "svg_y": 21
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='332' viewBox='0 0 338 332'><g transform='translate(68.79999999999998,52)'><path fill='#a6761d' stroke='#fff' stroke-width='1' d='M0,21h147.33333333333334v18h-147.33333333333334Z'/><circle cx='232' cy='21' r='4' fill='#a6761d' stroke='#fff' stroke-width='1'/><line x1='133' y1='61' x2='232' y2='21' stroke='#888' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

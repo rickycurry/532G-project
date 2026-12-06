@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 290,
+    "viewBox": "0 0 330 290",
+    "plot_transform": "translate(64.9,37)",
+    "chart_palette": [
+      "#9e765f",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "the revenue was highest after 2018",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "15",
+        "svg_x": 181.832,
+        "svg_y": 14
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='290' viewBox='0 0 330 290'><g transform='translate(64.9,37)'><circle cx='181.832' cy='14' r='3' fill='#9e765f' stroke='none'/><line x1='181.832' y1='14' x2='181.832' y2='200' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "their revenue was lowest during 2008",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "0",
+        "svg_x": 0,
+        "svg_y": 200
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='290' viewBox='0 0 330 290'><g transform='translate(64.9,37)'><circle cx='0' cy='200' r='3' fill='#9e765f' stroke='none'/><line x1='0' y1='200' x2='0' y2='0' stroke='#888' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

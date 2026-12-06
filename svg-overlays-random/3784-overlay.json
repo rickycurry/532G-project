@@ -1,0 +1,101 @@
+{
+  "chart_metadata": {
+    "width": 644,
+    "height": 323,
+    "viewBox": "0 0 644 323",
+    "plot_transform": "translate(50,79)",
+    "chart_palette": [
+      "#ab7fb4",
+      "#888",
+      "#ddd",
+      "#000",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The graph opens in 1997 with an energy input of 60 billion dollars.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "1997",
+        "y_value": "60",
+        "svg_x": 0,
+        "svg_y": 124.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='644' height='323' viewBox='0 0 644 323'><g transform='translate(50,79)'><circle cx='0' cy='124.5' r='3' fill='#ab7fb4' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The input increased to around 110 billion dollars by the year 2000.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2000",
+        "y_value": "110",
+        "svg_x": 28.553,
+        "svg_y": 61.638
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='644' height='323' viewBox='0 0 644 323'><g transform='translate(50,79)'><circle cx='28.553' cy='61.638' r='3' fill='#ab7fb4' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The input continued to increase to the year 2005 when it reached its peak of 140 billion dollars.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "140",
+        "svg_x": 76.193,
+        "svg_y": 22.15
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='644' height='323' viewBox='0 0 644 323'><g transform='translate(50,79)'><circle cx='76.193' cy='22.15' r='3' fill='#ab7fb4' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "For the five years from 2005 to 2010, the input markedly decreased to around 90 billion dollars.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005 to 2010",
+        "y_value": "90",
+        "svg_x": 123.807,
+        "svg_y": 40.975
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='644' height='323' viewBox='0 0 644 323'><g transform='translate(50,79)'><path d='M76.193,22.15L123.807,40.975' fill='none' stroke='#ab7fb4' stroke-width='2'/></g></svg>"
+    },
+    {
+      "id": 5,
+      "caption_segment": "However, there was a sharp rise from 2010 to 2014, when the input reached approximately $130 billion.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010 to 2014",
+        "y_value": "130",
+        "svg_x": 171.421,
+        "svg_y": 81.387
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='644' height='323' viewBox='0 0 644 323'><g transform='translate(50,79)'><path d='M123.807,40.975L171.421,81.387' fill='none' stroke='#ab7fb4' stroke-width='2'/></g></svg>"
+    },
+    {
+      "id": 6,
+      "caption_segment": "This was followed by the sharpest decline, plummeting to around $65 billion by 2016.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010 to 2016",
+        "y_value": "65",
+        "svg_x": 190.482,
+        "svg_y": 94.325
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='644' height='323' viewBox='0 0 644 323'><g transform='translate(50,79)'><path d='M171.421,81.387L190.482,94.325' fill='none' stroke='#ab7fb4' stroke-width='2'/></g></svg>"
+    },
+    {
+      "id": 7,
+      "caption_segment": "The input has since recovered, with growth through to 2018, returning to $90bn.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2016 to 2018",
+        "y_value": "90",
+        "svg_x": 200,
+        "svg_y": 85.525
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='644' height='323' viewBox='0 0 644 323'><g transform='translate(50,79)'><path d='M190.482,94.325L200,85.525' fill='none' stroke='#ab7fb4' stroke-width='2'/></g></svg>"
+    }
+  ]
+}

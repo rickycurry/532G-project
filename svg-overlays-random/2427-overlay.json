@@ -1,0 +1,31 @@
+{
+  "chart_metadata": {
+    "width": 589,
+    "height": 336,
+    "viewBox": "0 0 589 336",
+    "plot_transform": "translate(94.3,75)",
+    "chart_palette": [
+      "#8b8b8b",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#f0f0f0",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Baghdad had the highest levels of terrorism in 2014 by population.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Baghdad",
+        "y_value": "40",
+        "svg_x": 295.55555555555554,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='589' height='336' viewBox='0 0 589 336'><g transform='translate(94.3,75)'><rect x='295.55555555555554' y='1' width='191.11111111111111' height='18' fill='#8b8b8b' stroke='#8b8b8b' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

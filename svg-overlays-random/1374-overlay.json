@@ -1,0 +1,64 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 303,
+    "viewBox": "0 0 338 303",
+    "plot_transform": "translate(68.79999999999998,42)",
+    "chart_palette": [
+      "#4598ae",
+      "#888",
+      "#000000",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Public television viewership in the United States fell steadily from 1999 to 2013.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "1999 to 2013",
+        "y_value": "decreasing",
+        "svg_x": "0 to 200",
+        "svg_y": "16.333 to 93.333"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='303' viewBox='0 0 338 303'><g transform='translate(68.79999999999998,42)'><path fill='none' stroke='#4598ae' stroke-width='2' d='M0,16.333L14.275,20L28.588,28.667L42.863,40.667L57.137,43.333L71.412,46L85.725,48.667L100,57L114.275,70L128.549,84L142.863,86.333L157.137,82L171.412,87.333L185.686,86L200,93.333' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "It was at its highest (for the period) in 1999 with a household cume of 0.55.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "1999",
+        "y_value": "0.55",
+        "svg_x": 0,
+        "svg_y": 3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='303' viewBox='0 0 338 303'><g transform='translate(68.79999999999998,42)'><circle fill='#4598ae' stroke='#4598ae' stroke-width='2' cx='0' cy='3' r='2' /><line fill='none' stroke='#888' stroke-width='1' x1='0' y1='3' x2='0' y2='36.33333333333333' /></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "It fell to its lowest (for the period) in 2013 with a household cume of about 0.33.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2013",
+        "y_value": "0.33",
+        "svg_x": 200,
+        "svg_y": 103
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='303' viewBox='0 0 338 303'><g transform='translate(68.79999999999998,42)'><circle fill='#4598ae' stroke='#4598ae' stroke-width='2' cx='200' cy='103' r='2' /><line fill='none' stroke='#888' stroke-width='1' x1='200' y1='103' x2='200' y2='69.66666666666666' /></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "The most dramatic drop in viewership occurred between 2005 and 2008.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2005 to 2008",
+        "y_value": "steep decline",
+        "svg_x": "114.275 to 142.863",
+        "svg_y": "70 to 84"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='303' viewBox='0 0 338 303'><g transform='translate(68.79999999999998,42)'><line fill='none' stroke='#4598ae' stroke-width='2' x1='114.275' y1='70' x2='142.863' y2='84' /></g></svg>"
+    }
+  ]
+}

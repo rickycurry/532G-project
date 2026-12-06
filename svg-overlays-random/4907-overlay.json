@@ -1,0 +1,36 @@
+{
+  "chart_metadata": {
+    "width": 415,
+    "height": 337,
+    "viewBox": "0 0 415 337",
+    "plot_transform": "translate(161.9,39)",
+    "chart_palette": [
+      "#0F9D58",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The net income and loss increased over the years",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Month",
+        "y_value": "Net income / loss in million U.S. dollars"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='415' height='337' viewBox='0 0 415 337'><g transform='translate(161.9,39)'><path fill='#0F9D58' d='M11.4909090909091,221h188.5090909090909v18h-188.5090909090909Z' /><path fill='#0F9D58' d='M75.27999999999999,201h124.72000000000001v18h-124.72000000000001Z' /><path fill='#0F9D58' d='M138.30545454545455,181h61.69454545454545v18h-61.69454545454545Z' /><path fill='#0F9D58' d='M188.94181818181818,161h11.058181818181822v18h-11.058181818181822Z' /><path fill='#0F9D58' d='M190.17454545454547,141h9.825454545454534v18h-9.825454545454534Z' /><path fill='#0F9D58' d='M186.12727272727275,121h13.872727272727246v18h-13.872727272727246Z' /><path fill='#0F9D58' d='M194.14181818181817,101h5.8581818181818335v18h-5.8581818181818335Z' /><path fill='#0F9D58' d='M199.36,81h0.6399999999999864v18h-0.6399999999999864Z' /><path fill='#0F9D58' d='M193.9090909090909,61h6.0909090909090935v18h-6.0909090909090935Z' /><path fill='#0F9D58' d='M189.73454545454544,41h10.26545454545456v18h-10.26545454545456Z' /><path fill='#0F9D58' d='M194.91272727272727,21h5.087272727272733v18h-5.087272727272733Z' /><path fill='#0F9D58' d='M195.70181818181817,1h4.298181818181831v18h-4.298181818181831Z' /></g></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "but I don't really understand this one",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Jan to Dec 2017",
+        "y_value": "0"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='415' height='337' viewBox='0 0 415 337'><g transform='translate(161.9,39)'><rect fill='#0F9D58' x='195.70181818181817' y='1' width='4.298181818181831' height='18' /><circle cx='195.70181818181817' cy='19' r='2.1490909090909155' stroke='#0F9D58' fill='none' /></g></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "chart_metadata": {
+    "width": 646,
+    "height": 371,
+    "viewBox": "0 0 646 371",
+    "plot_transform": "translate(61.46025403784439,113.99038105676658)",
+    "chart_palette": [
+      "#f0f0f0",
+      "#ddd",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#b96db8",
+      "#000",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Pretty much the same all level all the way through",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Services",
+        "svg_x": 100,
+        "svg_y": 100
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='646' height='371' viewBox='0 0 646 371'><g transform='translate(61.46025403784439,113.99038105676658)'><path fill='#b96db8' stroke='#b96db8' stroke-width='2' d='M0,30.675L19.989,29.075L39.978,28.875L59.967,28.175L80.011,27.325L100,25.225L119.989,24.85L139.978,24.45L160.022,24.825L180.011,25.15L200,25.625'/></g></svg>"
+    }
+  ]
+}

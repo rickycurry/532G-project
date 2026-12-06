@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 541,
+    "height": 338,
+    "viewBox": "0 0 541 338",
+    "plot_transform": "translate(235.7,90)",
+    "chart_palette": [
+      "#fdbf11",
+      "#DEDDDD",
+      "#000000",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The highest amount of private insurance is spent on hospital care",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Hospital care",
+        "y_value": "0.1",
+        "svg_x": 195,
+        "svg_y": 41
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='541' height='338' viewBox='0 0 541 338'><g transform='translate(235.7,90)'><rect x='0' y='41' width='195' height='18' fill='#fdbf11' stroke='#000000' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "the lowest on home care, nursing care facilities and other health services",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Home health services",
+        "y_value": "0.0",
+        "svg_x": 0,
+        "svg_y": 161
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='541' height='338' viewBox='0 0 541 338'><g transform='translate(235.7,90)'><rect x='0' y='161' width='125' height='18' fill='#fdbf11' stroke='#000000' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

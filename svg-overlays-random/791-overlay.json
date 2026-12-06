@@ -1,0 +1,51 @@
+{
+  "chart_metadata": {
+    "width": 551,
+    "height": 355,
+    "viewBox": "0 0 551 355",
+    "plot_transform": "translate(130.5,90)",
+    "chart_palette": [
+      "#55b748",
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There is no linear pattern and sales go up and down.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Number of new registrations in thousands",
+        "svg_x": 0,
+        "svg_y": 56.714
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='551' height='355' viewBox='0 0 551 355'><g transform='translate(130.5,90)'><path fill='none' stroke='#55b748' stroke-width='5' d='M0,56.714L11.104,67.857L22.209,64L33.313,74.286L44.448,85.143L55.552,56.429L66.657,56.143L77.761,68.286L88.896,37L100,54.857L111.104,64.429L122.209,46.571L133.343,30.286L144.448,15L155.552,12.286L166.657,29.714L177.791,67.143L188.896,65L200,90.857' fill='none' stroke='#55b748' stroke-width='5'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Sales peaked around 2015.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "140",
+        "svg_x": 155.55851333536154,
+        "svg_y": 4
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='551' height='355' viewBox='0 0 551 355'><g transform='translate(130.5,90)'><circle cx='155.55851333536154' cy='4' r='4' fill='#55b748' stroke='#000000' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "There then appears to be a steep downward trend, with a small recovery then decrease again.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Number of new registrations in thousands",
+        "svg_x": 155.552,
+        "svg_y": 12.286
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='551' height='355' viewBox='0 0 551 355'><g transform='translate(130.5,90)'><path fill='none' stroke='#55b748' stroke-width='5' d='M155.552,12.286L166.657,29.714L177.791,67.143L188.896,65L200,90.857' fill='none' stroke='#55b748' stroke-width='5'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "chart_metadata": {
+    "width": 315,
+    "height": 267,
+    "viewBox": "0 0 315 267",
+    "plot_transform": "translate(57.099999999999994,27)",
+    "chart_palette": [
+      "#ffbf79",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Over the years the amount of citizens in Ghana over 65 has been gradually increasing",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "65 years and older",
+        "svg_x": 0,
+        "svg_y": 200
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='267' viewBox='0 0 315 267'><g transform='translate(57.099999999999994,27)'><path fill='#ffbf79' d='M0,38.286L19.989,37.714L39.978,36L59.967,33.714L80.011,31.429L100,29.714L119.989,28.571L139.978,26.857L160.022,25.714L180.011,24.571L200,22.857L200,200L180.011,200L160.022,200L139.978,200L119.989,200L100,200L80.011,200L59.967,200L39.978,200L19.989,200L0,200Z' stroke='#ffbf79' stroke-width='1' opacity='1'></path></g></svg>"
+    }
+  ]
+}

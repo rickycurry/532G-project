@@ -1,0 +1,42 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 287,
+    "viewBox": "0 0 346 287",
+    "plot_transform": "translate(72.69999999999999,37.92363636363637)",
+    "chart_palette": [
+      "#999999",
+      "#7F7F7F",
+      "#FFFFFF",
+      "#e5e5e5",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "In the years around 2008-2009 there seemed to be a downward spike in the availability of hospital beds in Greece which continued to worsen over the following years.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "11.378",
+        "svg_x": 111.118,
+        "svg_y": 19.302
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='287' viewBox='0 0 346 287'><g transform='translate(72.69999999999999,37.92363636363637)'><path fill='none' stroke='#999999' stroke-width='2' d='M111.118,18.807L122.221,19.302L133.323,21.455L144.456,30.873L155.559,32.145L166.662,32.927L177.764,35.371L188.897,35.393L200,36.2'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "In the years around 2008-2009 there seemed to be a downward spike in the availability of hospital beds in Greece",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "11.378",
+        "svg_x": 111.118,
+        "svg_y": 19.302
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='287' viewBox='0 0 346 287'><g transform='translate(72.69999999999999,37.92363636363637)'><circle cx='111.118' cy='19.302' r='3' fill='#999999' stroke='#999999' stroke-width='2'/></g></svg>"
+    }
+  ]
+}

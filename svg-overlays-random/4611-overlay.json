@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 361,
+    "height": 315,
+    "viewBox": "0 0 361 315",
+    "plot_transform": "translate(70.5,57)",
+    "chart_palette": [
+      "#154866",
+      "#979797",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "There has been a steady increase of smartphone users between 2015 and 2019.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "100",
+        "svg_x": 201,
+        "svg_y": 19.91999999999998
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='361' height='315' viewBox='0 0 361 315'><g transform='translate(70.5,57)'><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M201,19.91999999999998h18v180.08h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M181,23.099999999999987h18v176.9h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M161,26.639999999999997h18v173.36h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M141,30.659999999999997h18v169.34h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M121,35.339999999999996h18v164.66h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M101,41.900000000000006h18v158.1h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M81,52.059999999999995h18v147.94h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M61,64.36000000000001h18v135.64h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M41,78.92000000000002h18v121.07999999999998h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M21,95.7h18v104.3h-18Z'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "This is predicted to continue increasing up to 2025.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2025",
+        "y_value": "100",
+        "svg_x": 261,
+        "svg_y": 19.91999999999998
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='361' height='315' viewBox='0 0 361 315'><g transform='translate(70.5,57)'><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M201,19.91999999999998h18v180.08h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M181,23.099999999999987h18v176.9h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M161,26.639999999999997h18v173.36h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M141,30.659999999999997h18v169.34h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M121,35.339999999999996h18v164.66h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M101,41.900000000000006h18v158.1h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M81,52.059999999999995h18v147.94h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M61,64.36000000000001h18v135.64h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M41,78.92000000000002h18v121.07999999999998h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M21,95.7h18v104.3h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M1,114.1h18v85.9h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M-19,132.5h18v67.5h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M-39,150.9h18v49.1h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M-59,169.3h18v30.7h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M-79,187.7h18v12.3h-18Z'/><path fill='#154866' stroke='#979797' stroke-width='0.5' d='M-99,206.1h18v-5.1h-18Z'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 337,
+    "height": 285,
+    "viewBox": "0 0 337 285",
+    "plot_transform": "translate(75.7,37)",
+    "chart_palette": [
+      "#aa4643",
+      "#888",
+      "#000000",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "decreased from approximately 150 000 in 2008 to approximately 120 000 in 2016",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "150 000",
+        "svg_x": 0,
+        "svg_y": 10.639
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='337' height='285' viewBox='0 0 337 285'><g transform='translate(75.7,37)'><path fill='#aa4643' stroke='#aa4643' stroke-width='2' d='M0,10.639L20.038,29.519L40.022,21.418L60.005,22.441L79.989,26.555L100.027,31.75L120.011,36.153L139.995,43.124L159.978,46.72L180.016,50.402L200,55.536' stroke-opacity='1' pointer-events='none' display='none' aria-hidden='true' role='graphics-symbol' aria-roledescription='line mark'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "fastest rate of decline between 2008 and 2009",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "150 000",
+        "svg_x": 0,
+        "svg_y": 10.639
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='337' height='285' viewBox='0 0 337 285'><g transform='translate(75.7,37)'><line stroke='#aa4643' stroke-width='2' stroke-dasharray='4,4' x1='0' y1='10.639' x2='20.038' y2='29.519' stroke-opacity='1' pointer-events='none' display='none' aria-hidden='true'/><circle fill='#aa4643' r='2' cx='0' cy='10.639' stroke-opacity='1' pointer-events='none' display='none' aria-hidden='true'/><circle fill='#aa4643' r='2' cx='20.038' cy='29.519' stroke-opacity='1' pointer-events='none' display='none' aria-hidden='true'/></g></svg>"
+    }
+  ]
+}

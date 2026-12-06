@@ -1,0 +1,75 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 288,
+    "viewBox": "0 0 346 288",
+    "plot_transform": "translate(72.69999999999999,37)",
+    "chart_palette": [
+      "#fdcdac",
+      "#888",
+      "#fff"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "sharp reduction of refugees from 2000 to 2005",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2000",
+        "y_value": "89.736",
+        "svg_x": 0,
+        "svg_y": 89.736
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='288' viewBox='0 0 346 288'><g transform='translate(72.69999999999999,37)'><path fill='#fdcdac' stroke='#888' d='M0,89.736L10.548,89.852' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "sharp rise from 2005 to around 2007 or 2008",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "104.101",
+        "svg_x": 105.274,
+        "svg_y": 104.101
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='288' viewBox='0 0 346 288'><g transform='translate(72.69999999999999,37)'><path fill='#fdcdac' stroke='#888' d='M10.548,89.852L21.066,103.695L31.585,112.798L42.104,112.975L52.651,121.261L63.17,110.21L73.689,96.454L84.207,104.646L94.755,105.493L105.274,104.101' /></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "steady flat period until 2012 or 2013",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "105.419",
+        "svg_x": 115.793,
+        "svg_y": 105.419
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='288' viewBox='0 0 346 288'><g transform='translate(72.69999999999999,37)'><path fill='#fdcdac' stroke='#888' d='M105.274,104.101L115.793,105.419L126.311,104.572L136.859,93.652' /></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "fast and sharp rise of refugees until 2020",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "104.572",
+        "svg_x": 157.896,
+        "svg_y": 104.572
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='288' viewBox='0 0 346 288'><g transform='translate(72.69999999999999,37)'><path fill='#fdcdac' stroke='#888' d='M136.859,93.652L147.378,69.234L157.896,53.543L168.415,43.779L178.963,18.722L189.481,14.913L200,14.138' /></g></svg>"
+    },
+    {
+      "id": 5,
+      "caption_segment": "from roughly 11 million to 21 million",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "104.572",
+        "svg_x": 157.896,
+        "svg_y": 104.572
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='288' viewBox='0 0 346 288'><g transform='translate(72.69999999999999,37)'><path fill='#fdcdac' stroke='#888' d='M157.896,53.543L168.415,43.779L178.963,18.722L189.481,14.913L200,14.138' /><circle cx='157.896' cy='53.543' r='2' fill='#fff' stroke='#888' /><circle cx='200' cy='14.138' r='2' fill='#fff' stroke='#888' /></g></svg>"
+    }
+  ]
+}

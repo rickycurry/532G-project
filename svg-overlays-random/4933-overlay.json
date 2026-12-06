@@ -1,0 +1,42 @@
+{
+  "chart_metadata": {
+    "width": 618,
+    "height": 400,
+    "viewBox": "0 0 618 400",
+    "plot_transform": "translate(59.96025403784439,139)",
+    "chart_palette": [
+      "#52d2ca",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#f0f0f0",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "imports from chine have increased generally",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Total imports in billion U.S. dollars",
+        "svg_x": 0,
+        "svg_y": 200
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='618' height='400' viewBox='0 0 618 400'><g transform='translate(59.96025403784439,139)'><path fill='#52d2ca' stroke='#cbcbcb' stroke-width='1' d='M0,116.091L10.548,120.545L21.066,105.182L31.585,94L42.104,90.364L52.651,77.818L63.17,67.364L73.689,23.091L84.207,12.091L94.755,36.727L105.274,27.364L115.793,52.909L126.311,62.545L136.859,65.636L147.378,58.909L157.896,45.909L168.415,51.455L178.963,38.909L189.481,32L200,43.818L200,200L189.481,200L178.963,200L168.415,200L157.896,200L147.378,200L136.859,200L126.311,200L115.793,200L105.274,200L94.755,200L84.207,200L73.689,200L63.17,200L52.651,200L42.104,200L31.585,200L21.066,200L10.548,200L0,200Z' fill-opacity='0.5' stroke-opacity='0.5' stroke-dasharray='5,5' stroke-width='2' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "with 2007/2008 being the peak",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Total imports in billion U.S. dollars",
+        "svg_x": 105.274,
+        "svg_y": 27.364
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='618' height='400' viewBox='0 0 618 400'><g transform='translate(59.96025403784439,139)'><circle cx='105.274' cy='27.364' r='4' fill='#52d2ca' stroke='#333' stroke-width='2' /><line x1='105.274' y1='27.364' x2='105.274' y2='200' stroke='#52d2ca' stroke-width='1' stroke-dasharray='2,2' /></g></svg>"
+    }
+  ]
+}

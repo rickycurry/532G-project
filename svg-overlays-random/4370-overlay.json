@@ -1,0 +1,89 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 311,
+    "viewBox": "0 0 330 311",
+    "plot_transform": "translate(64.9,57)",
+    "chart_palette": [
+      "#666666",
+      "#888",
+      "#fff",
+      "#ddd",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "gradually increased from around 6500 in 1990",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "1990",
+        "y_value": "6500",
+        "svg_x": 0,
+        "svg_y": 153
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='311' viewBox='0 0 330 311'><g transform='translate(64.9,57)'><path fill='#666666' stroke='#666666' stroke-width='2' d='M0,153L6.892,149.175L13.784,147.275L20.695,143.05L27.587,143.9L34.479,143.2L41.371,141.125L48.282,142.35L55.174,140.275L62.066,143.75L68.958,140.725L75.869,140.85L82.761,136.2L89.653,134.975L96.545,133.9L103.455,134.55L110.347,128.25L117.239,133.55L124.131,135.5L131.042,130.65L137.934,132.5L144.826,124.475L151.718,129.975L158.629,135.25L165.521,134.25L172.413,132.475L179.305,129.2L186.216,137.575L193.108,140.025L200,145.625' fill-opacity='0.5' stroke-opacity='1' stroke-dasharray='5,5'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "peaking at around 7500 in 2011/12",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2011/12",
+        "y_value": "7500",
+        "svg_x": 137.934,
+        "svg_y": 100
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='311' viewBox='0 0 330 311'><g transform='translate(64.9,57)'><circle fill='#666666' stroke='#666666' stroke-width='2' cx='137.934' cy='100' r='4'/><line stroke='#666666' stroke-width='1' stroke-dasharray='2,2' x1='137.934' y1='100' x2='137.934' y2='100'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "starting to decrease to around 6600/6700",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2016/17",
+        "y_value": "6600/6700",
+        "svg_x": 172.413,
+        "svg_y": 132.475
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='311' viewBox='0 0 330 311'><g transform='translate(64.9,57)'><path fill='#666666' stroke='#666666' stroke-width='2' d='M137.934,132.5L144.826,124.475L151.718,129.975L158.629,135.25L165.521,134.25L172.413,132.475' fill-opacity='0.5' stroke-opacity='1' stroke-dasharray='5,5'/><circle fill='#666666' stroke='#666666' stroke-width='2' cx='172.413' cy='132.475' r='4'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "continuing a general downward trend",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "8000",
+        "svg_x": 137.934,
+        "svg_y": 132.5
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='311' viewBox='0 0 330 311'><g transform='translate(64.9,57)'><path fill='#666666' stroke='#666666' stroke-width='2' d='M137.934,132.5L144.826,124.475L151.718,129.975L158.629,135.25L165.521,134.25L172.413,132.475L179.305,129.2L186.216,137.575L193.108,140.025L200,145.625' fill-opacity='0.5' stroke-opacity='1' stroke-dasharray='5,5'/></g></svg>"
+    },
+    {
+      "id": 5,
+      "caption_segment": "with a slight uptick in around 2016/7",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2016/17",
+        "y_value": "6600/6700",
+        "svg_x": 172.413,
+        "svg_y": 132.475
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='311' viewBox='0 0 330 311'><g transform='translate(64.9,57)'><path fill='#666666' stroke='#666666' stroke-width='2' d='M172.413,132.475L179.305,129.2L186.216,137.575' fill-opacity='0.5' stroke-opacity='1' stroke-dasharray='5,5'/></g></svg>"
+    },
+    {
+      "id": 6,
+      "caption_segment": "not yet returning to their historic lows of 1990",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2019",
+        "y_value": "32625",
+        "svg_x": 200,
+        "svg_y": 32.625
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='311' viewBox='0 0 330 311'><g transform='translate(64.9,57)'><path fill='#666666' stroke='#666666' stroke-width='2' d='M179.305,129.2L186.216,137.575L193.108,140.025L200,145.625' fill-opacity='0.5' stroke-opacity='1' stroke-dasharray='5,5'/><line stroke='#666666' stroke-width='1' stroke-dasharray='2,2' x1='200' y1='32.625' x2='200' y2='153'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 315,
+    "height": 444,
+    "viewBox": "0 0 315 444",
+    "plot_transform": "translate(57.099999999999994,37)",
+    "chart_palette": [
+      "#f1e2cc",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "In 2010 the Cee/CIS was the region with less adolescent population with a little above of 50 millions",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "CEE /CIS*",
+        "y_value": "50",
+        "svg_x": 81,
+        "svg_y": 162
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='444' viewBox='0 0 315 444'><g transform='translate(57.099999999999994,37)'><rect x='81' y='162' width='18' height='18' fill='#f1e2cc' stroke='#fff' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "and india was the region with the biggest adolescent population in the world with almost 250 millions",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "India",
+        "y_value": "250",
+        "svg_x": 89,
+        "svg_y": 8
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='444' viewBox='0 0 315 444'><g transform='translate(57.099999999999994,37)'><rect x='89' y='8' width='18' height='18' fill='#f1e2cc' stroke='#fff' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

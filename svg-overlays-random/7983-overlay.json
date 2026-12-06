@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 381,
+    "height": 368,
+    "viewBox": "0 0 381 368",
+    "plot_transform": "translate(49.9,39)",
+    "chart_palette": [
+      "#9E9D24",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The amount of combined mobile traffic in 2016 was the highest in Japan",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Japan",
+        "y_value": "0.5",
+        "svg_x": 101,
+        "svg_y": 7
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='381' height='368' viewBox='0 0 381 368'><g transform='translate(49.9,39)'><rect x='101' y='7' width='18' height='192.72727272727272' fill='#9E9D24' stroke='#9E9D24' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "followed by the UK",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "United Kingdom",
+        "y_value": "0.4",
+        "svg_x": 201,
+        "svg_y": 18
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='381' height='368' viewBox='0 0 381 368'><g transform='translate(49.9,39)'><rect x='201' y='18' width='18' height='181.8181818181818' fill='#9E9D24' stroke='#9E9D24' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "and then Australia",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Australia",
+        "y_value": "0.3",
+        "svg_x": 1,
+        "svg_y": 25
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='381' height='368' viewBox='0 0 381 368'><g transform='translate(49.9,39)'><rect x='1' y='25' width='18' height='174.5454545454545' fill='#9E9D24' stroke='#9E9D24' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

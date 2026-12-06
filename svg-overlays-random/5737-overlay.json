@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 389,
+    "height": 397,
+    "viewBox": "0 0 389 397",
+    "plot_transform": "translate(61.7,42)",
+    "chart_palette": [
+      "#d6a5c9",
+      "#888",
+      "#000",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "the most active personnel are the constables who account for 12,000",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Constables",
+        "y_value": "12,000",
+        "svg_x": 281,
+        "svg_y": 3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='389' height='397' viewBox='0 0 389 397'><g transform='translate(61.7,42)'><rect x='281' y='3' width='18' height='197' fill='#d6a5c9' stroke='#d6a5c9' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "the second highest active personnel is taken up by the public service employees",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Public Service employees",
+        "y_value": "8,000",
+        "svg_x": 201,
+        "svg_y": 33
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='389' height='397' viewBox='0 0 389 397'><g transform='translate(61.7,42)'><rect x='201' y='33' width='18' height='167' fill='#d6a5c9' stroke='#d6a5c9' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "There are also 6 military ranks that currently have no active personnel",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Assistant commissioners",
+        "y_value": "0",
+        "svg_x": 10,
+        "svg_y": 200
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='389' height='397' viewBox='0 0 389 397'><g transform='translate(61.7,42)'><rect x='10' y='200' width='18' height='0' fill='#d6a5c9' stroke='#d6a5c9' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

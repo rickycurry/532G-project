@@ -1,0 +1,48 @@
+{
+  "chart_metadata": {
+    "width": 338,
+    "height": 371,
+    "viewBox": "0 0 338 371",
+    "plot_transform": "translate(68.79999999999998,97)",
+    "chart_palette": [
+      "#e5e5e5",
+      "#ddd",
+      "#FFFFFF",
+      "#7F7F7F",
+      "#000",
+      "#B0B0B0"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "satisfaction remains pretty stable for the most part with slight ups and downs in particular years",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Internet news and opinion (average)"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='371' viewBox='0 0 338 371'><g transform='translate(68.79999999999998,97)'><path fill='none' stroke='#B0B0B0' stroke-width='2' d='M0,12.5L16.655,12.5L33.356,15L50.011,15L66.667,17.5L83.322,17.5L100.023,17.5L116.678,15L133.333,17.5L149.989,10L166.689,12.5L183.345,12.5L200,7.5'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "the highest satisfaction depicted is in 2016",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2016",
+        "y_value": "7.5"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='371' viewBox='0 0 338 371'><g transform='translate(68.79999999999998,97)'><circle cx='183.345' cy='7.5' r='3' fill='#B0B0B0' stroke='none'/><line x1='183.345' y1='7.5' x2='183.345' y2='7.5' stroke='#7F7F7F' stroke-width='1' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "the lowest satisfaction rates were in 2011, 2013 and 2015",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2011, 2013, 2015",
+        "y_value": "10"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='338' height='371' viewBox='0 0 338 371'><g transform='translate(68.79999999999998,97)'><circle cx='149.989' cy='10' r='3' fill='#B0B0B0' stroke='none'/><circle cx='166.689' cy='12.5' r='3' fill='#B0B0B0' stroke='none'/><circle cx='183.345' cy='12.5' r='3' fill='#B0B0B0' stroke='none'/></g></svg>"
+    }
+  ]
+}

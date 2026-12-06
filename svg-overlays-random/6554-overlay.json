@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 306,
+    "viewBox": "0 0 330 306",
+    "plot_transform": "translate(64.9,55.53553390593274)",
+    "chart_palette": [
+      "#fdc086",
+      "#888",
+      "#fff",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The number of non resident undergraduates between 1978 and 2016 is on an upwards trend",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Nonresident alien",
+        "svg_x": 161.906,
+        "svg_y": 67.2
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='306' viewBox='0 0 330 306'><g transform='translate(64.9,55.53553390593274)'><path fill='#fdc086' d='M19.047,130.033L66.671,127.1L114.282,104L161.906,67.2L176.195,38.8L180.953,23.567L185.711,11.633L190.47,9.933L195.242,8.633L200,11.133L200,200L195.242,200L190.47,200L185.711,200L180.953,200L176.195,200L161.906,200L114.282,200L66.671,200L19.047,200L0,200Z' stroke='#fff' stroke-width='1' opacity='1'></path></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "with a sharp increase from 1990 onwards",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Nonresident alien",
+        "svg_x": 114.282,
+        "svg_y": 104
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='306' viewBox='0 0 330 306'><g transform='translate(64.9,55.53553390593274)'><path fill='#fdc086' d='M114.282,104L161.906,67.2L176.195,38.8L180.953,23.567L185.711,11.633L190.47,9.933L195.242,8.633L200,11.133L200,200L195.242,200L190.47,200L185.711,200L180.953,200L176.195,200L161.906,200L114.282,200L66.671,200L19.047,200L0,200Z' stroke='#fff' stroke-width='1' opacity='1'></path></g></svg>"
+    }
+  ]
+}

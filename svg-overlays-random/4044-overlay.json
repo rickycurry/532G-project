@@ -1,0 +1,64 @@
+{
+  "chart_metadata": {
+    "width": 346,
+    "height": 302,
+    "viewBox": "0 0 346 302",
+    "plot_transform": "translate(72.69999999999999,57)",
+    "chart_palette": [
+      "#666666",
+      "#979797",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Median age of mothers has increased by 5 years from 1980 to 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "1980",
+        "y_value": "35",
+        "svg_x": 0,
+        "svg_y": 3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='302' viewBox='0 0 346 302'><g transform='translate(72.69999999999999,57)'><path fill='#666666' stroke='#666666' stroke-width='2' d='M0,53.143L5.274,52.571L10.533,51.429L15.793,50.286L21.052,49.143L26.326,48L31.585,46.857L36.844,45.714L42.104,44L47.378,43.429L52.637,41.714L57.896,40.571L63.156,38.857L68.429,38.286L73.689,37.143L78.948,36.571L84.207,35.429L89.481,33.714L94.741,32.571L100,31.429L105.259,30.286L110.533,29.714L115.793,28L121.052,27.429L126.311,26.857L131.585,26.286L136.844,26.857L142.104,28L147.363,28.571L152.637,29.143L157.896,29.143L163.156,28.571L168.415,28.571L173.689,28.571L178.948,27.429L184.207,27.429L189.467,26.857L194.741,26.857L200,25.714' stroke-dasharray='5,5'/></path><circle fill='#666666' stroke='#666666' stroke-width='2' cx='0' cy='53.143' r='2'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Median age of mothers has increased by 5 years from 1980 to 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "30",
+        "svg_x": 200,
+        "svg_y": 25.714
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='302' viewBox='0 0 346 302'><g transform='translate(72.69999999999999,57)'><path fill='#666666' stroke='#666666' stroke-width='2' d='M194.741,26.857L200,25.714' stroke-dasharray='5,5'/></path><circle fill='#666666' stroke='#666666' stroke-width='2' cx='200' cy='25.714' r='2'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The median age peaked in 2005",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "28.571",
+        "svg_x": 152.637,
+        "svg_y": 29.143
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='302' viewBox='0 0 346 302'><g transform='translate(72.69999999999999,57)'><circle fill='#666666' stroke='#666666' stroke-width='2' cx='152.637' cy='29.143' r='3'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "The median age peaked in 2005 then slightly dropped before remaining stable.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "28.571",
+        "svg_x": 152.637,
+        "svg_y": 29.143
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='346' height='302' viewBox='0 0 346 302'><g transform='translate(72.69999999999999,57)'><path fill='#666666' stroke='#666666' stroke-width='2' d='M147.363,28.571L152.637,29.143L157.896,29.143L163.156,28.571L168.415,28.571L173.689,28.571' stroke-dasharray='5,5'/></path><circle fill='#666666' stroke='#666666' stroke-width='2' cx='152.637' cy='29.143' r='3'/></g></svg>"
+    }
+  ]
+}

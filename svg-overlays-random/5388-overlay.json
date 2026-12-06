@@ -1,0 +1,64 @@
+{
+  "chart_metadata": {
+    "width": 496,
+    "height": 333,
+    "viewBox": "0 0 496 333",
+    "plot_transform": "translate(80.1,70)",
+    "chart_palette": [
+      "#ec008b",
+      "#DEDDDD",
+      "#000000",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "From 2015-2019 the French national debt to GDP ratio remained largely consistent, exceeding 0.9 but not reaching 1.0",
+      "fact_type": "range",
+      "data_coordinates": {
+        "x_label": "2015,2016,2017,2018,2019",
+        "y_value": "0.9 to 1.0",
+        "svg_x": "101,121,141,161,181",
+        "svg_y": "49.04615384615385,49.13846153846153,48.73846153846155,49.2923076923077,11.892307692307714"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='496' height='333' viewBox='0 0 496 333'><g transform='translate(80.1,70)'><rect x='101' y='49.04615384615385' width='18' height='150.95384615384614' fill='#ec008b' stroke='#000000' stroke-width='1'/><rect x='121' y='49.13846153846153' width='18' height='150.8615384615385' fill='#ec008b' stroke='#000000' stroke-width='1'/><rect x='141' y='48.73846153846155' width='18' height='151.26153846153846' fill='#ec008b' stroke='#000000' stroke-width='1'/><rect x='161' y='49.2923076923077' width='18' height='150.7076923076923' fill='#ec008b' stroke='#000000' stroke-width='1'/><rect x='181' y='11.892307692307714' width='18' height='188.10769230769228' fill='#ec008b' stroke='#000000' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Between 2019-2020 there is a jump in the level from just under 1.0 to almost 1.2",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2019,2020",
+        "y_value": "0.9 to 1.2",
+        "svg_x": "181,201",
+        "svg_y": "11.892307692307714,49.04615384615385"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='496' height='333' viewBox='0 0 496 333'><g transform='translate(80.1,70)'><rect x='181' y='11.892307692307714' width='18' height='188.10769230769228' fill='#ec008b' stroke='#000000' stroke-width='1'/><rect x='201' y='49.04615384615385' width='18' height='150.95384615384614' fill='#ec008b' stroke='#000000' stroke-width='1'/><line x1='181' y1='11.892307692307714' x2='201' y2='49.04615384615385' stroke='#DEDDDD' stroke-width='2' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "By 2023 the chart predicts that the level will exceed 1.2 for the 1st time",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2023",
+        "y_value": ">1.2",
+        "svg_x": "169",
+        "svg_y": "15.384615384615397"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='496' height='333' viewBox='0 0 496 333'><g transform='translate(80.1,70)'><rect x='169' y='15.384615384615397' width='18' height='184.61538461538464' fill='#ec008b' stroke='#000000' stroke-width='1'/><circle cx='169' cy='15.384615384615397' r='4' fill='#000000' stroke='none'/><line x1='169' y1='15.384615384615397' x2='169' y2='15.384615384615397' stroke='#DEDDDD' stroke-width='2' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "and will continue to rise through to 2025",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2020,2021,2022,2023,2024,2025",
+        "y_value": "increasing",
+        "svg_x": "201,221,241,261,281,301",
+        "svg_y": "49.04615384615385,49.13846153846153,48.73846153846155,49.2923076923077,52.95384615384615,56.61538461538461"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='496' height='333' viewBox='0 0 496 333'><g transform='translate(80.1,70)'><rect x='201' y='49.04615384615385' width='18' height='150.95384615384614' fill='#ec008b' stroke='#000000' stroke-width='1'/><rect x='221' y='49.13846153846153' width='18' height='150.8615384615385' fill='#ec008b' stroke='#000000' stroke-width='1'/><rect x='241' y='48.73846153846155' width='18' height='151.26153846153846' fill='#ec008b' stroke='#000000' stroke-width='1'/><rect x='261' y='49.2923076923077' width='18' height='150.7076923076923' fill='#ec008b' stroke='#000000' stroke-width='1'/><rect x='281' y='52.95384615384615' width='18' height='147.04615384615386' fill='#ec008b' stroke='#000000' stroke-width='1'/><rect x='301' y='56.61538461538461' width='18' height='143.3846153846154' fill='#ec008b' stroke='#000000' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

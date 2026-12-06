@@ -1,0 +1,76 @@
+{
+  "chart_metadata": {
+    "width": 401,
+    "height": 343,
+    "viewBox": "0 0 401 343",
+    "plot_transform": "translate(120.4006165897972,93.83012701892218)",
+    "chart_palette": [
+      "#a6761d",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "the highest ten percent of the decile group got over 0.8 percent of respondents",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Highest ten percent",
+        "y_value": "0.8",
+        "svg_x": 177.7777777777778,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='401' height='343' viewBox='0 0 401 343'><g transform='translate(120.4006165897972,93.83012701892218)'><circle cx='177.7777777777778' cy='1' r='2' fill='#a6761d' stroke='#fff' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "the lowest ten percent got 0.2 percent of the respondents",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Lowest ten percent",
+        "y_value": "0.2",
+        "svg_x": 137.77777777777777,
+        "svg_y": 101
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='401' height='343' viewBox='0 0 401 343'><g transform='translate(120.4006165897972,93.83012701892218)'><circle cx='137.77777777777777' cy='101' r='2' fill='#a6761d' stroke='#fff' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "bothe eight and ninth decile group passed over 0.6 percent of respondents",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Eighth decile group",
+        "y_value": "0.6",
+        "svg_x": 133.33333333333331,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='401' height='343' viewBox='0 0 401 343'><g transform='translate(120.4006165897972,93.83012701892218)'><rect x='132.33333333333331' y='1' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/><rect x='177.33333333333334' y='1' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "fifth, sixth and seventh got just over 0.4 percent",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Fifth decile group",
+        "y_value": "0.4",
+        "svg_x": 88.8888888888889,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='401' height='343' viewBox='0 0 401 343'><g transform='translate(120.4006165897972,93.83012701892218)'><rect x='87.8888888888889' y='1' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/><rect x='132.8888888888889' y='1' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/><rect x='177.8888888888889' y='1' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 5,
+      "caption_segment": "the rest of the group were all lower than 0.4 percent",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Third decile group",
+        "y_value": "0.4",
+        "svg_x": 177.7777777777778,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='401' height='343' viewBox='0 0 401 343'><g transform='translate(120.4006165897972,93.83012701892218)'><rect x='176.7777777777778' y='1' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/><rect x='176.7777777777778' y='21' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/><rect x='176.7777777777778' y='41' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/><rect x='176.7777777777778' y='61' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/><rect x='176.7777777777778' y='81' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/><rect x='176.7777777777778' y='101' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/><rect x='176.7777777777778' y='121' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/><rect x='176.7777777777778' y='141' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/><rect x='176.7777777777778' y='161' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/><rect x='176.7777777777778' y='181' width='2.22222222222222' height='18' fill='#a6761d' stroke='#fff' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

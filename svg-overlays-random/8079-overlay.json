@@ -1,0 +1,64 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 306,
+    "viewBox": "0 0 330 306",
+    "plot_transform": "translate(64.9,52)",
+    "chart_palette": [
+      "#e7298a",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The lowest value of parking was built in 2014.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "104.462",
+        "svg_x": 109.109,
+        "svg_y": 104.462
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='306' viewBox='0 0 330 306'><g transform='translate(64.9,52)'><circle cx='109.109' cy='104.462' r='4' fill='#e7298a' stroke='#fff' stroke-width='2'/><line x1='109.109' y1='104.462' x2='109.109' y2='200' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The highest value of parking was built in 2018.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "31.385",
+        "svg_x": 200,
+        "svg_y": 31.385
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='306' viewBox='0 0 330 306'><g transform='translate(64.9,52)'><circle cx='200' cy='31.385' r='4' fill='#e7298a' stroke='#fff' stroke-width='2'/><line x1='200' y1='31.385' x2='200' y2='200' stroke='#888' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The value of parking over the years does not follow a continuous linear trend.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2008 to 2018",
+        "y_value": "non-linear",
+        "svg_x": "109.109",
+        "svg_y": "104.462"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='306' viewBox='0 0 330 306'><g transform='translate(64.9,52)'><path d='M0,200L18.218,200L36.386,200L54.555,200L72.723,200L90.941,200L109.109,104.462L127.277,75.846L145.445,112.615L163.664,107.385L181.832,51.692L200,31.385' fill='none' stroke='#e7298a' stroke-width='2'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "Instead it slopes down to 2014 and then goes up again from 2014 to 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2014 to 2018",
+        "y_value": "increasing",
+        "svg_x": "109.109",
+        "svg_y": "104.462"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='306' viewBox='0 0 330 306'><g transform='translate(64.9,52)'><path d='M109.109,104.462L127.277,75.846L145.445,112.615L163.664,107.385L181.832,51.692L200,31.385' fill='none' stroke='#e7298a' stroke-width='2'/></g></svg>"
+    }
+  ]
+}

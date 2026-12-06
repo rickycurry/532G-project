@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 354,
+    "height": 282,
+    "viewBox": "0 0 354 282",
+    "plot_transform": "translate(76.6,37)",
+    "chart_palette": [
+      "#b79a20",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The share of American women who have had anal intercourse in their lifetime seems to increase around the ages 18-19 and decrease around the ages 50-59.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "18-19",
+        "y_value": "0.2",
+        "svg_x": 120,
+        "svg_y": 41
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='354' height='282' viewBox='0 0 354 282'><g transform='translate(76.6,37)'><path fill='#b79a20' stroke='#888' stroke-width='1' d='M120,41 L120,19 L120,41' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The share of American women who have had anal intercourse in their lifetime seems to increase around the ages 18-19 and decrease around the ages 50-59.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "50-59",
+        "y_value": "0.4",
+        "svg_x": 160,
+        "svg_y": 81
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='354' height='282' viewBox='0 0 354 282'><g transform='translate(76.6,37)'><path fill='#b79a20' stroke='#888' stroke-width='1' d='M160,81 L160,121 L160,81' /></g></svg>"
+    }
+  ]
+}

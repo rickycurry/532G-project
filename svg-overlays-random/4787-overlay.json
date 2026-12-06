@@ -1,0 +1,76 @@
+{
+  "chart_metadata": {
+    "width": 322,
+    "height": 308,
+    "viewBox": "0 0 322 308",
+    "plot_transform": "translate(61,53.26345596729059)",
+    "chart_palette": [
+      "#f2cf5b",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Total grain production overall has increased between 2001 and 2016.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Production in million metric tons",
+        "svg_x": 100,
+        "svg_y": 100
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='308' viewBox='0 0 322 308'><g transform='translate(61,53.26345596729059)'><path fill='#f2cf5b' d='M0,71.44L13.326,82.4L26.652,45.84L39.978,45.8L53.341,54.76L66.667,65.8L79.993,35.2L93.319,39.84L106.681,32.76L120.007,40.16L133.333,45.96L146.659,57.72L160.022,26.44L173.348,23.04L186.674,27.12L200,9.88L200,200L186.674,200L173.348,200L160.022,200L146.659,200L133.333,200L120.007,200L106.681,200L93.319,200L79.993,200L66.667,200L53.341,200L39.978,200L26.652,200L13.326,200L0,200Z' stroke='none' stroke-width='1' opacity='1'></path></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "However there have been reductions in some years.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Production in million metric tons",
+        "svg_x": 100,
+        "svg_y": 100
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='308' viewBox='0 0 322 308'><g transform='translate(61,53.26345596729059)'><path fill='#f2cf5b' d='M0,71.44L13.326,82.4L26.652,45.84L39.978,45.8L53.341,54.76L66.667,65.8L79.993,35.2L93.319,39.84L106.681,32.76L120.007,40.16L133.333,45.96L146.659,57.72L160.022,26.44L173.348,23.04L186.674,27.12L200,9.88L200,200L186.674,200L173.348,200L160.022,200L146.659,200L133.333,200L120.007,200L106.681,200L93.319,200L79.993,200L66.667,200L53.341,200L39.978,200L26.652,200L13.326,200L0,200Z' stroke='none' stroke-width='1' opacity='1'></path></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "These were 2002, 2006, and 2012.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Production in million metric tons",
+        "svg_x": 13,
+        "svg_y": 82.4
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='308' viewBox='0 0 322 308'><g transform='translate(61,53.26345596729059)'><circle fill='#f2cf5b' stroke='#000' stroke-width='2' cx='13' cy='82.4' r='4' opacity='1'></circle></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "These were 2002, 2006, and 2012.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Production in million metric tons",
+        "svg_x": 66.67427284897165,
+        "svg_y": 45.84
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='308' viewBox='0 0 322 308'><g transform='translate(61,53.26345596729059)'><circle fill='#f2cf5b' stroke='#000' stroke-width='2' cx='66.67427284897165' cy='45.84' r='4' opacity='1'></circle></g></svg>"
+    },
+    {
+      "id": 5,
+      "caption_segment": "These were 2002, 2006, and 2012.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Production in million metric tons",
+        "svg_x": 146.66697091395886,
+        "svg_y": 23.04
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='322' height='308' viewBox='0 0 322 308'><g transform='translate(61,53.26345596729059)'><circle fill='#f2cf5b' stroke='#000' stroke-width='2' cx='146.66697091395886' cy='23.04' r='4' opacity='1'></circle></g></svg>"
+    }
+  ]
+}

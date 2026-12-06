@@ -1,0 +1,42 @@
+{
+  "chart_metadata": {
+    "width": 675,
+    "height": 345,
+    "viewBox": "0 0 675 345",
+    "plot_transform": "translate(63.3,75)",
+    "chart_palette": [
+      "#ff9e27",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#f0f0f0",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The number of drug deaths has increased by roughly double from 2006 to 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2006",
+        "y_value": "250",
+        "svg_x": 21,
+        "svg_y": 120
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='675' height='345' viewBox='0 0 675 345'><g transform='translate(63.3,75)'><path fill='#ff9e27' stroke='#ff9e27' stroke-width='1' d='M21,120h18v80h-18Z'/><path fill='#ff9e27' stroke='#ff9e27' stroke-width='1' d='M241,39.99999999999999h18v160h-18Z'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "There was a dip in deaths between 2010 and 2014.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "200",
+        "svg_x": 101,
+        "svg_y": 126.42857142857142
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='675' height='345' viewBox='0 0 675 345'><g transform='translate(63.3,75)'><path fill='#ff9e27' stroke='#ff9e27' stroke-width='1' d='M101,126.42857142857142h18v73.57142857142858h-18Z'/><path fill='#ff9e27' stroke='#ff9e27' stroke-width='1' d='M121,115.71428571428571h18v84.28571428571429h-18Z'/><path fill='#ff9e27' stroke='#ff9e27' stroke-width='1' d='M141,91.42857142857143h18v108.57142857142857h-18Z'/><path fill='#ff9e27' stroke='#ff9e27' stroke-width='1' d='M161,112.14285714285714h18v87.85714285714286h-18Z'/><path fill='#ff9e27' stroke='#ff9e27' stroke-width='1' d='M181,58.57142857142856h18v141.42857142857144h-18Z'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "chart_metadata": {
+    "width": 675,
+    "height": 345,
+    "viewBox": "0 0 675 345",
+    "plot_transform": "translate(61.46025403784439,87.99038105676658)",
+    "chart_palette": [
+      "#fc4f30",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#000",
+      "#f0f0f0",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The distribution of employment in Ghana has steadily risen each year, from just over 0.3 to settling at 0.5 by late 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "0.3",
+        "svg_x": 80.02236217597664,
+        "svg_y": 120.0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='675' height='345' viewBox='0 0 675 345'><g transform='translate(61.46025403784439,87.99038105676658)'><path fill='none' stroke='#fc4f30' stroke-width='2' d='M80.02236217597664,120.0L100,15.44L119.989,11.52L140.033,8.36L160.022,6.12L180.011,4.16L200,2.56'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='80.02236217597664' cy='120.0' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='100' cy='15.44' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='119.989' cy='11.52' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='140.033' cy='8.36' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='160.022' cy='6.12' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='180.011' cy='4.16' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='200' cy='2.56' r='2'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The distribution of employment in Ghana has steadily risen each year, from just over 0.3 to settling at 0.5 by late 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2012",
+        "y_value": "0.4",
+        "svg_x": 39.98950346841913,
+        "svg_y": 160.0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='675' height='345' viewBox='0 0 675 345'><g transform='translate(61.46025403784439,87.99038105676658)'><path fill='none' stroke='#fc4f30' stroke-width='2' d='M0,55.6L19.989,49.16L39.978,43.4L60.022,37.8L80.011,26.44L100,15.44L119.989,11.52L140.033,8.36L160.022,6.12L180.011,4.16L200,2.56'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='39.978' cy='43.4' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='60.022' cy='37.8' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='80.011' cy='26.44' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='100' cy='15.44' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='119.989' cy='11.52' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='140.033' cy='8.36' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='160.022' cy='6.12' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='180.011' cy='4.16' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='200' cy='2.56' r='2'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "The distribution of employment in Ghana has steadily risen each year, from just over 0.3 to settling at 0.5 by late 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "0.4",
+        "svg_x": 80.02236217597664,
+        "svg_y": 120.0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='675' height='345' viewBox='0 0 675 345'><g transform='translate(61.46025403784439,87.99038105676658)'><path fill='none' stroke='#fc4f30' stroke-width='2' d='M0,55.6L19.989,49.16L39.978,43.4L60.022,37.8L80.011,26.44L100,15.44L119.989,11.52L140.033,8.36L160.022,6.12L180.011,4.16L200,2.56'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='80.011' cy='26.44' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='100' cy='15.44' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='119.989' cy='11.52' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='140.033' cy='8.36' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='160.022' cy='6.12' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='180.011' cy='4.16' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='200' cy='2.56' r='2'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "The distribution of employment in Ghana has steadily risen each year, from just over 0.3 to settling at 0.5 by late 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2016",
+        "y_value": "0.4",
+        "svg_x": 120.00045637093831,
+        "svg_y": 120.0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='675' height='345' viewBox='0 0 675 345'><g transform='translate(61.46025403784439,87.99038105676658)'><path fill='none' stroke='#fc4f30' stroke-width='2' d='M0,55.6L19.989,49.16L39.978,43.4L60.022,37.8L80.011,26.44L100,15.44L119.989,11.52L140.033,8.36L160.022,6.12L180.011,4.16L200,2.56'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='119.989' cy='11.52' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='140.033' cy='8.36' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='160.022' cy='6.12' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='180.011' cy='4.16' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='200' cy='2.56' r='2'/></g></svg>"
+    },
+    {
+      "id": 5,
+      "caption_segment": "The distribution of employment in Ghana has steadily risen each year, from just over 0.3 to settling at 0.5 by late 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "0.5",
+        "svg_x": 160.0333150784958,
+        "svg_y": 0.0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='675' height='345' viewBox='0 0 675 345'><g transform='translate(61.46025403784439,87.99038105676658)'><path fill='none' stroke='#fc4f30' stroke-width='2' d='M0,55.6L19.989,49.16L39.978,43.4L60.022,37.8L80.011,26.44L100,15.44L119.989,11.52L140.033,8.36L160.022,6.12L180.011,4.16L200,2.56'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='140.033' cy='8.36' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='160.022' cy='6.12' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='180.011' cy='4.16' r='2'/><circle fill='#fc4f30' stroke='#fc4f30' stroke-width='2' cx='200' cy='2.56' r='2'/></g></svg>"
+    }
+  ]
+}

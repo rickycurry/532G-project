@@ -1,0 +1,30 @@
+{
+  "chart_metadata": {
+    "width": 632,
+    "height": 374,
+    "viewBox": "0 0 632 374",
+    "plot_transform": "translate(57.3,106)",
+    "chart_palette": [
+      "#9fe4f8",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#f0f0f0",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The sales of luggage were significantly higher in December than the rest of the year.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Dec",
+        "y_value": "50",
+        "svg_x": 129.5,
+        "svg_y": 3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='632' height='374' viewBox='0 0 632 374'><g transform='translate(57.3,106)'><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M129.5,3h18v103.16000000000001h-18Z'/><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M41,4.600000000000004h18v195.4h-18Z'/><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M181,57.56000000000001h18v142.44h-18Z'/><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M201,87.00000000000001h18v112.99999999999999h-18Z'/><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M221,95.04000000000002h18v104.95999999999998h-18Z'/><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M21,57.08000000000002h18v142.92h-18Z'/><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M101,72.88h18v127.12h-18Z'/><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M121,86.16h18v113.84h-18Z'/><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M161,82.4h18v117.6h-18Z'/><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M1,96.83999999999999h18v103.16000000000001h-18Z'/><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M141,106.59999999999998h18v93.40000000000002h-18Z'/><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M61,114.68h18v85.32h-18Z'/><path fill='#9fe4f8' stroke='#cbcbcb' stroke-width='1' d='M81,111.20000000000002h18v88.79999999999998h-18Z'/></g></svg>"
+    }
+  ]
+}

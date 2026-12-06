@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 377,
+    "height": 298,
+    "viewBox": "0 0 377 298",
+    "plot_transform": "translate(118.29999999999998,42)",
+    "chart_palette": [
+      "#666666",
+      "#979797",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "In 2020, the what export value was the highest in the month of July, reaching more than 900 million Canadian dollars.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Jul",
+        "y_value": "900",
+        "svg_x": 101,
+        "svg_y": 3
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='377' height='298' viewBox='0 0 377 298'><g transform='translate(118.29999999999998,42)'><rect x='101' y='3' width='18' height='197' fill='#666666' stroke='#666666' stroke-width='1' opacity='1'/><circle cx='109' cy='3' r='2' fill='#000' stroke='#000' stroke-width='1' opacity='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "While the lowest value was of approximately 500 million in February.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Feb",
+        "y_value": "500",
+        "svg_x": 29,
+        "svg_y": 123
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='377' height='298' viewBox='0 0 377 298'><g transform='translate(118.29999999999998,42)'><rect x='29' y='123' width='18' height='77' fill='#666666' stroke='#666666' stroke-width='1' opacity='1'/><circle cx='37' cy='123' r='2' fill='#000' stroke='#000' stroke-width='1' opacity='1'/></g></svg>"
+    }
+  ]
+}

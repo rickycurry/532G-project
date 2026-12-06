@@ -1,0 +1,52 @@
+{
+  "chart_metadata": {
+    "width": 354,
+    "height": 336,
+    "viewBox": "0 0 354 336",
+    "plot_transform": "translate(76.6,48.28460969082653)",
+    "chart_palette": [
+      "#b9cc98",
+      "#000000",
+      "#888",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Selective retailing has been consistently above 10000 since 2015.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2015",
+        "y_value": "10000",
+        "svg_x": 125,
+        "svg_y": 121
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='354' height='336' viewBox='0 0 354 336'><g transform='translate(76.6,48.28460969082653)'><path fill='#b9cc98' d='M125,121h149.66250000000002v18h-149.66250000000002Z'/><path fill='#b9cc98' d='M125,141h139.9125v18h-139.9125Z'/><path fill='#b9cc98' d='M125,161h149.66250000000002v18h-149.66250000000002Z'/><path fill='#b9cc98' d='M125,181h166.3875v18h-166.3875Z'/><path fill='#b9cc98' d='M125,201h170.57500000000002v18h-170.57500000000002Z'/><path fill='#b9cc98' d='M125,221h184.88750000000002v18h-184.88750000000002Z'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "At its lowest, selective retailing was below 5000",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "5000",
+        "svg_x": 0,
+        "svg_y": 221
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='354' height='336' viewBox='0 0 354 336'><g transform='translate(76.6,48.28460969082653)'><path fill='#b9cc98' d='M0,221h184.88750000000002v18h-184.88750000000002Z'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "at its highest, just below 15000",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "2019",
+        "y_value": "15000",
+        "svg_x": 200,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='354' height='336' viewBox='0 0 354 336'><g transform='translate(76.6,48.28460969082653)'><path fill='#b9cc98' d='M0,1h54.7v18h-54.7Z'/></g></svg>"
+    }
+  ]
+}

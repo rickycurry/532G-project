@@ -1,0 +1,54 @@
+{
+  "chart_metadata": {
+    "width": 1153,
+    "height": 425,
+    "viewBox": "0 0 1153 425",
+    "plot_transform": "translate(702.5,101)",
+    "chart_palette": [
+      "#56cc60",
+      "#cbcbcb",
+      "#999",
+      "#333",
+      "#f0f0f0",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "online account hacking with a rate of 0.7",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Online account hacking",
+        "y_value": "0.7",
+        "svg_x": 100,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='1153' height='425' viewBox='0 0 1153 425'><g transform='translate(702.5,101)'><path fill='#56cc60' stroke='#cbcbcb' stroke-width='1' d='M0,1h160.00000000000003v18h-160.00000000000003Z'/><circle cx='100' cy='1' r='4' fill='#56cc60' stroke='#cbcbcb' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "denial of service attacks and global online espionage campaigns with a rate below 0.5",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Denial-of-service (DDoS) attacks",
+        "y_value": "0.4",
+        "svg_x": 114,
+        "svg_y": 21
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='1153' height='425' viewBox='0 0 1153 425'><g transform='translate(702.5,101)'><path fill='#56cc60' stroke='#cbcbcb' stroke-width='1' d='M0,21h162.85714285714286v18h-162.85714285714286Z'/><path fill='#56cc60' stroke='#cbcbcb' stroke-width='1' d='M0,241h162.85714285714286v18h-162.85714285714286Z'/><circle cx='114' cy='21' r='4' fill='#56cc60' stroke='#cbcbcb' stroke-width='1'/><circle cx='114' cy='241' r='4' fill='#56cc60' stroke='#cbcbcb' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "malicious software, financial cyber threats and phishing e-mails which vary between 0.6 and 0.7",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "Malicious software",
+        "y_value": "0.6",
+        "svg_x": 143,
+        "svg_y": 61
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='1153' height='425' viewBox='0 0 1153 425'><g transform='translate(702.5,101)'><path fill='#56cc60' stroke='#cbcbcb' stroke-width='1' d='M0,61h185.71428571428575v18h-185.71428571428575Z'/><path fill='#56cc60' stroke='#cbcbcb' stroke-width='1' d='M0,141h160.00000000000003v18h-160.00000000000003Z'/><path fill='#56cc60' stroke='#cbcbcb' stroke-width='1' d='M0,201h142.85714285714286v18h-142.85714285714286Z'/><circle cx='143' cy='61' r='4' fill='#56cc60' stroke='#cbcbcb' stroke-width='1'/><circle cx='143' cy='141' r='4' fill='#56cc60' stroke='#cbcbcb' stroke-width='1'/><circle cx='143' cy='201' r='4' fill='#56cc60' stroke='#cbcbcb' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

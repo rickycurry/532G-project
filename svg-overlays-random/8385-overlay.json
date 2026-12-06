@@ -1,0 +1,64 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 295,
+    "viewBox": "0 0 330 295",
+    "plot_transform": "translate(64.9,54.83012701892219)",
+    "chart_palette": [
+      "#66a61e",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Agricultural employment has fallen between 2010 and 2020.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "0.010",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='295' viewBox='0 0 330 295'><g transform='translate(64.9,54.83012701892219)'><path fill='#66a61e' d='M0,0L0,200L200,200L200,60L180.011,54L160.022,52L140.033,48L119.989,44L100,40L80.011,38L60.022,54L39.978,40L19.989,30L0,18Z' stroke='#66a61e' stroke-width='1' opacity='1' fill-opacity='0.5' stroke-opacity='1' pointer-events='none' aria-hidden='true'></path></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The sharpest fall was between 2010 and 2013.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2010",
+        "y_value": "0.010",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='295' viewBox='0 0 330 295'><g transform='translate(64.9,54.83012701892219)'><path fill='#66a61e' d='M0,0L0,200L19.989,30L39.978,40L60.022,54L80.011,38L100,40L119.989,44L140.033,48L160.022,52L180.011,54L200,60L200,200L180.011,200L160.022,200L140.033,200L119.989,200L100,200L80.011,200L60.022,200L39.978,200L19.989,200L0,200Z' stroke='#66a61e' stroke-width='1' opacity='1' fill-opacity='0.5' stroke-opacity='1' pointer-events='none' aria-hidden='true'></path><circle fill='#fff' stroke='#66a61e' stroke-width='2' r='2' cx='0' cy='0' pointer-events='none' aria-hidden='true'></circle><circle fill='#fff' stroke='#66a61e' stroke-width='2' r='2' cx='19.989' cy='30' pointer-events='none' aria-hidden='true'></circle></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "Employment recovered in 2014 but not back up to the 2010 level.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "0.004",
+        "svg_x": 80.02236217597664,
+        "svg_y": 120.0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='295' viewBox='0 0 330 295'><g transform='translate(64.9,54.83012701892219)'><path fill='#66a61e' d='M0,0L0,200L19.989,30L39.978,40L60.022,54L80.011,38L100,40L119.989,44L140.033,48L160.022,52L180.011,54L200,60L200,200L180.011,200L160.022,200L140.033,200L119.989,200L100,200L80.011,200L60.022,200L39.978,200L19.989,200L0,200Z' stroke='#66a61e' stroke-width='1' opacity='1' fill-opacity='0.5' stroke-opacity='1' pointer-events='none' aria-hidden='true'></path><circle fill='#fff' stroke='#66a61e' stroke-width='2' r='2' cx='80.02236217597664' cy='120.0' pointer-events='none' aria-hidden='true'></circle><circle fill='#fff' stroke='#66a61e' stroke-width='2' r='2' cx='0' cy='0' pointer-events='none' aria-hidden='true'></circle><line stroke='#888' stroke-width='1' x1='0' y1='0' x2='80.02236217597664' y2='120.0' pointer-events='none' aria-hidden='true'></line></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "From 2014 to 2020 there has been a steady decline in agricultural employment.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "0.004",
+        "svg_x": 80.02236217597664,
+        "svg_y": 120.0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='295' viewBox='0 0 330 295'><g transform='translate(64.9,54.83012701892219)'><path fill='#66a61e' d='M0,0L0,200L19.989,30L39.978,40L60.022,54L80.011,38L100,40L119.989,44L140.033,48L160.022,52L180.011,54L200,60L200,200L180.011,200L160.022,200L140.033,200L119.989,200L100,200L80.011,200L60.022,200L39.978,200L19.989,200L0,200Z' stroke='#66a61e' stroke-width='1' opacity='1' fill-opacity='0.5' stroke-opacity='1' pointer-events='none' aria-hidden='true'></path><circle fill='#fff' stroke='#66a61e' stroke-width='2' r='2' cx='80.02236217597664' cy='120.0' pointer-events='none' aria-hidden='true'></circle><circle fill='#fff' stroke='#66a61e' stroke-width='2' r='2' cx='200' cy='60' pointer-events='none' aria-hidden='true'></circle><line stroke='#888' stroke-width='1' x1='80.02236217597664' y1='120.0' x2='200' y2='60' pointer-events='none' aria-hidden='true'></line></g></svg>"
+    }
+  ]
+}

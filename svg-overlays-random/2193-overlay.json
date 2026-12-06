@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 330,
+    "height": 281,
+    "viewBox": "0 0 330 281",
+    "plot_transform": "translate(64.9,40.53553390593274)",
+    "chart_palette": [
+      "#a6761d",
+      "#888",
+      "#fff",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "consistent steady increase in passenger miles since 1990",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "1990",
+        "y_value": "3500",
+        "svg_x": 0,
+        "svg_y": 82.013
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='281' viewBox='0 0 330 281'><g transform='translate(64.9,40.53553390593274)'><path fill='#a6761d' stroke='#a6761d' stroke-width='1' d='M0,82.013L7.138,80.714L14.276,77.444L21.433,75.098L28.571,68.671L35.709,71.718L42.847,68.3L50.005,64.295L57.143,60.598L64.281,57.157L71.419,54.317L78.576,45.887L85.714,45.116L92.852,43.272L99.99,39.178L107.148,37.746L114.286,36.398L121.424,34.674L128.562,36.661L135.719,33.314L142.857,33.006L149.995,33.432L157.133,31.789L164.291,30.563L171.429,28.061L178.567,23.91L185.705,19.606L192.862,17.26L200,15.138' fill-opacity='0.5' stroke-opacity='0.5' stroke-dasharray='5,5' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "increasing form 3500 to 5500 billion miles between 1990 and 2018",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "5500",
+        "svg_x": 200,
+        "svg_y": 15.138
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='330' height='281' viewBox='0 0 330 281'><g transform='translate(64.9,40.53553390593274)'><path fill='#a6761d' stroke='#a6761d' stroke-width='1' d='M157.133,31.789L164.291,30.563L171.429,28.061L178.567,23.91L185.705,19.606L192.862,17.26L200,15.138' fill-opacity='0.5' stroke-opacity='0.5' stroke-dasharray='5,5' /><circle cx='200' cy='15.138' r='3' fill='#a6761d' stroke='#a6761d' stroke-width='1' /></g></svg>"
+    }
+  ]
+}

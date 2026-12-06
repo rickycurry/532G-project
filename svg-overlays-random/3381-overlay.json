@@ -1,0 +1,29 @@
+{
+  "chart_metadata": {
+    "width": 604,
+    "height": 544,
+    "viewBox": "0 0 604 544",
+    "plot_transform": "translate(90.19615242270665,103)",
+    "chart_palette": [
+      "#c89d29",
+      "#888",
+      "#000",
+      "#000000",
+      "#ddd"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "It's expected that there will be huge employment growth in the personal care aide sector from 2018-2028.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Personal care aides",
+        "y_value": "195.77777777777777",
+        "svg_x": 221,
+        "svg_y": 4.222222222222216
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='604' height='544' viewBox='0 0 604 544'><g transform='translate(90.19615242270665,103)'><path fill='#c89d29' stroke='#888' stroke-width='1' d='M221,4.222222222222216h18v195.77777777777777h-18Z' /></g></svg>"
+    }
+  ]
+}

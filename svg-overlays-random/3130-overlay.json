@@ -1,0 +1,65 @@
+{
+  "chart_metadata": {
+    "width": 565,
+    "height": 340,
+    "viewBox": "0 0 565 340",
+    "plot_transform": "translate(50,79)",
+    "chart_palette": [
+      "#3580b1",
+      "#888",
+      "#ddd",
+      "#000",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The youth unemployment rate in Uganda dropped sharply in 2005",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "0.05",
+        "svg_x": 57.158,
+        "svg_y": 47.385
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='565' height='340' viewBox='0 0 565 340'><g transform='translate(50,79)'><path fill='#3580b1' stroke='#3580b1' stroke-width='2' d='M0,61.846L9.518,47.385'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "and dropped sharply in 2013",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2013",
+        "y_value": "0.01",
+        "svg_x": 104.772,
+        "svg_y": 31.077
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='565' height='340' viewBox='0 0 565 340'><g transform='translate(50,79)'><path fill='#3580b1' stroke='#3580b1' stroke-width='2' d='M95.254,30.154L104.772,31.077'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "and remained low from 2013 to 2020",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2013 to 2020",
+        "y_value": "0.01 to 0.06",
+        "svg_x": 104.772,
+        "svg_y": 31.077
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='565' height='340' viewBox='0 0 565 340'><g transform='translate(50,79)'><path fill='#3580b1' stroke='#3580b1' stroke-width='2' d='M104.772,31.077L114.289,34.769L123.807,36.308L133.351,117.231L142.868,118.154L152.386,119.385L161.904,119.077L171.447,121.846L180.965,124L190.482,116.923L200,110.769'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "with a slight rise appearing from 2018",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "0.06",
+        "svg_x": 171.447,
+        "svg_y": 121.846
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='565' height='340' viewBox='0 0 565 340'><g transform='translate(50,79)'><circle fill='#3580b1' stroke='#3580b1' stroke-width='2' cx='171.447' cy='121.846' r='2'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "chart_metadata": {
+    "width": 552,
+    "height": 323,
+    "viewBox": "0 0 552 323",
+    "plot_transform": "translate(50,79)",
+    "chart_palette": [
+      "#adc839",
+      "#888",
+      "#000",
+      "#000000",
+      "#ddd",
+      "#D6D6D6"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Profits seemed fairly consistant between 2006 and 2013 with profits ranging between 400 and 600 million US dollars.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2006, 2008, 2010, 2012, 2013",
+        "y_value": "400 to 600",
+        "svg_x": "0, 15.375, 30.75, 46.167, 61.542",
+        "svg_y": "116.364, 84.589, 90.156, 69.2, 69.364"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='552' height='323' viewBox='0 0 552 323'><g transform='translate(50,79)'><path fill='#adc839' stroke='#adc839' stroke-width='2' d='M0,116.364L15.375,84.589L30.75,90.156L46.167,69.2L61.542,69.364'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "There was a dip in profits in 2013 after which it started to make good profits year on year to in excess of 800 million by 2017.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2013, 2014, 2016, 2017",
+        "y_value": "69.364 to >800",
+        "svg_x": "61.542, 76.917, 92.291, 107.709",
+        "svg_y": "69.364, 68.004, 77.38, 96.202"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='552' height='323' viewBox='0 0 552 323'><g transform='translate(50,79)'><circle fill='#adc839' stroke='#adc839' stroke-width='2' cx='61.542' cy='69.364' r='2'/><circle fill='#adc839' stroke='#adc839' stroke-width='2' cx='76.917' cy='68.004' r='2'/><circle fill='#adc839' stroke='#adc839' stroke-width='2' cx='92.291' cy='77.38' r='2'/><circle fill='#adc839' stroke='#adc839' stroke-width='2' cx='107.709' cy='96.202' r='2'/><path fill='none' stroke='#adc839' stroke-width='2' d='M61.542,69.364L76.917,68.004L92.291,77.38L107.709,96.202'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "At this time there appears to be a sharp decline in profits to 300 million by the end of 2017.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "2017, 2018",
+        "y_value": "96.202 to 300",
+        "svg_x": "107.709, 123.083",
+        "svg_y": "96.202, 58.804"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='552' height='323' viewBox='0 0 552 323'><g transform='translate(50,79)'><circle fill='#adc839' stroke='#adc839' stroke-width='2' cx='107.709' cy='96.202' r='2'/><circle fill='#adc839' stroke='#adc839' stroke-width='2' cx='123.083' cy='58.804' r='2'/><path fill='none' stroke='#adc839' stroke-width='2' d='M107.709,96.202L123.083,58.804'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "At this point the company started to recover so that by the end of 2018 and approaching 2019 it had recovered and was in profit to the value of in excess of 600 million.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2018, 2019",
+        "y_value": "58.804 to >600",
+        "svg_x": "123.083, 138.458",
+        "svg_y": "58.804, 46.238"
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='552' height='323' viewBox='0 0 552 323'><g transform='translate(50,79)'><circle fill='#adc839' stroke='#adc839' stroke-width='2' cx='123.083' cy='58.804' r='2'/><circle fill='#adc839' stroke='#adc839' stroke-width='2' cx='138.458' cy='46.238' r='2'/><path fill='none' stroke='#adc839' stroke-width='2' d='M123.083,58.804L138.458,46.238'/></g></svg>"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "chart_metadata": {
+    "width": 347,
+    "height": 325,
+    "viewBox": "0 0 347 325",
+    "plot_transform": "translate(49.9,63)",
+    "chart_palette": [
+      "#AB47BC"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Initially, fertility decreased from 2008 to 2009.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "1.0",
+        "svg_x": 0,
+        "svg_y": 10
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='347' height='325' viewBox='0 0 347 325'><g transform='translate(49.9,63)'><path fill='none' stroke='#AB47BC' stroke-width='2' d='M0,10L20.038,18'/></path></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "From 2009 it then gradually increased to a peak of 2 children per woman in 2012.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2009",
+        "y_value": "1.0",
+        "svg_x": 20.038,
+        "svg_y": 18
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='347' height='325' viewBox='0 0 347 325'><g transform='translate(49.9,63)'><circle fill='#AB47BC' stroke='none' cx='20.038' cy='18' r='2'/><path fill='none' stroke='#AB47BC' stroke-width='2' d='M20.038,18L40.022,8'/></path></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "This then decreased gently to 1.9 in 2016.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "2016",
+        "y_value": "1.9",
+        "svg_x": 159.9895063418195,
+        "svg_y": 4
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='347' height='325' viewBox='0 0 347 325'><g transform='translate(49.9,63)'><circle fill='#AB47BC' stroke='none' cx='159.9895063418195' cy='4' r='2'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "where it then fell rapidly as it approached 2018.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2018",
+        "y_value": "0.0",
+        "svg_x": 200,
+        "svg_y": 27
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='347' height='325' viewBox='0 0 347 325'><g transform='translate(49.9,63)'><circle fill='#AB47BC' stroke='none' cx='200' cy='27' r='2'/><path fill='none' stroke='#AB47BC' stroke-width='2' d='M159.978,10L180.016,25L200,27'/></path></g></svg>"
+    }
+  ]
+}

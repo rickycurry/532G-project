@@ -1,0 +1,64 @@
+{
+  "chart_metadata": {
+    "width": 315,
+    "height": 317,
+    "viewBox": "0 0 315 317",
+    "plot_transform": "translate(57.7,37)",
+    "chart_palette": [
+      "#cedb9c",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The chart shows that the price for tin increases and decreases over the time period",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "Year",
+        "y_value": "Price in U.S. dollars per metric ton",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='317' viewBox='0 0 315 317'><g transform='translate(57.7,37)'><path fill='#cedb9c' stroke='#888' stroke-width='1' d='M0,221h191.66666666666669v18h-191.66666666666669Z M0,201h156.125v18h-156.125Z M0,181h143.825v18h-143.825Z M0,161h138.05v18h-138.05Z M0,141h132.5v18h-132.5Z M0,121h130.83333333333334v18h-130.83333333333334Z M0,101h155.50833333333333v18h-155.50833333333333Z M0,81h167.875v18h-167.875Z M0,61h167.175v18h-167.175Z M0,41h149.45v18h-149.45Z M0,21h133.89166666666668v18h-133.89166666666668Z M0,1h182.49166666666667v18h-182.49166666666667Z' /></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "but ultimately it ends at the same value that it started at in 2014",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2014",
+        "y_value": "182.49166666666667",
+        "svg_x": 0,
+        "svg_y": 1
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='317' viewBox='0 0 315 317'><g transform='translate(57.7,37)'><rect fill='#cedb9c' stroke='#888' stroke-width='1' x='0' y='1' width='182.49166666666667' height='18' /><circle fill='#000' stroke='none' cx='0' cy='1' r='2' /><circle fill='#000' stroke='none' cx='182.49166666666667' cy='19' r='2' /><line stroke='#888' stroke-width='1' x1='0' y1='1' x2='182.49166666666667' y2='19' /></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "There was a peak from 2016 to 2019",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2016 to 2019",
+        "y_value": "167.875",
+        "svg_x": 0,
+        "svg_y": 81
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='317' viewBox='0 0 315 317'><g transform='translate(57.7,37)'><path fill='#cedb9c' stroke='#888' stroke-width='1' d='M0,81h167.875v18h-167.875Z' /><circle fill='#000' stroke='none' cx='0' cy='81' r='2' /><circle fill='#000' stroke='none' cx='167.875' cy='63' r='2' /></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "but then the price dipped again until making its way back to over 25000 dollars per metric ton",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2014 to 2030",
+        "y_value": "25000",
+        "svg_x": 0,
+        "svg_y": 0
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='315' height='317' viewBox='0 0 315 317'><g transform='translate(57.7,37)'><path fill='#cedb9c' stroke='#888' stroke-width='1' d='M0,221h191.66666666666669v18h-191.66666666666669Z M0,201h156.125v18h-156.125Z M0,181h143.825v18h-143.825Z M0,161h138.05v18h-138.05Z M0,141h132.5v18h-132.5Z M0,121h130.83333333333334v18h-130.83333333333334Z M0,101h155.50833333333333v18h-155.50833333333333Z M0,81h167.875v18h-167.875Z M0,61h167.175v18h-167.175Z M0,41h149.45v18h-149.45Z M0,21h133.89166666666668v18h-133.89166666666668Z M0,1h182.49166666666667v18h-182.49166666666667Z' /><circle fill='#000' stroke='none' cx='0' cy='1' r='2' /><circle fill='#000' stroke='none' cx='182.49166666666667' cy='19' r='2' /><line stroke='#888' stroke-width='1' x1='0' y1='1' x2='182.49166666666667' y2='19' /></g></svg>"
+    }
+  ]
+}

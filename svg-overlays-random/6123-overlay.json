@@ -1,0 +1,64 @@
+{
+  "chart_metadata": {
+    "width": 527,
+    "height": 357,
+    "viewBox": "0 0 527 357",
+    "plot_transform": "translate(321.09999999999997,55)",
+    "chart_palette": [
+      "#DB4437",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Almost 6000 was spent on health care - ambulatory care.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Health care - ambulatory care",
+        "y_value": "5900",
+        "svg_x": 321.09999999999997,
+        "svg_y": 115
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='527' height='357' viewBox='0 0 527 357'><g transform='translate(321.09999999999997,55)'><rect x='0' y='115' width='105' height='18' fill='#DB4437' stroke='#ccc' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "This was the building with the highest amount spent.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Health care - ambulatory care",
+        "y_value": "5900",
+        "svg_x": 321.09999999999997,
+        "svg_y": 115
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='527' height='357' viewBox='0 0 527 357'><g transform='translate(321.09999999999997,55)'><rect x='0' y='115' width='105' height='18' fill='#DB4437' stroke='#ccc' stroke-width='1'/><line x1='0' y1='115' x2='0' y2='115' stroke='#000' stroke-width='2' stroke-dasharray='4,4'/></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "Health care - residential and high rise - residential had expenditures of around 3000.",
+      "fact_type": "point_value",
+      "data_coordinates": {
+        "x_label": "Health care - residential and high rise - residential",
+        "y_value": "3000",
+        "svg_x": 321.09999999999997,
+        "svg_y": 161
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='527' height='357' viewBox='0 0 527 357'><g transform='translate(321.09999999999997,55)'><rect x='0' y='161' width='82.33333333333334' height='18' fill='#DB4437' stroke='#ccc' stroke-width='1'/></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "All the other buildings were less than 3000, with warehouse being the lowest at just over 1000.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "Warehouse",
+        "y_value": "1000",
+        "svg_x": 321.09999999999997,
+        "svg_y": 253
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='527' height='357' viewBox='0 0 527 357'><g transform='translate(321.09999999999997,55)'><rect x='0' y='253' width='45.666666666666664' height='18' fill='#DB4437' stroke='#ccc' stroke-width='1'/></g></svg>"
+    }
+  ]
+}

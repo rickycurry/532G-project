@@ -1,0 +1,63 @@
+{
+  "chart_metadata": {
+    "width": 529,
+    "height": 355,
+    "viewBox": "0 0 529 355",
+    "plot_transform": "translate(80.1,90)",
+    "chart_palette": [
+      "#55b748",
+      "#DEDDDD",
+      "#000000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "Between 2005 and 2019 spending more than doubled.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "111.7",
+        "svg_x": 0,
+        "svg_y": 111.7
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='529' height='355' viewBox='0 0 529 355'><g transform='translate(80.1,90)'><path fill='#55b748' d='M0,111.7L200,200Z' stroke='#55b748' stroke-width='1' opacity='1' pointer-events='none'></path></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "Although the overall trend was increasing spending",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2005",
+        "y_value": "111.7",
+        "svg_x": 0,
+        "svg_y": 111.7
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='529' height='355' viewBox='0 0 529 355'><g transform='translate(80.1,90)'><path fill='#55b748' d='M0,111.7L200,200Z' stroke='#55b748' stroke-width='1' opacity='1' pointer-events='none'></path></g></svg>"
+    },
+    {
+      "id": 3,
+      "caption_segment": "between 2008 and 2014, spending levels remained fairly static around \u00a313,000m to \u00a315,000m.",
+      "fact_type": "range",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "13000",
+        "svg_x": 42.84014603298781,
+        "svg_y": 116.66666666666666
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='529' height='355' viewBox='0 0 529 355'><g transform='translate(80.1,90)'><rect fill='#55b748' x='42.84014603298781' y='116.66666666666666' width='58.56385396701219' height='16.66666666666667' stroke='#55b748' stroke-width='1' opacity='1' pointer-events='none'></rect></g></svg>"
+    },
+    {
+      "id": 4,
+      "caption_segment": "2016 to 2017 saw the highest jump in spending levels.",
+      "fact_type": "comparison",
+      "data_coordinates": {
+        "x_label": "2016",
+        "y_value": "26.608",
+        "svg_x": 185.723,
+        "svg_y": 26.608
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='529' height='355' viewBox='0 0 529 355'><g transform='translate(80.1,90)'><line stroke='#55b748' stroke-width='2' opacity='1' pointer-events='none' x1='185.723' y1='26.608' x2='171.445' y2='31.258'></line><circle fill='#55b748' r='3' cx='185.723' cy='26.608' stroke='#55b748' stroke-width='1' pointer-events='none'></circle></g></svg>"
+    }
+  ]
+}

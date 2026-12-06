@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 363,
+    "height": 327,
+    "viewBox": "0 0 363 327",
+    "plot_transform": "translate(101.5319984622144,86.34062043356595)",
+    "chart_palette": [
+      "#3e5c69",
+      "#888",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The brand page with the highest amount of local fans is 'Amazon UK', with just under 6 million local fans.",
+      "fact_type": "maximum",
+      "data_coordinates": {
+        "x_label": "Amazon UK",
+        "y_value": "6",
+        "svg_x": 101.5319984622144,
+        "svg_y": 101.5319984622144
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='363' height='327' viewBox='0 0 363 327'><g transform='translate(101.5319984622144,86.34062043356595)'><rect x='0' y='0' width='191' height='18' fill='#3e5c69' stroke='#888' stroke-width='0.5'/><circle cx='191' cy='0' r='2' fill='#000'/><line x1='191' y1='0' x2='191' y2='200' stroke='#888' stroke-width='0.5'/></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "The brand page with the least amount of local fans is 'eBay.co.uk', with just over 2 million local fans.",
+      "fact_type": "minimum",
+      "data_coordinates": {
+        "x_label": "eBay.co.uk",
+        "y_value": "2",
+        "svg_x": 101.5319984622144,
+        "svg_y": 181.5319984622144
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='363' height='327' viewBox='0 0 363 327'><g transform='translate(101.5319984622144,86.34062043356595)'><rect x='0' y='181' width='73.33333333333334' height='18' fill='#3e5c69' stroke='#888' stroke-width='0.5'/><circle cx='73.33333333333334' cy='181' r='2' fill='#000'/><line x1='73.33333333333334' y1='181' x2='73.33333333333334' y2='200' stroke='#888' stroke-width='0.5'/></g></svg>"
+    }
+  ]
+}

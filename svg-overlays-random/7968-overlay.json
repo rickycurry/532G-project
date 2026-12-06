@@ -1,0 +1,40 @@
+{
+  "chart_metadata": {
+    "width": 347,
+    "height": 297,
+    "viewBox": "0 0 347 297",
+    "plot_transform": "translate(73.9,55)",
+    "chart_palette": [
+      "#DB4437",
+      "#ccc",
+      "#ddd",
+      "#000"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 1,
+      "caption_segment": "The graph shows the growth of Openreach from around 4200 in 2008 to around 10000 in 2017.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2008",
+        "y_value": "4200",
+        "svg_x": 88.88128548256286,
+        "svg_y": 131.27272727272725
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='347' height='297' viewBox='0 0 347 297'><g transform='translate(73.9,55)'><path fill='#DB4437' d='M88.88128548256286,131.27272727272725L200,15.236' stroke='#DB4437' stroke-width='1' fill-opacity='0.5' stroke-opacity='1' fill-rule='evenodd' stroke-linecap='round' stroke-linejoin='round'/></path></g></svg>"
+    },
+    {
+      "id": 2,
+      "caption_segment": "It shows a trend of growth with a decrease in growth rate over time.",
+      "fact_type": "trend",
+      "data_coordinates": {
+        "x_label": "2017",
+        "y_value": "10000",
+        "svg_x": 177.737,
+        "svg_y": 19.145
+      },
+      "overlay_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='347' height='297' viewBox='0 0 347 297'><g transform='translate(73.9,55)'><path fill='#DB4437' d='M88.88128548256286,131.27272727272725L111.131,38.927L133.333,30.873L155.535,26.473L177.737,19.145' stroke='#DB4437' stroke-width='1' fill-opacity='0.5' stroke-opacity='1' fill-rule='evenodd' stroke-linecap='round' stroke-linejoin='round'/></path></g></svg>"
+    }
+  ]
+}
