@@ -65,7 +65,7 @@
     .chart-stage {
       display: grid;
       place-items: center;
-      background: #6e6e77;
+      background: #c1c1c1;
       padding: 1.25rem;
       border-radius: 10px;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
@@ -85,8 +85,8 @@
     }
 
     .base-chart.dimming-active .chart-data-dimmable {
-      opacity: 0.4;
-      filter: grayscale(35%);
+      opacity: 0.50;
+      filter: grayscale(65%) brightness(0.75);
     }
 
     .overlay-layer {
@@ -347,9 +347,8 @@
     }
 
     /**
-     * Marks only leaf data-encoding chart elements (bars, lines, points, areas, paths)
-     * as dimmable while leaving axes, titles, and non-data elements untouched,
-     * and avoiding compounded opacity on nested containers.
+     * Marks only data-encoding chart elements (bars, lines, points, areas, paths)
+     * as dimmable while leaving axes, titles, and non-data elements untouched.
      */
     function markChartDataElements(svgEl) {
       const dataSelectors = [
@@ -387,13 +386,6 @@
           }
         });
       }
-
-      // Keep only leaf dimmable nodes so parent and child never multiply opacity
-      svgEl.querySelectorAll(".chart-data-dimmable").forEach((el) => {
-        if (el.querySelector(".chart-data-dimmable")) {
-          el.classList.remove("chart-data-dimmable");
-        }
-      });
     }
 
     async function loadCaptionsDataset() {
